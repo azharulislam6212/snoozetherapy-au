@@ -1,0 +1,10 @@
+{%- capture sizes -%}(max-width: 999px) 100vw, min(50vw, {{ settings.page_width }}px / 2){%- endcapture -%}
+<div href="" class="item">
+    <div class="item-image">
+        {{- item.settings.image | image_url: width: item.settings.image.width | image_tag: loading: 'lazy', sizes: sizes, class: 'h-full object-cover' -}}
+    </div>
+    <div class="item-content">
+        <span class="item-title">{{ item.settings.title }}</span>
+        <span class="item-sub-title">{{ item.settings.sub_text }}</span>
+    </div>
+</div>

@@ -1,0 +1,552 @@
+{{ 'custom-blocks-section.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m}}px;
+
+  }
+  .section-{{ section.id }}-padding{
+       padding-bottom: {{ section.settings.padding_bottom_m}}px;
+    }
+  @media screen and (min-width: 750px) {
+
+
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+
+    }
+
+    .section-{{ section.id }}-padding{
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{% endstyle %}
+
+<div
+  class="custom-blocks  section-{{ section.id }}-padding "
+  style="--bg-color:{{ section.settings.background }}; --text-color: {{ section.settings.text_color}}"
+>
+  <div class="container">
+    {%- if section.settings.title != blank -%}
+      <h2 class="section-heading">{{ section.settings.title }}</h2>
+    {%- endif -%}
+    <div class="desktop__layout">
+      <div class="row align-items-end">
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'portrait_block' -%}
+              <div class="col-6 col-lg-3">
+                <div
+                  class="block-card block-card__portrait"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+
+            {%- when 'landscap_block' -%}
+              <div class="col-6 col-lg-3">
+                <div
+                  class="block-card block-card__landscap"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+
+            {%- when 'landscap_block_style2' -%}
+              <div class="col-6 col-lg-3">
+                <div
+                  class="block-card block-card__landscap-style-2"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+
+            {%- when 'portrait_block_style_2' -%}
+              <div class="col-6 col-lg-3">
+                <div
+                  class="block-card block-card__portrait-style-2"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+          {%- endcase -%}
+        {%- endfor -%}
+      </div>
+    </div>
+
+
+    <div class="mobile__layout">
+      <div class="row align-items-center">
+        <div class="col-6 gap-15">
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'portrait_block' -%}
+                <div
+                  class="block-card block-card__portrait"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                </div>
+
+              {%- when 'landscap_block_style2' -%}
+                <div
+                  class="block-card block-card__landscap-style-2"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                </div>
+            {%- endcase -%}
+          {%- endfor -%}
+        </div>
+
+        <div class="col-6 gap-15">
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'landscap_block' -%}
+                <div
+                  class="block-card block-card__landscap"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+                </div>
+
+              {%- when 'portrait_block_style_2' -%}
+                <div
+                  class="block-card block-card__portrait-style-2"
+                  style="--bg-color:{{ block.settings.card_background }}; --text-color: {{ block.settings.text_color}}"
+                >
+                  <div class="block-card__content">
+                    {% if block.settings.title != blank %}
+                      <h2 class="card__title">{{ block.settings.title }}</h2>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                  </div>
+
+                  <div class="img-wrap">
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                </div>
+            {%- endcase -%}
+          {%- endfor -%}
+        </div>
+      </div>
+
+      {%- if section.settings.button_text != blank -%}
+        <a href="{{ section.settings.button_url }}" class="btn--{{ section.settings.button_style }} btn--gradient-{{ section.settings.button_style }} btn-effect order-button">{{ section.settings.button_text }}</a>
+      {%- endif -%}
+
+
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Custom Blocks",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "footer"]
+  },
+  "blocks": [
+    {
+      "name": "Portrait Block",
+      "type": "portrait_block",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "label": "Title",
+          "default": "Title"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "people recommend calmfy for better sleep"
+        },
+        {
+          "type": "color_background",
+          "id": "card_background",
+          "label": "Card Background",
+          "default": "#F4F5F7"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text",
+          "default": "#334249"
+        }
+      ]
+    },
+    {
+      "name": "Landcape Block",
+      "type": "landscap_block",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "label": "Title",
+          "default": "Title"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "people recommend calmfy for better sleep"
+        },
+        {
+          "type": "color_background",
+          "id": "card_background",
+          "label": "Card Background",
+          "default": "#F4F5F7"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text",
+          "default": "#334249"
+        }
+      ]
+    },
+    {
+      "name": "Landcape Block Style 2",
+      "type": "landscap_block_style2",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "label": "Title",
+          "default": "Title"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "people recommend calmfy for better sleep"
+        },
+        {
+          "type": "color_background",
+          "id": "card_background",
+          "label": "Card Background",
+          "default": "#F4F5F7"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text",
+          "default": "#334249"
+        }
+      ]
+    },
+    {
+      "name": "Portrait Block Style 2",
+      "type": "portrait_block_style_2",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "label": "Title",
+          "default": "Title"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "people recommend calmfy for better sleep"
+        },
+        {
+          "type": "color_background",
+          "id": "card_background",
+          "label": "Card Background",
+          "default": "#F4F5F7"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text",
+          "default": "#334249"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Purpose to what they are looking for."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "what are you looking for?"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button",
+      "default": "Button Label"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+          "type": "select",
+          "id": "button_style",
+          "label": "Button style",
+          "options": [
+            {
+              "value": "primary",
+              "label": "Primary"
+            },
+            {
+              "value": "secondary",
+              "label": "Secondary"
+            }
+          ],
+          "default": "primary"
+    },
+    {
+      "type": "color_background",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 28
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Blocks"
+    }
+  ]
+}
+{% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 1929..1997
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 2648..2716
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 4226..4294
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 5383..5451
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 6759..6827
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 7851..7919
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 8697..8765
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 10212..10280
+{% endcomment %}

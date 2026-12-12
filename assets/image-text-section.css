@@ -1,0 +1,49 @@
+.image-with-text {
+    position: relative;
+    background-image: var(--bg-desktop);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+
+
+.text-heading{
+    font-size: 65px;
+    line-height: 70px;
+    margin-bottom: 27px;
+    font-weight: 500;
+}
+
+.image-text{
+    font-size: 24px;
+    line-height: 36px;
+    margin-bottom: 38px;
+    max-width: 845px;
+}
+
+@media screen and (max-width: 768px) {
+    .image-with-text {
+        background-image: var(--bg-mobile);
+        background-position: 75% 100%;
+    
+    }
+    .text-heading{
+        font-size: 38px;
+        line-height: 45px;
+        margin-bottom: 22px;
+    
+    }
+    .image-text{
+        font-size: 20px;
+        line-height: 32px;
+      margin-bottom: 29px;
+
+    }
+
+    .image--content{
+        margin-top: 20px;
+        text-align: center;
+    }
+}

@@ -1,0 +1,146 @@
+.trial-section {
+    display: flow-root;
+    background-color: #fff;
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    min-height: 500px;
+    background-size: 100% 100%;
+    padding: 187px 0 100px;
+}
+
+.trial-section .container{
+  display: flex;
+  flex-direction: row;
+  gap: 57.7px;
+}
+
+.trial-section .trial-container {
+    margin: 0;
+    flex-basis: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0;
+}
+
+.trial-section .image-section {
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trial-section .image-section > * {
+    z-index: 1;
+}
+
+.trial-section .text-title {
+    font-size: 65px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 27px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-wrap: nowrap;
+    line-height: 70px;
+}
+
+.trial-section .text-subtitle {
+    font-size: 4rem;
+    margin-bottom: 30px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.trial-section .text-content{
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    line-height: 36px;
+    max-width: 880px;
+}
+
+.trial-section .buy-button {
+    display: inline-block;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 20px;
+    max-width: max-content;
+}
+
+@media screen and (max-width: 1280px) {
+  .trial-section {
+    
+  }
+}
+
+@media screen and (max-width: 1150px) {
+ .trial-section {
+    background-size: auto calc(105% + 45px);
+    background-position: left 85% bottom 0%;
+    padding-top: 200px;
+    padding-bottom: 55px;
+  }
+  .trial-section .container {
+    flex-direction: column;
+    gap: 26px;
+  }
+  .trial-section .trial-container {
+    align-items: center;
+    text-align: center;
+    gap: 22px;
+  }
+  .trial-section .image-section {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .trial-section .text-title{
+    font-size: 44px;
+    margin-bottom: 0px;
+  }
+  .trial-section .text-subtitle{
+    font-size: 44px;
+  }
+  .trial-section .text-content{
+    font-size: 22px;
+    margin-bottom: 0px;
+    line-height: 1.8;
+  }
+  .trial-section .buy-button {
+    font-size: 19px;
+    line-height: 32px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .trial-section{
+    padding-top: 180px;
+    padding-bottom: 80px;
+  }
+  .trial-section .text-title{
+    font-size: 38px;
+  }
+  .trial-section .text-subtitle{
+    font-size: 38px;
+  }
+  .trial-section .text-content{
+    font-size: 20px;
+  }
+  .trial-section .buy-button {
+    font-size: 17px;
+    line-height: 32px;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .trial-section .text-title{
+    font-size: 30px;
+  }
+  .trial-section .text-subtitle{
+    font-size: 30px;
+  }
+  .trial-section .text-content{
+    font-size: 18px;
+  }
+}

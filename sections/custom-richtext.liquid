@@ -1,0 +1,226 @@
+{{ 'section-call-to-cation.css' | asset_url | stylesheet_tag }}
+
+<style>
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m}}px;
+  }
+  .section-{{ section.id }}-padding{
+       padding-bottom: {{ section.settings.padding_bottom_m}}px;
+    }
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+
+    }
+    .section-{{ section.id }}-padding{
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+</style>
+
+<section
+  class="call-to-cation section-{{ section.id }}-padding"
+  style="--bg-color:{{ section.settings.bg_color }}; --text-color: {{ section.settings.text_color}}"
+>
+  <div class="container">
+    <div class="row">
+      <div class="col-12 m-auto">
+
+      <div class="inner-wrapper">
+        {% if section.settings.heading %}
+          <div class="head-title">
+          {% if section.settings.poster_image != blank %}
+            <div class="headier_circular-image"> 
+            {% render 'resposive-img' with image, image: section.settings.poster_image %}
+            </div>
+          {% endif %}
+          {% if section.settings.heading != blank %}
+            <h2>{{ section.settings.heading }}</h2>
+          {% endif %}
+
+          {% assign sub_heading = section.settings.sub_heading  |  split: "and" %}
+          {% if sub_heading[0] != blank %}
+            <h2>{{ sub_heading[0] }}</h2>
+          {% endif %}
+
+            {% if section.settings.poster_image_2 != blank %}
+              <div class="headier_circular-image"> 
+              {% render 'resposive-img' with image, image: section.settings.poster_image_2 %}
+              </div>
+            {% endif %}
+            {% if sub_heading[1] != blank %}
+              <h2>{{ sub_heading[1]  |  prepend: 'and' }}</h2>
+            {% endif %}
+          </div>
+        {% endif %}
+
+        <div class="text-content">
+          <p>{{ section.settings.description }}</p>
+        </div>
+
+        <div class="button--wrap">
+          {%- if section.settings.button_text != blank -%}
+            <a
+              href="{{ section.settings.button_url }}"
+              class="btn--{{ section.settings.button_style }} btn--gradient-{{ section.settings.button_style }} btn-effect order-button"
+            >
+              {{- section.settings.button_text -}}
+            </a>
+          {%- endif -%}
+          {% if section.settings.cta_text != blank %}
+            <a href="{{ section.settings.cta_link }}" class="link-text">{{ section.settings.cta_text }}</a>
+          {% endif %}
+        </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Call to Action",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "poster_image",
+      "label": "Poster Image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Sleek, Comfy,"
+    },
+    {
+      "type": "image_picker",
+      "id": "poster_image_2",
+      "label": "Poster Image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "sub_heading",
+      "default": "Odorless, and Safe,",
+      "label": "Sub Heading",
+      "info": "If you want to showing image inside the sub heading text then Add 'and'. Image will be place before and"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "Etam egestas est nec ipsum auctor tempor. Vivamus tortor purus, dapibus vitae molestie semper, fringilla."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button",
+      "default": "Button Label"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "Button style",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "default": "primary"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Link Text",
+      "default": "30 Day Risk-Free Trial"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Link Url"
+    },
+    {
+      "type": "color_background",
+      "id": "background",
+      "label": "Background",
+      "default": "#EBEBEB"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 28
+    }
+  ],
+  "presets": [
+    {
+      "name": "Call to Action"
+    }
+  ]
+}
+{% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% render 'resposive-img' with image: section.settings.poster_image %}"
+  to: "{% render 'resposive-img' with image, image: section.settings.poster_image
+    %}"
+  position: 1030..1107
+- from: "{% render 'resposive-img' with image: section.settings.poster_image_2 %}"
+  to: "{% render 'resposive-img' with image, image: section.settings.poster_image_2
+    %}"
+  position: 1596..1675
+{% endcomment %}

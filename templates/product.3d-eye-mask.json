@@ -1,0 +1,719 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": true
+          }
+        },
+        "custom_review_PwD7NB": {
+          "type": "custom_review",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_cLWzEA": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "text_UrhzRQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>95 out of 100</strong> customers who used to experience broken sleep now report uninterrupted nights!</p>"
+          }
+        },
+        "text_kc7LKb": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<h6><strong>BUY 2 GET 1 FREE - SITE WIDE! </strong></h6>"
+          }
+        },
+        "feature_list_gi9hyb": {
+          "type": "feature_list",
+          "settings": {
+            "icon_1": "shopify://shop_images/1_c6756d28-ac8b-4842-99d3-9fae51ece339.png",
+            "icon__title_1": "100% Blackout",
+            "icon_2": "shopify://shop_images/no-preservatives.svg",
+            "icon__title_2": "Memory Foam",
+            "icon_3": "shopify://shop_images/3_57bd4fd5-83f2-42f1-a136-55957111fb84.png",
+            "icon__title_3": "Customisable Fit",
+            "icon_4": "shopify://shop_images/2_0c590dff-7e66-4219-ba3a-c9c26f754b27.png",
+            "icon__title_4": "Cooling Effect"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "delivery_t4VrhP": {
+          "type": "delivery",
+          "settings": {
+            "icon_1": "shopify://shop_images/Group_17_77bc5303-4ead-481d-8c51-e0178bea36ca.svg",
+            "icon__title_1": "<strong>Over 95% Recommend</strong>",
+            "icon_2": "shopify://shop_images/6_39880b85-f2c5-472b-abf1-7723a6e074d2.svg",
+            "icon__title_2": "<strong>Free AU </strong>Delivery",
+            "icon_3": "shopify://shop_images/2_4758d043-bb53-4058-9cfe-ae2448f765aa.svg",
+            "icon__title_3": "<strong>Guaranteed </strong>Results"
+          }
+        },
+        "text_zzPRdj": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Instant </em><em><strong>comfort</strong></em><em> & </em><em><strong>blackout</strong></em><em> from the very first </em><em><strong>night</strong></em><em>!</em></p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "custom_review_PwD7NB",
+        "judge_me_reviews_preview_badge_cLWzEA",
+        "text_UrhzRQ",
+        "text_kc7LKb",
+        "feature_list_gi9hyb",
+        "badges",
+        "description",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "delivery_t4VrhP",
+        "text_zzPRdj"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "rgba(0,0,0,0)",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "product_list_info_RzMBLR": {
+      "type": "product-list-info",
+      "blocks": {
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Deeper_Uninterrupted_Sleep.png",
+            "title": "Uninterrupted & deeper sleep",
+            "link_url": ""
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Wake_Up_Refreshed_bd2fed9b-20ef-4e43-ab26-f9fa61c8442a.png",
+            "title": "Wake up feeling fresh",
+            "link_url": ""
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/4_ac20ba29-1ea3-4bb1-b336-3ede6f61a9e9.png",
+            "title": "Perfect for travelling",
+            "link_url": ""
+          }
+        },
+        "category_RHqJyn": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/5_68bb38a5-242b-4b49-b38f-d6893b7963bd.png",
+            "title": "Blocks light in any situation",
+            "link_url": ""
+          }
+        },
+        "category_LtCPyN": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T111231.718.png",
+            "title": "Pressure free comfort",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_LkUB8L",
+        "category_XFCCJY",
+        "category_rfjCFM",
+        "category_RHqJyn",
+        "category_LtCPyN"
+      ],
+      "settings": {
+        "title": "The<strong> Benefits</strong>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background_image": "shopify://shop_images/Subtraction_2_949c204a-fbcc-426f-89f0-2c11ca922410.png",
+        "top_icon": "shopify://shop_images/Untitled_design_14_1f7552cc-d6c8-484c-9d7c-02464bdfb613.svg",
+        "bottom_icon": "shopify://shop_images/Untitled_design_19.svg",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 88,
+        "padding_bottom": 162,
+        "padding_top_m": 66,
+        "padding_bottom_m": 160
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "type": "text-with-icon",
+      "blocks": {
+        "icon_feature_R4wbr9": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/5.svg",
+            "feature_text": "Customisable Fit"
+          }
+        },
+        "icon_feature_CNnDy7": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/6.svg",
+            "feature_text": "100% Blackout"
+          }
+        },
+        "icon_feature_3aaHjm": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/svgviewer-output_3.svg",
+            "feature_text": "Memory Foam"
+          }
+        },
+        "icon_feature_GBAT9V": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/svgviewer-output_4.svg",
+            "feature_text": "Hypoallergenic"
+          }
+        },
+        "icon_feature_pgTiyN": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/8.svg",
+            "feature_text": "No Pressure"
+          }
+        },
+        "icon_feature_zwhm7E": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_27.svg",
+            "feature_text": "Cooling Effect"
+          }
+        }
+      },
+      "block_order": [
+        "icon_feature_R4wbr9",
+        "icon_feature_CNnDy7",
+        "icon_feature_3aaHjm",
+        "icon_feature_GBAT9V",
+        "icon_feature_pgTiyN",
+        "icon_feature_zwhm7E"
+      ],
+      "settings": {
+        "heading": "Why we're <strong>#1</strong>",
+        "description": "",
+        "price_info": "Under $1.49 per night",
+        "cta_text": "Try  Now",
+        "cta_link": "#main_product",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_image_with_text_RWif7X": {
+      "type": "custom-image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/g2w54g0q.png",
+        "image_mobile": "shopify://shop_images/g2w54g0q_f033e20c-b892-46cf-a451-9e43df9d0b2d.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "icon": "shopify://shop_images/Untitled_design_21.svg",
+        "image_ratio": "adapt",
+        "title": "<strong>NIGHTS RISK</strong> FREE TRIAL",
+        "text": "Try the <strong>3D Eye Mask </strong>absolutely <strong>risk-free</strong> for <strong>30</strong> <strong>nights</strong>. Enjoy better sleep and well-being, guaranteed!",
+        "button_text": "Order Eye Mask Now",
+        "button_url": "#main_product",
+        "button_style": "secondary",
+        "background_gradient": "#fff",
+        "text_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 80,
+        "padding_bottom_m": 108
+      }
+    },
+    "custom_multi_column_gtkDx9": {
+      "type": "custom-multi-column",
+      "blocks": {
+        "category_Nz4UcG": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_8.svg",
+            "title": "Adjust",
+            "heading_tag": "h2",
+            "content": "<p>Position the mask and adjust the strap for a comfortable, snug fit.</p>",
+            "link_url": ""
+          }
+        },
+        "category_tq7C9g": {
+          "type": "Category",
+          "settings": {
+            "spilit": true,
+            "image": "shopify://shop_images/svgviewer-output_9.svg",
+            "title": "RELAX",
+            "heading_tag": "h2",
+            "content": "<p>Feel the soft memory foam contour to your face, providing pressure-free comfort.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AM6jHQ": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_10.svg",
+            "title": "SLEEP",
+            "heading_tag": "h2",
+            "content": "<p>Enjoy complete darkness and drift into uninterrupted, deep sleep.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_Nz4UcG",
+        "category_tq7C9g",
+        "category_AM6jHQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p><strong>EASY AS 1, 2, 3...</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk-Free Trial",
+        "cta_link": "#image-with-text",
+        "top_icon": "shopify://shop_images/svgviewer-output_11.svg",
+        "desktop_column": "3",
+        "tab_column": "2",
+        "mobile_column": "1",
+        "background_gradient": "",
+        "text_color": "",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": true,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 10,
+        "padding_bottom_m": 20
+      }
+    },
+    "faq_rD7k8D": {
+      "type": "faq",
+      "blocks": {
+        "item_TbpXhD": {
+          "type": "item",
+          "settings": {
+            "title": "Does the mask block out all light?",
+            "content": "<p>Yes, the<strong> 3D Eye Mask</strong> is <strong>designed</strong> to provide complete <strong>darkness</strong>, thanks to its <strong>contoured fit </strong>and <strong>nose</strong> <strong>bridge</strong> design, ensuring <strong>no light</strong> seeps through for<strong> truly restful sleep.</strong></p><p></p>"
+          }
+        },
+        "item_rPY9RK": {
+          "type": "item",
+          "settings": {
+            "title": "Is it comfortable to wear all night?",
+            "content": "<p><strong>Absolutely</strong>! The <strong>soft memory foam </strong>and <strong>pressure-free design </strong>ensure you don't feel any <strong>pressure</strong> from the <strong>mask</strong>, allowing you to sleep comfortably through the <strong>night</strong>.</p><p></p>"
+          }
+        },
+        "item_zmDGiL": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use it while traveling?",
+            "content": "<p><strong>Definitely</strong>! <strong>Lightweight</strong> and <strong>compact</strong>, the<strong> 3D Eye Mask</strong> is perfect for <strong>on-the-go</strong> use, making it an <strong>essential</strong> <strong>travel companion</strong> for <strong>uninterrupted</strong> rest.</p><p></p>"
+          }
+        },
+        "item_xDx7RQ": {
+          "type": "item",
+          "settings": {
+            "title": "Is the mask suitable for side sleepers?",
+            "content": "<p>Yes, the contoured design is <strong>comfortable for side sleepers </strong>without shifting or causing discomfort.</p>"
+          }
+        },
+        "item_TErizk": {
+          "type": "item",
+          "settings": {
+            "title": "I have really sensitive skin, will this affect it in any way?",
+            "content": "<p>Our <strong>hypoallergenic</strong> <strong>materials</strong> are <strong>gentle</strong> on all <strong>skin types</strong>, ensuring <strong>irritation</strong>-free wear even for those with <strong>extremely sensitive skin.</strong></p>"
+          }
+        },
+        "item_QjXPGQ": {
+          "type": "item",
+          "settings": {
+            "title": "Can it be used by both men and women?",
+            "content": "<p><strong>Absolutely</strong>! The <strong>universal design </strong>fits <strong>all</strong> head sizes, making it a <strong>perfect</strong> <strong>sleep</strong> <strong>aid</strong> for anyone looking to <strong>improve their rest.</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_TbpXhD",
+        "item_rPY9RK",
+        "item_zmDGiL",
+        "item_xDx7RQ",
+        "item_TErizk",
+        "item_QjXPGQ"
+      ],
+      "settings": {
+        "full_width": true,
+        "bg_img": "shopify://shop_images/Subtraction_9_5fb2334c-0790-4746-a3fd-479b645b72d4.png",
+        "subheading": "",
+        "title": "<p>Have a <strong>question?</strong></p>",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "Contact Us",
+        "button_url": "shopify://pages/contact",
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "padding_top_m": 18,
+        "padding_bottom_m": 70,
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "scientifically_backed_WxLDFk": {
+      "type": "scientifically-backed",
+      "blocks": {
+        "feature_rBGHeq": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Designed By Experts"
+          }
+        },
+        "feature_KCaccR": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Breathable Mesh Fabric"
+          }
+        },
+        "feature_NddEx4": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Cooling Effect"
+          }
+        },
+        "feature_i3nLqX": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Complete Light Blocking"
+          }
+        },
+        "feature_chFdaA": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Pressure-Free Fit"
+          }
+        },
+        "feature_EwnnGL": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Machine-Washable"
+          }
+        },
+        "feature_467zAY": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "100+ 5 Star Reviews"
+          }
+        },
+        "feature_c8L4LP": {
+          "type": "feature",
+          "disabled": true,
+          "settings": {
+            "feature_text": "Over 96% Success Rate"
+          }
+        }
+      },
+      "block_order": [
+        "feature_rBGHeq",
+        "feature_KCaccR",
+        "feature_NddEx4",
+        "feature_i3nLqX",
+        "feature_chFdaA",
+        "feature_EwnnGL",
+        "feature_467zAY",
+        "feature_c8L4LP"
+      ],
+      "settings": {
+        "header_title": "Let's <strong>Compare</strong>",
+        "sub_title": "",
+        "calmfy_title": "Snooze Therapy",
+        "calmfy_button_text": "Buy Now",
+        "other_product_title": "Other Brands",
+        "cta_link": "#main_product",
+        "cta_text": "Try Now",
+        "cta_text_m": "Try Now",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 0
+      }
+    },
+    "17257999399b9856ff": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_q6R8kd": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_q6R8kd"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subtraction_9.svg",
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "nose_breathing_VGymeG": {
+      "type": "nose-breathing",
+      "blocks": {
+        "category_8kXDnU": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>NIGHT 1</p>",
+            "title": "Instant Comfort",
+            "heading_tag": "h5",
+            "content": "<p>Feel immediate relief with the pressure-free 3D design and complete darkness.</p>",
+            "link_url": ""
+          }
+        },
+        "category_GA7JF9": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 1</p>",
+            "title": "Deeper Sleep",
+            "heading_tag": "h5",
+            "content": "<p>Experience less waking up at night as the mask promotes better, uninterrupted sleep.</p>",
+            "link_url": ""
+          }
+        },
+        "category_kd4qfA": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>WEEK 2</p>",
+            "title": "Wake Refreshed",
+            "heading_tag": "h5",
+            "content": "<p>Start waking up feeling fully rested and energised, ready to take on the day.</p>",
+            "link_url": ""
+          }
+        },
+        "category_P3RDFX": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 3</p>",
+            "title": "Improved Mood & Focus",
+            "heading_tag": "h5",
+            "content": "<p>Enjoy reduced stress, better focus, and mental clarity thanks to consistent quality sleep.</p>",
+            "link_url": ""
+          }
+        },
+        "category_cHFiPf": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>MONTH 1</p>",
+            "title": "Long-Term Sleep Quality",
+            "heading_tag": "h5",
+            "content": "<p>Notice a lasting improvement in overall sleep patterns and increased energy levels.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AiWVMt": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>Month 3</p>",
+            "title": "Optimised Sleep Patterns",
+            "heading_tag": "h4",
+            "content": "<p>Achieve a routine of consistent deep sleep, leading to improved health, focus, and overall well-being.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_8kXDnU",
+        "category_GA7JF9",
+        "category_kd4qfA",
+        "category_P3RDFX",
+        "category_cHFiPf",
+        "category_AiWVMt"
+      ],
+      "settings": {
+        "title": "<p>WHAT TO <strong>EXPECT!</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "bottom_icon": "shopify://shop_images/Untitled_design_26.svg",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": false,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": false,
+        "padding_top": 80,
+        "padding_bottom": 90,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "type": "custom-richtext",
+      "settings": {
+        "heading": "<strong>Designed </strong>to",
+        "sub_heading": "<strong>Block Out Light</strong>",
+        "description": "",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "primary",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background": "",
+        "text_color": "",
+        "padding_top": 84,
+        "padding_bottom": 40,
+        "padding_top_m": 58,
+        "padding_bottom_m": 58
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_list_info_RzMBLR",
+    "text_with_icon_JF9P8y",
+    "custom_image_with_text_RWif7X",
+    "custom_multi_column_gtkDx9",
+    "faq_rD7k8D",
+    "scientifically_backed_WxLDFk",
+    "17257999399b9856ff",
+    "nose_breathing_VGymeG",
+    "custom_richtext_ktKYX4"
+  ]
+}

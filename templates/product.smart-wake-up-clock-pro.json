@@ -1,0 +1,726 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": true
+          }
+        },
+        "custom_review_GAaAdk": {
+          "type": "custom_review",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_cLWzEA": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "text_UrhzRQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>96%</strong> of users prefer our Smart Wake-Up Alarm Clock over their phone alarms</p>"
+          }
+        },
+        "feature_list_8GaVcq": {
+          "type": "feature_list",
+          "settings": {
+            "icon_1": "shopify://shop_images/20.svg",
+            "icon__title_1": "50+ Features",
+            "icon_2": "shopify://shop_images/21.svg",
+            "icon__title_2": "Natural Sunlight",
+            "icon_3": "shopify://shop_images/22.svg",
+            "icon__title_3": "Unique Design",
+            "icon_4": "shopify://shop_images/23.svg",
+            "icon__title_4": "App Compatible"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "delivery_t4VrhP": {
+          "type": "delivery",
+          "settings": {
+            "icon_1": "shopify://shop_images/Group_13_a3e2b570-bac4-49bd-b97a-98e9fddaf9e0.svg",
+            "icon__title_1": "<strong>1 Year </strong>Warranty",
+            "icon_2": "shopify://shop_images/Group_16_759acc05-0983-423a-bd20-78ab3a50a2ac.svg",
+            "icon__title_2": "<strong>Free AU</strong> Delivery",
+            "icon_3": "shopify://shop_images/Untitled_design_40.svg",
+            "icon__title_3": "<strong>Guaranteed </strong>Results"
+          }
+        },
+        "text_zzPRdj": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>30 Nights Risk Free Trial</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "custom_review_GAaAdk",
+        "judge_me_reviews_preview_badge_cLWzEA",
+        "text_UrhzRQ",
+        "feature_list_8GaVcq",
+        "badges",
+        "description",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "delivery_t4VrhP",
+        "text_zzPRdj"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "rgba(0,0,0,0)",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "product_list_info_RzMBLR": {
+      "type": "product-list-info",
+      "blocks": {
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T124827.153.png",
+            "title": "Wake up naturally feeling refreshed",
+            "link_url": ""
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/beautiful-young-girl-lying-bed_6d51c3f9-7a89-4529-8c50-c67cfc1ae87d.png",
+            "title": "Increased energy levels every morning",
+            "link_url": ""
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/8whuyh0a_94be2a4e-5800-4af1-b4fe-591528d61cbe.png",
+            "title": "Experience calmer, quieter wake-ups",
+            "link_url": ""
+          }
+        },
+        "category_GVCR3T": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T123926.828.png",
+            "title": "Promotes healthier and deeper sleep habits",
+            "link_url": ""
+          }
+        },
+        "category_cBAxAJ": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Wake_Up_Refreshed.png",
+            "title": "Follow a perfect wake-up routine",
+            "link_url": ""
+          }
+        },
+        "category_RHqJyn": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T104658.983.png",
+            "title": "Wake up feeling more fresh and energised",
+            "link_url": ""
+          }
+        },
+        "category_kzzgx4": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T123800.039.png",
+            "title": "Fall asleep faster with relaxing ambient sounds",
+            "link_url": ""
+          }
+        },
+        "category_KFDH9p": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/4.png",
+            "title": "Boost productivity with better mornings",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_LkUB8L",
+        "category_XFCCJY",
+        "category_rfjCFM",
+        "category_GVCR3T",
+        "category_cBAxAJ",
+        "category_RHqJyn",
+        "category_kzzgx4",
+        "category_KFDH9p"
+      ],
+      "settings": {
+        "title": "The<strong> Benefits</strong>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk Free Trial",
+        "cta_link": "#image-with-text",
+        "background_image": "shopify://shop_images/Subtraction_2_949c204a-fbcc-426f-89f0-2c11ca922410.png",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 88,
+        "padding_bottom": 162,
+        "padding_top_m": 66,
+        "padding_bottom_m": 160
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "type": "text-with-icon",
+      "blocks": {
+        "icon_feature_R4wbr9": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_41.svg",
+            "feature_text": "Replicates Sunlight"
+          }
+        },
+        "icon_feature_CNnDy7": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_42.svg",
+            "feature_text": "Smart Compatibility"
+          }
+        },
+        "icon_feature_3aaHjm": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_44.svg",
+            "feature_text": "App Compatible"
+          }
+        },
+        "icon_feature_GBAT9V": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_45.svg",
+            "feature_text": "Touchscreen"
+          }
+        },
+        "icon_feature_pgTiyN": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_46.svg",
+            "feature_text": "Unique Design"
+          }
+        },
+        "icon_feature_zwhm7E": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_48.svg",
+            "feature_text": "Superior Sound"
+          }
+        }
+      },
+      "block_order": [
+        "icon_feature_R4wbr9",
+        "icon_feature_CNnDy7",
+        "icon_feature_3aaHjm",
+        "icon_feature_GBAT9V",
+        "icon_feature_pgTiyN",
+        "icon_feature_zwhm7E"
+      ],
+      "settings": {
+        "heading": "Why we're <strong>#1</strong>",
+        "description": "",
+        "price_info": "",
+        "cta_text": "Order Now",
+        "cta_link": "#main_product",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_image_with_text_RWif7X": {
+      "type": "custom-image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/g2w54g0q.png",
+        "image_mobile": "shopify://shop_images/g2w54g0q_f033e20c-b892-46cf-a451-9e43df9d0b2d.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "image_ratio": "adapt",
+        "title": "<strong>NIGHTS RISK</strong> FREE TRIAL",
+        "text": "Try the <strong>Wake Up Alarm Clock </strong>absolutely <strong>risk-free</strong> for <strong>30</strong> <strong>nights</strong>. Enjoy better sleep and well-being, guaranteed.",
+        "button_text": "Order Now",
+        "button_url": "#main_product",
+        "button_style": "secondary",
+        "background_gradient": "#fff",
+        "text_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 22,
+        "padding_top_m": 14,
+        "padding_bottom_m": 58
+      }
+    },
+    "custom_multi_column_gtkDx9": {
+      "type": "custom-multi-column",
+      "blocks": {
+        "category_Nz4UcG": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_8.svg",
+            "title": "SET",
+            "heading_tag": "h2",
+            "content": "<p>Adjust your alarms and preferences</p>",
+            "link_url": ""
+          }
+        },
+        "category_tq7C9g": {
+          "type": "Category",
+          "settings": {
+            "spilit": true,
+            "image": "shopify://shop_images/svgviewer-output_9.svg",
+            "title": "RELAX",
+            "heading_tag": "h2",
+            "content": "<p>Drift off with soothing lights and sounds</p>",
+            "link_url": ""
+          }
+        },
+        "category_AM6jHQ": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_10.svg",
+            "title": "WAKE",
+            "heading_tag": "h2",
+            "content": "<p>Rise gently with light and sound</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_Nz4UcG",
+        "category_tq7C9g",
+        "category_AM6jHQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p><strong>How to</strong> use it</p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Try Calmfy Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk-Free Trial",
+        "cta_link": "#image-with-text",
+        "top_icon": "shopify://shop_images/svgviewer-output_11.svg",
+        "desktop_column": "3",
+        "tab_column": "2",
+        "mobile_column": "1",
+        "background_gradient": "",
+        "text_color": "",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": true,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 10,
+        "padding_bottom_m": 20
+      }
+    },
+    "faq_rD7k8D": {
+      "type": "faq",
+      "blocks": {
+        "item_TbpXhD": {
+          "type": "item",
+          "settings": {
+            "title": "How does the Smart Wake-Up Alarm Clock Pro help me wake up more naturally?",
+            "content": "<p>The clock uses a combination of gentle light and sound, gradually increasing in intensity to simulate a natural sunrise, helping you wake up feeling refreshed rather than jolted by a loud alarm.</p>"
+          }
+        },
+        "item_rPY9RK": {
+          "type": "item",
+          "settings": {
+            "title": "Can I customise the light and sound settings to match my preferences?",
+            "content": "<p>Yes, you can <strong>fully</strong> customise both the <strong>light brightness</strong> and sound volume. There are <strong>multiple</strong> <strong>light</strong> tones and<strong> natural sound</strong> <strong>options</strong> to choose from, allowing you to tailor the <strong>wake-up</strong> <strong>experience</strong> to your <strong>liking</strong>.</p>"
+          }
+        },
+        "item_zmDGiL": {
+          "type": "item",
+          "settings": {
+            "title": "Does the Smart Wake-Up Alarm Clock Pro have white noise or sleep aids?",
+            "content": "<p>Absolutely! The clock comes with built-in white noise and soothing sleep sounds to help you relax and fall asleep faster. You can set the sounds to automatically turn off after a certain period.</p>"
+          }
+        },
+        "item_xDx7RQ": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use the clock as a bedside speaker for music or podcasts?",
+            "content": "<p>Yes, the clock includes <strong>Bluetooth</strong> <strong>functionality</strong>, so you can <strong>connect</strong> your <strong>smartphone</strong> or other <strong>devices</strong> to play your <strong>favourite</strong> music, <strong>podcasts</strong>, or <strong>audiobooks</strong> directly through its high-<strong>quality</strong> <strong>speakers</strong>.</p>"
+          }
+        },
+        "item_TErizk": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use the alarm clock for naps or quick breaks?",
+            "content": "<p>Yes, there is a <strong>dedicated</strong> <strong>nap</strong> mode that allows you to set <strong>shorter</strong> alarms for <strong>power</strong> naps, ensuring you <strong>wake up</strong> at the <strong>perfect</strong> time to stay <strong>energised</strong>.</p>"
+          }
+        },
+        "item_QjXPGQ": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use the Alarm Clock as a nightlight?",
+            "content": "<p>Yes! You can use it as a <strong>soothing</strong> <strong>bedside</strong> <strong>lamp</strong> with <strong>adjustable</strong> light <strong>settings</strong> that create the <strong>perfect</strong> <strong>mood</strong> for <strong>reading</strong> or relaxing in bed before <strong>sleep</strong>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_TbpXhD",
+        "item_rPY9RK",
+        "item_zmDGiL",
+        "item_xDx7RQ",
+        "item_TErizk",
+        "item_QjXPGQ"
+      ],
+      "settings": {
+        "full_width": true,
+        "bg_img": "shopify://shop_images/Subtraction_9_5fb2334c-0790-4746-a3fd-479b645b72d4.png",
+        "subheading": "",
+        "title": "<p>Have a <strong>question?</strong></p>",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "Contact Us",
+        "button_url": "shopify://pages/contact",
+        "padding_top": 4,
+        "padding_bottom": 14,
+        "padding_top_m": 0,
+        "padding_bottom_m": 70,
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "scientifically_backed_WxLDFk": {
+      "type": "scientifically-backed",
+      "blocks": {
+        "feature_rBGHeq": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Designed By Experts"
+          }
+        },
+        "feature_KCaccR": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Compatible -Alexa, Google"
+          }
+        },
+        "feature_i3nLqX": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "White Noise Sounds"
+          }
+        },
+        "feature_chFdaA": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Bluetooth Connectivity"
+          }
+        },
+        "feature_EwnnGL": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Touchscreen & App"
+          }
+        },
+        "feature_467zAY": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Daylight Adjustments"
+          }
+        },
+        "feature_c8L4LP": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Gradual Light Wake Up"
+          }
+        }
+      },
+      "block_order": [
+        "feature_rBGHeq",
+        "feature_KCaccR",
+        "feature_i3nLqX",
+        "feature_chFdaA",
+        "feature_EwnnGL",
+        "feature_467zAY",
+        "feature_c8L4LP"
+      ],
+      "settings": {
+        "header_title": "Let's <strong>Compare</strong>",
+        "sub_title": "",
+        "calmfy_title": "Snooze Therapy",
+        "calmfy_button_text": "Buy Now",
+        "other_product_title": "Other Brands",
+        "cta_link": "#main_product",
+        "cta_text": "Order Now",
+        "cta_text_m": "Order Now",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 0
+      }
+    },
+    "17257999399b9856ff": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_q6R8kd": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_q6R8kd"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subtraction_9.svg",
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "nose_breathing_VGymeG": {
+      "type": "nose-breathing",
+      "blocks": {
+        "category_8kXDnU": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>NIGHT 1</p>",
+            "title": "Gentle Wake-Up",
+            "heading_tag": "h5",
+            "content": "<p>Experience a calm, natural wake-up without the shock of loud alarms.</p>",
+            "link_url": ""
+          }
+        },
+        "category_GA7JF9": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 1</p>",
+            "title": "Steady Energy",
+            "heading_tag": "h5",
+            "content": "<p>Feel more consistent energy throughout the day with smoother mornings.</p>",
+            "link_url": ""
+          }
+        },
+        "category_kd4qfA": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p><strong>WEEK 2</strong></p>",
+            "title": "Reduced Stress",
+            "heading_tag": "h5",
+            "content": "<p>Start your days feeling calmer and more in control with less morning stress.</p>",
+            "link_url": ""
+          }
+        },
+        "category_P3RDFX": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 3</p>",
+            "title": "Boosted Focus",
+            "heading_tag": "h5",
+            "content": "<p>Notice improved concentration and productivity as your mornings become more peaceful.</p>",
+            "link_url": ""
+          }
+        },
+        "category_cHFiPf": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>MONTH 1</p>",
+            "title": "Better Sleep Cycle",
+            "heading_tag": "h5",
+            "content": "<p>Enjoy a more regular sleep pattern and easier, natural wake-ups.</p>",
+            "link_url": ""
+          }
+        },
+        "category_6CgEPR": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>Month 3</p>",
+            "title": "Refreshed Mornings, Daily Energy",
+            "heading_tag": "h4",
+            "content": "<p>Wake up effortlessly and feel energised throughout the day, with long-term sleep improvements.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_8kXDnU",
+        "category_GA7JF9",
+        "category_kd4qfA",
+        "category_P3RDFX",
+        "category_cHFiPf",
+        "category_6CgEPR"
+      ],
+      "settings": {
+        "title": "<p>WHAT TO <strong>EXPECT!</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": false,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": false,
+        "padding_top": 80,
+        "padding_bottom": 90,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "type": "custom-richtext",
+      "settings": {
+        "heading": "<strong>Highly Rated</strong> Wake Up <strong>Alarm Clock Pro</strong>",
+        "sub_heading": "",
+        "description": "",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "primary",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background": "",
+        "text_color": "",
+        "padding_top": 84,
+        "padding_bottom": 40,
+        "padding_top_m": 58,
+        "padding_bottom_m": 58
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_list_info_RzMBLR",
+    "text_with_icon_JF9P8y",
+    "custom_image_with_text_RWif7X",
+    "custom_multi_column_gtkDx9",
+    "faq_rD7k8D",
+    "scientifically_backed_WxLDFk",
+    "17257999399b9856ff",
+    "nose_breathing_VGymeG",
+    "custom_richtext_ktKYX4"
+  ]
+}

@@ -1,0 +1,717 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": true
+          }
+        },
+        "custom_review_GAaAdk": {
+          "type": "custom_review",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_cLWzEA": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "text_UrhzRQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>NHS Approved & Recommended</strong> to combat<strong> </strong>winter blues, boost productivity & overall mood!</p>"
+          }
+        },
+        "text_VkYffh": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p><strong>BUY 2 GET 1 FREE - SITE WIDE!</strong></p>"
+          }
+        },
+        "feature_list_8GaVcq": {
+          "type": "feature_list",
+          "settings": {
+            "icon_1": "shopify://shop_images/8_a89791c0-42a4-4ac0-9195-fd8c859ceba3.svg",
+            "icon__title_1": "50+ Benefits",
+            "icon_2": "shopify://shop_images/Untitled_design_86.svg",
+            "icon__title_2": "10,000 LUX",
+            "icon_3": "shopify://shop_images/Group_2.svg",
+            "icon__title_3": "Treats S.A.D",
+            "icon_4": "shopify://shop_images/14_29d66f57-ee48-4fdf-9a02-c62219e7c675.svg",
+            "icon__title_4": "Improve Sleep"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "delivery_t4VrhP": {
+          "type": "delivery",
+          "settings": {
+            "icon_1": "shopify://shop_images/Group_13_a3e2b570-bac4-49bd-b97a-98e9fddaf9e0.svg",
+            "icon__title_1": "<strong>1 Year </strong>Warranty",
+            "icon_2": "shopify://shop_images/Group_16_759acc05-0983-423a-bd20-78ab3a50a2ac.svg",
+            "icon__title_2": "<strong>Free AU </strong>Delivery",
+            "icon_3": "shopify://shop_images/Untitled_design_40.svg",
+            "icon__title_3": "<strong>Guaranteed </strong>Results"
+          }
+        },
+        "text_zzPRdj": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>30 Nights Risk Free Trial</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "custom_review_GAaAdk",
+        "judge_me_reviews_preview_badge_cLWzEA",
+        "text_UrhzRQ",
+        "text_VkYffh",
+        "feature_list_8GaVcq",
+        "badges",
+        "description",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "delivery_t4VrhP",
+        "text_zzPRdj"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "contained",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "rgba(0,0,0,0)",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "product_list_info_RzMBLR": {
+      "type": "product-list-info",
+      "blocks": {
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T165953.745.png",
+            "title": "Seasonal Affective Disorder",
+            "link_url": ""
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T165932.667.png",
+            "title": "Jet Lag",
+            "link_url": ""
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T170515.807.png",
+            "title": "Low Energy Levels",
+            "link_url": ""
+          }
+        },
+        "category_GVCR3T": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T170021.593.png",
+            "title": "Mood Swings",
+            "link_url": ""
+          }
+        },
+        "category_cBAxAJ": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T170105.386.png",
+            "title": "Lack Of Focus",
+            "link_url": ""
+          }
+        },
+        "category_RHqJyn": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T170130.151.png",
+            "title": "Anxiety & Stress",
+            "link_url": ""
+          }
+        },
+        "category_kzzgx4": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T170209.155_1.png",
+            "title": "Sleep Disorders",
+            "link_url": ""
+          }
+        },
+        "category_KFDH9p": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T170347.138.png",
+            "title": "Mental Health Issues",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_LkUB8L",
+        "category_XFCCJY",
+        "category_rfjCFM",
+        "category_GVCR3T",
+        "category_cBAxAJ",
+        "category_RHqJyn",
+        "category_kzzgx4",
+        "category_KFDH9p"
+      ],
+      "settings": {
+        "title": "WE CAN <strong>SOLVE</strong>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Days Risk Free Trial",
+        "cta_link": "#image-with-text",
+        "background_image": "shopify://shop_images/Subtraction_2_949c204a-fbcc-426f-89f0-2c11ca922410.png",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 88,
+        "padding_bottom": 162,
+        "padding_top_m": 66,
+        "padding_bottom_m": 160
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "type": "text-with-icon",
+      "blocks": {
+        "icon_feature_R4wbr9": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_41.svg",
+            "feature_text": "Replicates Sunlight"
+          }
+        },
+        "icon_feature_CNnDy7": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_52.svg",
+            "feature_text": "Treats S.A.D"
+          }
+        },
+        "icon_feature_3aaHjm": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_53.svg",
+            "feature_text": "100% UV-Free"
+          }
+        },
+        "icon_feature_GBAT9V": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_54.svg",
+            "feature_text": "Adjustable Brightness"
+          }
+        },
+        "icon_feature_pgTiyN": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_55.svg",
+            "feature_text": "Portable & Compact"
+          }
+        },
+        "icon_feature_zwhm7E": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_48.svg",
+            "feature_text": "White Noise Sounds"
+          }
+        }
+      },
+      "block_order": [
+        "icon_feature_R4wbr9",
+        "icon_feature_CNnDy7",
+        "icon_feature_3aaHjm",
+        "icon_feature_GBAT9V",
+        "icon_feature_pgTiyN",
+        "icon_feature_zwhm7E"
+      ],
+      "settings": {
+        "heading": "Why we're <strong>#1</strong>",
+        "description": "",
+        "price_info": "",
+        "cta_text": "Order Now",
+        "cta_link": "#main_product",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_image_with_text_RWif7X": {
+      "type": "custom-image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/g2w54g0q.png",
+        "image_mobile": "shopify://shop_images/g2w54g0q_f033e20c-b892-46cf-a451-9e43df9d0b2d.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "image_ratio": "adapt",
+        "title": "<strong>DAYS RISK</strong> FREE TRIAL",
+        "text": "Try the <strong>S.A.D Lamp Pro</strong> absolutely <strong>risk-free</strong> for <strong>30 days</strong>. <strong>Experience</strong> improved <strong>mood</strong> and <strong>energy</strong>, or your <strong>money back!</strong>",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "secondary",
+        "background_gradient": "#fff",
+        "text_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 76,
+        "padding_top_m": 0,
+        "padding_bottom_m": 108
+      }
+    },
+    "custom_multi_column_gtkDx9": {
+      "type": "custom-multi-column",
+      "blocks": {
+        "category_Nz4UcG": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_8.svg",
+            "title": "PLACE",
+            "heading_tag": "h2",
+            "content": "<p>Place the lamp where it can shine directly on you for maximum effect.</p>",
+            "link_url": ""
+          }
+        },
+        "category_tq7C9g": {
+          "type": "Category",
+          "settings": {
+            "spilit": true,
+            "image": "shopify://shop_images/svgviewer-output_9.svg",
+            "title": "Set",
+            "heading_tag": "h2",
+            "content": "<p>Choose your preferred brightness, timer, and sound settings to personalise your session.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AM6jHQ": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_10.svg",
+            "title": "Relax",
+            "heading_tag": "h2",
+            "content": "<p>Sit back, let the natural light and calming sounds lift your mood and boost your energy.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_Nz4UcG",
+        "category_tq7C9g",
+        "category_AM6jHQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p><strong>how to </strong>USE</p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "30 Days Risk-Free Trial",
+        "cta_link": "#image-with-text",
+        "top_icon": "shopify://shop_images/svgviewer-output_11.svg",
+        "desktop_column": "3",
+        "tab_column": "2",
+        "mobile_column": "1",
+        "background_gradient": "",
+        "text_color": "",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": true,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 10,
+        "padding_bottom_m": 20
+      }
+    },
+    "faq_rD7k8D": {
+      "type": "faq",
+      "blocks": {
+        "item_TbpXhD": {
+          "type": "item",
+          "settings": {
+            "title": "How long should I use the lamp each day?",
+            "content": "<p>For <strong>10,000 LUX brightness</strong>, use the lamp for <strong>30 minutes</strong> at a distance of 20 cm. A<strong>t 5,000 LUX</strong> (30 cm away), use it for <strong>30–60 minutes</strong>, and for <strong>2,500 LUX</strong> (50 cm away), use it for <strong>60–120</strong> minutes. Adjust based on your distance and desired brightness.</p>"
+          }
+        },
+        "item_rPY9RK": {
+          "type": "item",
+          "settings": {
+            "title": "How does the SAD Lamp Pro promote vitamin D?",
+            "content": "<p>The <strong>SAD Lamp Pro</strong> recreates the effects of<strong> natural sunlight</strong>, which helps <strong>stimulate</strong> <strong>vitamin D</strong> production in your body. While the light itself is <strong>UV-free</strong>, it mimics <strong>sunlight</strong> to support your body's <strong>natural</strong> processes, <strong>improving mood</strong> and <strong>energy</strong> <strong>levels</strong>.</p>"
+          }
+        },
+        "item_zmDGiL": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use the lamp while working?",
+            "content": "<p><strong>Absolutely!</strong> The lamp is <strong>designed</strong> to be used during <strong>work</strong> or <strong>other</strong> <strong>activities</strong> to help <strong>increase</strong> <strong>focus</strong> and <strong>energy</strong>.</p><p></p>"
+          }
+        },
+        "item_xDx7RQ": {
+          "type": "item",
+          "settings": {
+            "title": "Can I adjust the brightness & colour?",
+            "content": "<p>Yes, the <strong>SAD Lamp Pro</strong> allows you to <strong>adjust</strong> both the <strong>brightness</strong> and <strong>col</strong>our <strong>temperature</strong>, giving you complete <strong>control</strong> over your <strong>light</strong> <strong>therapy</strong> <strong>session</strong> to match your <strong>comfort</strong> and needs.</p>"
+          }
+        },
+        "item_TErizk": {
+          "type": "item",
+          "settings": {
+            "title": "Does it come with a timer?",
+            "content": "<p>Yes, the <strong>lamp</strong> includes a <strong>timer</strong> with <strong>multiple</strong> settings, allowing you to set the <strong>duration</strong> of your <strong>session</strong> from <strong>10 to 60 minutes.</strong></p>"
+          }
+        },
+        "item_QjXPGQ": {
+          "type": "item",
+          "settings": {
+            "title": "Is the light safe for my eyes?",
+            "content": "<p>Yes, the light is<strong> UV-free </strong>and <strong>safe</strong> for your <strong>eyes</strong> when used at the <strong>recommended distance.</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_TbpXhD",
+        "item_rPY9RK",
+        "item_zmDGiL",
+        "item_xDx7RQ",
+        "item_TErizk",
+        "item_QjXPGQ"
+      ],
+      "settings": {
+        "full_width": true,
+        "bg_img": "shopify://shop_images/Subtraction_9_5fb2334c-0790-4746-a3fd-479b645b72d4.png",
+        "subheading": "",
+        "title": "<p>Have a <strong>question?</strong></p>",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "CONTACT US",
+        "button_url": "shopify://pages/contact",
+        "padding_top": 0,
+        "padding_bottom": 30,
+        "padding_top_m": 0,
+        "padding_bottom_m": 70,
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "scientifically_backed_WxLDFk": {
+      "type": "scientifically-backed",
+      "blocks": {
+        "feature_rBGHeq": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "10,000 LUX Light"
+          }
+        },
+        "feature_KCaccR": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "40+ Health Benefits"
+          }
+        },
+        "feature_i3nLqX": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Source Of Vitamin D"
+          }
+        },
+        "feature_chFdaA": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Energy Efficient A++"
+          }
+        },
+        "feature_EwnnGL": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "UV-Free Light"
+          }
+        },
+        "feature_467zAY": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "10+ White Noise Tracks"
+          }
+        },
+        "feature_c8L4LP": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "NHS Approved"
+          }
+        }
+      },
+      "block_order": [
+        "feature_rBGHeq",
+        "feature_KCaccR",
+        "feature_i3nLqX",
+        "feature_chFdaA",
+        "feature_EwnnGL",
+        "feature_467zAY",
+        "feature_c8L4LP"
+      ],
+      "settings": {
+        "header_title": "LET'S <strong>COMPARE</strong>",
+        "sub_title": "",
+        "calmfy_title": "Snooze Therapy",
+        "calmfy_button_text": "Buy Now",
+        "other_product_title": "Other Brands",
+        "cta_link": "#main_product",
+        "cta_text": "Order Now",
+        "cta_text_m": "Order Now",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 0
+      }
+    },
+    "17257999399b9856ff": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_q6R8kd": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_q6R8kd"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subtraction_9.svg",
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "nose_breathing_VGymeG": {
+      "type": "nose-breathing",
+      "blocks": {
+        "category_8kXDnU": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>DAY 1</p>",
+            "title": "Feel Brighter",
+            "heading_tag": "h5",
+            "content": "<p>Experience an instant mood lift and a boost in energy after your first session.</p>",
+            "link_url": ""
+          }
+        },
+        "category_GA7JF9": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>DAY 5</p>",
+            "title": "Improved Focus",
+            "heading_tag": "h5",
+            "content": "<p>Notice better concentration and mental clarity, helping you stay productive throughout the day.</p>",
+            "link_url": ""
+          }
+        },
+        "category_kd4qfA": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p><strong>DAY 10</strong></p>",
+            "title": "More Energy",
+            "heading_tag": "h5",
+            "content": "<p>Start feeling more consistent energy levels, reducing afternoon slumps and fatigue.</p>",
+            "link_url": ""
+          }
+        },
+        "category_P3RDFX": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>DAY 20</p>",
+            "title": "Reduced Stress",
+            "heading_tag": "h5",
+            "content": "<p>Feel calmer and more balanced as light therapy helps reduce daily stress and anxiety.</p>",
+            "link_url": ""
+          }
+        },
+        "category_cHFiPf": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<h3>DAY 30</h3><p></p>",
+            "title": "Elevated Mood",
+            "heading_tag": "h5",
+            "content": "<p>Enjoy an overall improvement in your mood and well-being, with better sleep and energy.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_8kXDnU",
+        "category_GA7JF9",
+        "category_kd4qfA",
+        "category_P3RDFX",
+        "category_cHFiPf"
+      ],
+      "settings": {
+        "title": "<p>WHAT TO <strong>EXPECT!</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": false,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": false,
+        "padding_top": 80,
+        "padding_bottom": 90,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "type": "custom-richtext",
+      "settings": {
+        "heading": "<strong>Elevate your mood</strong>",
+        "sub_heading": "<strong>Anytime, Anywhere!</strong>",
+        "description": "",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "primary",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background": "",
+        "text_color": "",
+        "padding_top": 84,
+        "padding_bottom": 40,
+        "padding_top_m": 58,
+        "padding_bottom_m": 58
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_list_info_RzMBLR",
+    "text_with_icon_JF9P8y",
+    "custom_image_with_text_RWif7X",
+    "custom_multi_column_gtkDx9",
+    "faq_rD7k8D",
+    "scientifically_backed_WxLDFk",
+    "17257999399b9856ff",
+    "nose_breathing_VGymeG",
+    "custom_richtext_ktKYX4"
+  ]
+}

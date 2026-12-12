@@ -1,0 +1,32 @@
+
+
+.icon-flex-wrap{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.icon-image{
+    max-width: 62px;
+}
+.icon-card__title{
+    margin-top: 6px;
+    font-size: 24px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+
+
+
+@media screen and (max-width: 769px) {
+
+    .icon-flex__item{
+        flex: 1 0 47%;
+    }
+
+    .icon-flex-wrap {
+        gap: 20px;
+    }
+}

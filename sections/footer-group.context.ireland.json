@@ -1,0 +1,32 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "footer-group.json",
+  "context": {
+    "market": "ireland"
+  },
+  "sections": {
+    "footer": {
+      "settings": {},
+      "blocks": {
+        "text": {
+          "settings": {
+            "content": "<p>Email address: support@snoozetherapy.ie<br/><br/>Business address:<br/>Snooze Therapy, 77 Lower Camden Street, Dublin D02 XE80, Ireland</p>"
+          }
+        },
+        "links_GnKPFK": {
+          "settings": {
+            "menu": "footer-menu-ie"
+          }
+        }
+      }
+    }
+  }
+}

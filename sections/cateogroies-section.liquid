@@ -1,0 +1,403 @@
+{{ 'categories-section.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+  #shopify-section-{{ section.id }} .categories {
+    {%- if section.settings.text_color != blank -%}
+    color: {{ section.settings.text_color }};
+    {%- endif -%}
+    {%- if section.settings.background_gradient != blank -%}
+    background: {{ section.settings.background_gradient }};
+    {%- endif -%}
+  }
+
+
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m}}px;
+
+  }
+  .section-{{ section.id }}-padding{
+       padding-bottom: {{ section.settings.padding_bottom_m}}px;
+    }
+  @media screen and (min-width: 750px) {
+
+
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+
+    }
+
+    .section-{{ section.id }}-padding{
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{% endstyle %}
+
+<div class="categories  section-{{ section.id }}-padding ">
+  <div class="container">
+    {%- if section.settings.title != blank -%}
+      <h2 class="head-title">
+        {{ section.settings.title }}
+      </h2>
+    {%- endif -%}
+
+    {%- if section.blocks.size > 0 -%}
+      {% liquid
+        assign desktop_column = section.settings.desktop_column
+        assign tab_column = section.settings.tab_column
+        assign mobile_column = section.settings.mobile_column
+
+        assign enable_pagination = section.settings.enable_pagination
+        assign enable_pagination_mobile = section.settings.enable_pagination_mobile
+        assign enable_navigation_desktop = section.settings.enable_navigation_desktop
+        assign enable_navigation = section.settings.enable_navigation
+        assign autoplay = section.settings.autoplay_enabled
+        assign loop = section.settings.loop_enabled
+        assign delay = section.settings.autoplay_timeout | times: 1000
+        assign freemode = false
+      %}
+      <slideshow-swiper>
+        <div
+          class="slideshow__swiper swiper category-slider  {%if enable_pagination_mobile %} pagination_mobile__only {% endif %} {%if enable_navigation_desktop %} navigation_desktop__only {% endif %}"
+          data-centeredslides="false"
+          data-slidesDesktop="{{desktop_column}}"
+          data-slidesTab="{{tab_column}}"
+          data-slidesMobile="{{mobile_column}}"
+          data-autoPlay="{{ autoplay }}"
+          data-delay="{{ delay }}"
+          data-loop="{{ loop }}"
+          data-freemode="{{ freemode }}"
+          data-freemomentum="false"
+          data-mousewheel="false"
+          data-desktopspace="0"
+          data-tabspace="0"
+          data-mobilespace="0"
+        >
+          <div class="swiper-wrapper grid-row category-row row row-cols-lg-{{ section.settings.desktop_column }} row-cols-md-{{ tab_column }}  row-cols-{{mobile_column}}">
+            {%- for block in section.blocks -%}
+              <div class="swiper-slide col">
+                <div class="slide-card">
+                  {% if block.settings.image != blank %}
+                    {% assign ratio = block.settings.image.aspect_ratio %}
+                  {% else %}
+                    {% assign ratio = 1 %}
+                  {% endif %}
+
+                  {% if block.settings.link_url != blank %}
+                    <a href="{{ block.settings.link_url }}" class="d-block">
+                  {% endif %}
+                  <div
+                    class="media media--transparent media--{{ section.settings.image_ratio }}"
+                    {% if section.settings.image_ratio == 'adapt' %}
+                      style="padding-bottom: {{ 1 | divided_by: ratio | times: 100 }}%;"
+                    {% endif %}
+                  >
+                    {% if block.settings.image != blank %}
+                      {% render 'resposive-img' with image, image: block.settings.image %}
+
+                    {% else %}
+                      {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+                  {% if block.settings.link_url != blank %} </a> {% endif %}
+
+                  <div class="slide-card__content">
+                    {% if block.settings.title != blank %}
+                      <a href="{{ block.settings.link_url }}">
+                        <h3 class="slide-card__title">{{ block.settings.title }}</h3>
+                      </a>
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+            {%- endfor -%}
+          </div>
+
+          {% if enable_navigation or enable_navigation_desktop %}
+            <div class="swiper-navigation-wrapper ">
+              <div class="swiper-button-prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18.194" height="30.731" viewBox="0 0 18.194 30.731">
+                  <path id="Path_29" data-name="Path 29" d="M5160.061,2295.912l-13.952,13.951,13.952,13.952" transform="translate(-5143.281 -2294.498)" fill="none" stroke="currentcolor" stroke-width="4"/>
+                </svg>
+              </div>
+              <div class="swiper-button-next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18.194" height="30.731" viewBox="0 0 18.194 30.731">
+                  <path id="Path_29" data-name="Path 29" d="M5146.109,2295.912l13.952,13.951-13.952,13.952" transform="translate(-5144.695 -2294.498)" fill="none" stroke="currentcolor" stroke-width="4"/>
+                </svg>
+              </div>
+            </div>
+          {% endif %}
+          {% if enable_pagination or enable_pagination_mobile %}
+            <div class="pagination-wrap">
+              <div class="swiper-pagination"></div>
+            </div>
+          {% endif %}
+        </div>
+      </slideshow-swiper>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Categories",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "footer"]
+  },
+  "blocks": [
+    {
+      "name": "category",
+      "type": "Category",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "label": "Title",
+          "default": "Stop Snoring, Sleep Peacefully"
+        },
+        {
+          "type": "url",
+          "id": "link_url",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Purpose to what they are looking for."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "what are you looking for?"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "Adapt"
+        },
+        {
+          "value": "portrait",
+          "label": "Portrait"
+        },
+        {
+          "value": "square",
+          "label": "Square"
+        },
+        {
+          "value": "circle",
+          "label": "Circle"
+        }
+      ],
+      "default": "adapt",
+      "label": "Adapt"
+    },
+    {
+      "type": "select",
+      "id": "desktop_column",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        }
+      ],
+      "default": "5",
+      "label": "Desktop Column"
+    },
+    {
+      "type": "select",
+      "id": "tab_column",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ],
+      "default": "3",
+      "label": "Tab Column"
+    },
+    {
+      "type": "select",
+      "id": "mobile_column",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        }
+      ],
+      "default": "2",
+      "label": "Mobile Column"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background",
+      "default": "#F4F5F7"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "header",
+      "content": "Padding",
+      "info": "Padding set to section"
+    },
+    {
+      "type": "header",
+      "content": "Slider Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay_enabled",
+      "label": "Enable Auto Play",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "autoplay_timeout",
+      "label": "Chnage Time",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 5,
+      "unit": "s"
+    },
+    {
+      "type": "checkbox",
+      "id": "loop_enabled",
+      "label": "Enable Loop",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_pagination",
+      "label": "Enable Pagination",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_pagination_mobile",
+      "label": "Enable Pagination Mobile Only",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_navigation",
+      "label": "Enable Naviagtion",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_navigation_desktop",
+      "label": "Enable Naviagtion Desktop Only",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 28
+    }
+  ],
+  "presets": [
+    {
+      "name": "Categories"
+    }
+  ]
+}
+{% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% render 'resposive-img' with image: block.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: block.settings.image %}"
+  position: 3724..3792
+{% endcomment %}

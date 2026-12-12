@@ -1,0 +1,447 @@
+{{ 'featured-product-grid.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+
+  #shopify-section-{{ section.id }} .featured-product-grid {
+    {%- if section.settings.text_color != blank -%}
+    color: {{ section.settings.text_color }};
+    {%- endif -%}
+
+  }
+
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m}}px;
+
+  }
+  .section-{{ section.id }}-padding{
+       padding-bottom: {{ section.settings.padding_bottom_m}}px;
+    }
+  @media screen and (min-width: 750px) {
+
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+
+    }
+
+    .section-{{ section.id }}-padding{
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+
+
+  {% if section.settings.image_mobile != blank  %}
+  #shopify-section-{{ section.id }}  .featured-product-grid {
+
+  {%- if section.settings.background_gradient != blank -%}
+    background-color: {{ section.settings.background_gradient }};
+    {%- endif -%}
+    
+    background-image: url({{ section.settings.image_mobile | img_url:"master"}});
+  }
+{% else %} 
+
+{% if section.settings.image_desktop != blank  %}
+#shopify-section-{{ section.id }}  .featured-product-grid  {
+
+{%- if section.settings.background_gradient != blank -%}
+    background-color: {{ section.settings.background_gradient }};
+    {%- endif -%}
+    
+
+    background-image: url({{ section.settings.image_desktop | img_url:"master"}});
+  }
+{% endif %} 
+{% endif %} 
+
+  {% if section.settings.image_desktop != blank  %}
+  @media screen and (min-width: 769px) {
+  #shopify-section-{{ section.id }}   .featured-product-grid  {
+    {%- if section.settings.background_gradient != blank -%}
+    background-color: {{ section.settings.background_gradient }};
+    {%- endif -%}
+    
+    background-image: url({{ section.settings.image_desktop | img_url:"master"}});
+}
+  }
+
+{% endif %} 
+
+
+
+
+{% endstyle %}
+
+<div id="featured-product-grid" class="featured-product-grid  section-{{ section.id }}-padding ">
+
+<div class="zshape">
+  <svg class="desktop-view" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1921.97" height="446.256" viewBox="0 0 1921.97 446.256">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.266" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#536d79" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2a373d"/>
+    </radialGradient>
+  </defs>
+  <path id="Path_69" data-name="Path 69" d="M917.722,814.831l22.73,29.293-111.133,86.22-36.668-47.265L829.479,764.4l-3.032-3.906-77.93,60.461-22.726-29.3L834,707.711l36.668,47.26L833.835,873.653l3.032,3.906,80.856-62.727Zm227.339-108.48,14.342,34.192-129.7,54.413-23.143-55.163,66.374-105.048-1.911-4.561L980.066,668.34l-14.342-34.192,126.283-52.975,23.142,55.159-66.374,105.048,1.912,4.561,94.374-39.589Zm240.865-62.043,7.98,36.211L1256.545,710.78l-12.875-58.422,84.147-91.436-1.067-4.829-96.322,21.218-7.976-36.211,133.74-29.462,12.871,58.418-84.144,91.44,1.063,4.829,99.944-22.017Zm246.27-24.621,2.571,36.994-140.32,9.764-4.153-59.683,96.664-78.091-.341-4.932-98.4,6.843-2.571-36.99,136.62-9.5,4.153,59.678-96.664,78.091.342,4.936,102.1-7.107Zm251.449-66.806-106.351,64.276-.329,4.932,102.114,6.8-2.46,37-140.349-9.344,3.971-59.691,106.35-64.272.33-4.932-98.419-6.551,2.463-37,136.649,9.1-3.971,59.691Zm254.489,45.8L2023.52,646.689l-1.046,4.833L2122.5,673.2l-7.857,36.24-137.464-29.792,12.673-58.463,114.611-48.01,1.047-4.829-96.392-20.893,7.853-36.236L2150.8,540.219l-12.67,58.463Zm246.575,89.194-121.347,26.8-1.891,4.569,94.555,39.169-14.193,34.258-129.95-53.836,22.9-55.27,121.343-26.793,1.9-4.569L2266.89,614.45l14.194-34.258,126.526,52.419-22.9,55.266Zm226.725,148.646-124.148-5.282-3,3.927,81.309,62.146-22.517,29.458L2431.324,841.36l36.326-47.529,124.149,5.282,3-3.931-78.363-59.889,22.516-29.462,108.806,83.163-36.326,47.529Z" transform="translate(-725.791 -484.088)" opacity="0.1" fill="url(#radial-gradient)"/>
+</svg>
+
+
+
+<svg class="mobile-view" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="838.941" height="194.791" viewBox="0 0 838.941 194.791">
+  <defs>
+    <radialGradient id="radial-gradient-mobile" cx="0.5" cy="0.266" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#536d79" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2a373d"/>
+    </radialGradient>
+  </defs>
+  <path id="Path_69" data-name="Path 69" d="M809.569,628.457l9.922,12.787-48.51,37.635-16.006-20.631,16.076-51.8-1.324-1.7L735.711,631.13l-9.92-12.788L773.022,581.7l16.006,20.629-16.076,51.8,1.323,1.7,35.294-27.381ZM908.8,581.106l6.26,14.925-56.615,23.751-10.1-24.079,28.972-45.854-.834-1.991-39.7,16.655-6.26-14.925,55.122-23.124,10.1,24.077L866.774,596.4l.834,1.991L908.8,581.106Zm105.138-27.082,3.483,15.806-59.958,13.209-5.62-25.5,36.73-39.912-.466-2.108-42.045,9.262-3.482-15.806,58.377-12.86,5.618,25.5-36.729,39.913.464,2.108,43.625-9.611Zm107.5-10.747,1.122,16.148-61.25,4.262-1.813-26.052,42.194-34.087-.149-2.153-42.951,2.987-1.122-16.146,59.635-4.149,1.813,26.05-42.194,34.087.149,2.154,44.566-3.1Zm109.758-29.161-46.422,28.057-.144,2.153,44.573,2.967-1.074,16.15-61.262-4.079,1.734-26.055,46.422-28.055.144-2.153-42.96-2.86,1.075-16.151,59.647,3.971-1.734,26.055Zm111.084,19.993-50.029,20.955-.457,2.109,43.66,9.461-3.43,15.819-60-13,5.532-25.519,50.027-20.957.457-2.108-42.075-9.12,3.428-15.817,58.421,12.661-5.53,25.519Zm107.63,38.933-52.968,11.7-.825,1.994,41.273,17.1-6.2,14.954-56.723-23.5,9.994-24.125,52.966-11.7.827-1.994-39.777-16.479,6.2-14.954,55.229,22.881-10,24.124Zm98.965,64.884-54.191-2.306-1.311,1.714,35.491,27.127-9.828,12.858-48.779-37.282,15.856-20.746L1540.3,621.6l1.311-1.716-34.205-26.141,9.828-12.86,47.494,36.3-15.857,20.746Z" transform="translate(-725.791 -484.088)" opacity="0.1" fill="url(#radial-gradient-mobile)"/>
+</svg>
+
+
+</div>
+
+
+
+  <div class="container">
+ 
+
+  <div class="heading-wrap">
+    {%- if section.settings.title != blank -%}
+        <h2 class="section-heading">
+            {{ section.settings.title }}
+          </h2>
+    {%- endif -%}
+    {%- if section.settings.sub_title != blank -%}
+        <h2 class="sub-heading">
+            {{ section.settings.sub_title }}
+          </h2>
+    {%- endif -%}
+  </div>
+
+
+      {% liquid
+
+      assign desktop_column = section.settings.desktop_column
+      assign tab_column = section.settings.tab_column
+      assign mobile_column = section.settings.mobile_column
+
+
+        assign enable_pagination = section.settings.enable_pagination
+        assign enable_pagination_mobile = section.settings.enable_pagination_mobile
+        assign enable_navigation_desktop = section.settings.enable_navigation_desktop
+        assign enable_navigation = section.settings.enable_navigation
+        assign autoplay = section.settings.autoplay_enabled
+        assign loop = section.settings.loop_enabled
+        assign delay = section.settings.autoplay_timeout | times: 1000
+        assign freemode = false
+      %}
+      <slideshow-swiper>
+        <div
+          class="slideshow__swiper swiper product-grid-slider  {%if enable_pagination_mobile %} pagination_mobile__only {% endif %} {%if enable_navigation_desktop %} navigation_desktop__only {% endif %}"
+          data-centeredslides="false"
+          data-slidesDesktop="{{desktop_column}}"
+          data-slidesTab="{{tab_column}}"
+          data-slidesMobile="{{mobile_column}}"
+          data-autoPlay="{{ autoplay }}"
+          data-delay="{{ delay }}"
+          data-loop="{{ loop }}"
+          data-freemode="{{ freemode }}"
+          data-freemomentum="false"
+          data-mousewheel="false"
+          data-desktopspace="0"
+          data-tabspace="0"
+          data-mobilespace="0"
+        >
+          <div class="swiper-wrapper grid-row product-grid-row row row-cols-lg-{{ section.settings.desktop_column }} row-cols-md-{{ tab_column }}  row-cols-{{mobile_column}}">
+           
+          {%- assign products = section.settings.products | default: section.settings.collection.products -%}
+
+          
+          {%- for product in products limit: section.settings.products_count -%}
+              <div class="swiper-slide col">
+                    {%- render 'product-card', product: product, stacked: section.settings.stack_products, background: section.settings.product_card_background, text_color: section.settings.product_card_text_color, show_badges: true -%}
+              </div>
+              {% else %}
+              {%- for i in (1..section.settings.products_count) -%}
+              {%- capture placeholder_image -%}product-{% cycle '1', '2', '3', '4', '5', '6' %}{%- endcapture -%}
+                <div class="swiper-slide col">
+              {%- render 'product-card-placeholder', stacked: section.settings.stack_products, placeholder_image: placeholder_image, background: section.settings.product_card_background, text_color: section.settings.product_card_text_color, text_alignment: settings.product_info_alignment -%}
+              </div>
+            {%- endfor -%}
+
+            {%- endfor -%}
+          </div>
+
+          {% if enable_navigation or enable_navigation_desktop  %}
+            <div class="swiper-navigation-wrapper ">
+              <div class="swiper-button-prev">
+               <svg xmlns="http://www.w3.org/2000/svg" width="18.194" height="30.731" viewBox="0 0 18.194 30.731">
+                <path id="Path_29" data-name="Path 29" d="M5160.061,2295.912l-13.952,13.951,13.952,13.952" transform="translate(-5143.281 -2294.498)" fill="none" stroke="currentcolor" stroke-width="4"/>
+              </svg>
+              </div>
+              <div class="swiper-button-next">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18.194" height="30.731" viewBox="0 0 18.194 30.731">
+                <path id="Path_29" data-name="Path 29" d="M5146.109,2295.912l13.952,13.951-13.952,13.952" transform="translate(-5144.695 -2294.498)" fill="none" stroke="currentcolor" stroke-width="4"/>
+              </svg>
+              </div>
+            </div>
+          {% endif %}
+          {% if enable_pagination or enable_pagination_mobile %}
+            <div class="pagination-wrap">
+              <div class="swiper-pagination"></div>
+            </div>
+          {% endif %}
+        </div>
+      </slideshow-swiper>
+
+  </div>
+
+</div>
+
+{% schema %}
+{
+  "name": "Featured Product Grid",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_desktop",
+      "label": "Background Desktop Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Background Mobile Image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "All You Need for"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "sub_title",
+      "label": "Sub Title",
+      "default": "a Better Sleep"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Products",
+      "info": "Replaces collection when selected."
+    },
+    {
+      "type": "range",
+      "id": "products_count",
+      "min": 2,
+      "max": 50,
+      "label": "Products to show",
+      "default": 6
+    },
+    {
+      "type": "select",
+      "id": "desktop_column",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        }
+      ],
+      "default": "5",
+      "label": "Desktop Column"
+    },
+    {
+      "type": "select",
+      "id": "tab_column",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ],
+      "default": "3",
+      "label": "Tab Column"
+    },
+    {
+      "type": "select",
+      "id": "mobile_column",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        }
+      ],
+      "default": "2",
+      "label": "Mobile Column"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background",
+      "default": "#F4F5F7"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "color",
+      "id": "product_card_background",
+      "label": "Product card background"
+    },
+    {
+      "type": "color",
+      "id": "product_card_text_color",
+      "label": "Product card text"
+    },
+    {
+      "type": "header",
+      "content": "Padding",
+      "info": "Padding set to section"
+    },
+    {
+      "type": "header",
+      "content": "Slider Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay_enabled",
+      "label": "Enable Auto Play",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "autoplay_timeout",
+      "label": "Chnage Time",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 5,
+      "unit": "s"
+    },
+    {
+      "type": "checkbox",
+      "id": "loop_enabled",
+      "label": "Enable Loop",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_pagination",
+      "label": "Enable Pagination",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_pagination_mobile",
+      "label": "Enable Pagination Mobile Only",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_navigation",
+      "label": "Enable Naviagtion",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_navigation_desktop",
+      "label": "Enable Naviagtion Desktop Only",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 28
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured Product Grid"
+    }
+  ]
+}
+{% endschema %}

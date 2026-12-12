@@ -1,0 +1,91 @@
+{{ 'benefits-section.css' | asset_url | stylesheet_tag }}
+
+<style>
+#shopify-section-{{ section.id }} {
+  padding: 0px;
+  --section-spacing-inline: 0px;
+}
+
+#shopify-section-{{ section.id }} .benefits-section {
+  {%- if section.settings.text_color != blank -%}
+  color: {{ section.settings.text_color }};
+  {%- endif -%}
+  {%- if section.settings.background_gradient != blank -%}
+  background: {{ section.settings.background_gradient }};
+  {%- endif -%}
+}
+</style>
+
+<div id="benefits-section" class="benefits-section">
+  <div class="container">
+  {%- if section.blocks.size > 0 -%}
+  <div class="items">
+    {%- for block in section.blocks -%}
+        {%- if block.settings.title != blank and block.settings.image != blank -%}
+          {%- render 'benefits-items', item: block -%}
+        {%- endif -%}
+    {%- endfor -%}
+    </div>
+  {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Benefits Featured",
+  "class": "shopify-benefits-section",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "custom.overlay"]
+  },
+  "blocks": [
+    {
+      "name": "Item",
+      "type": "item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Title"
+        },
+        {
+          "type": "text",
+          "id": "sub_text",
+          "label": "Sub Text",
+          "default": "Sub Text"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Benefits Featured Setting"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background gradient",
+      "default": "#F4F5F7"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+  ],
+  "presets": [
+    {
+      "name": "Benefits Featured"
+    }
+  ]
+}
+{% endschema %}

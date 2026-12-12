@@ -1,0 +1,726 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": true
+          }
+        },
+        "custom_review_GAaAdk": {
+          "type": "custom_review",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_cLWzEA": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "text_UrhzRQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>94.2% </strong>reported<strong> instant improvement </strong>in <strong>breathing</strong> <strong>comfort</strong> after application.</p>"
+          }
+        },
+        "text_zN7Xp4": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<h6><strong>BUY 2 GET 1 FREE - SITE WIDE!</strong></h6>"
+          }
+        },
+        "feature_list_7KHMJP": {
+          "type": "feature_list",
+          "settings": {
+            "icon_1": "shopify://shop_images/Boost_Energy_2.svg",
+            "icon__title_1": "Energy Boost",
+            "icon_2": "shopify://shop_images/Nasal_Breathing_1.svg",
+            "icon__title_2": "Nasal Breathing",
+            "icon_3": "shopify://shop_images/Stops_Snoring.svg",
+            "icon__title_3": "Prevents Snoring",
+            "icon_4": "shopify://shop_images/Deeper_Sleep_1.svg",
+            "icon__title_4": "Deeper Sleep"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "delivery_t4VrhP": {
+          "type": "delivery",
+          "settings": {
+            "icon_1": "shopify://shop_images/Group_17_77bc5303-4ead-481d-8c51-e0178bea36ca.svg",
+            "icon__title_1": "<strong>Approved </strong>By Experts",
+            "icon_2": "shopify://shop_images/Group_16_3886a81a-c7ec-4f59-957a-de7cb79357a1.svg",
+            "icon__title_2": "<strong>Free AU</strong> Delivery",
+            "icon_3": "shopify://shop_images/Group_13_68630c42-7dfc-4a1b-b701-9d4b2661b499.svg",
+            "icon__title_3": "<strong>Guaranteed </strong>Results"
+          }
+        },
+        "text_zzPRdj": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em><strong>180% better sleep quality when breathing freely! </strong></em></p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "custom_review_GAaAdk",
+        "judge_me_reviews_preview_badge_cLWzEA",
+        "text_UrhzRQ",
+        "text_zN7Xp4",
+        "feature_list_7KHMJP",
+        "badges",
+        "description",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "delivery_t4VrhP",
+        "text_zzPRdj"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "rgba(0,0,0,0)",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "product_list_info_RzMBLR": {
+      "type": "product-list-info",
+      "blocks": {
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/1_3b559eb0-2bec-4f6a-afd9-8ee95ec9f159.webp",
+            "title": "Increased & <strong>improved</strong> <strong>oxygen</strong> intake",
+            "link_url": ""
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/beautiful-young-girl-lying-bed_6d51c3f9-7a89-4529-8c50-c67cfc1ae87d.webp",
+            "title": "<strong>Filters</strong> out <strong>dust</strong>, <strong>allergens</strong> & <strong>bacteria</strong>",
+            "link_url": ""
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-09-16T125422.328.webp",
+            "title": "Enhanced lung capacity",
+            "link_url": ""
+          }
+        },
+        "category_cBAxAJ": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/8whuyh0a_94be2a4e-5800-4af1-b4fe-591528d61cbe.webp",
+            "title": "Aids in achieving deeper, restful & better sleep.",
+            "link_url": ""
+          }
+        },
+        "category_RHqJyn": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-09-16T125705.084.webp",
+            "title": "Prevents <strong>snoring</strong>",
+            "link_url": ""
+          }
+        },
+        "category_8M87ey": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/tfjleb5t_53bddfcf-5f7a-4713-98e0-0b93dadb6215.webp",
+            "title": "Prevent <strong>dry mouth</strong> and <strong>throat</strong> <strong>irritation</strong>",
+            "link_url": ""
+          }
+        },
+        "category_eQmw7B": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/2_2ca76dd4-901d-4334-bb1f-4fbdd28961d0.webp",
+            "title": "Enhances athletic performance",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_LkUB8L",
+        "category_XFCCJY",
+        "category_rfjCFM",
+        "category_cBAxAJ",
+        "category_RHqJyn",
+        "category_8M87ey",
+        "category_eQmw7B"
+      ],
+      "settings": {
+        "title": "The<strong> Benefits</strong>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk Free Trial",
+        "cta_link": "#image-with-text",
+        "background_image": "shopify://shop_images/Subtraction_2_949c204a-fbcc-426f-89f0-2c11ca922410.png",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 88,
+        "padding_bottom": 162,
+        "padding_top_m": 66,
+        "padding_bottom_m": 160
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "type": "text-with-icon",
+      "blocks": {
+        "icon_feature_R4wbr9": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Nasal_Friendly_2.svg",
+            "feature_text": "Nasal Friendly"
+          }
+        },
+        "icon_feature_CNnDy7": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Secure_Fit_1.svg",
+            "feature_text": "Secure Fit"
+          }
+        },
+        "icon_feature_3aaHjm": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Ultra_Comfy_b77d28c9-2510-422d-8cc7-a1f958f23a69.svg",
+            "feature_text": "Ultra Comfy"
+          }
+        },
+        "icon_feature_GBAT9V": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Hypoallergenic.svg",
+            "feature_text": "Hypoallergenic"
+          }
+        },
+        "icon_feature_pgTiyN": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Strong_Magnet.svg",
+            "feature_text": "Strong Magnets"
+          }
+        },
+        "icon_feature_zwhm7E": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Clinically_Tested.svg",
+            "feature_text": "Clinically Tested"
+          }
+        }
+      },
+      "block_order": [
+        "icon_feature_R4wbr9",
+        "icon_feature_CNnDy7",
+        "icon_feature_3aaHjm",
+        "icon_feature_GBAT9V",
+        "icon_feature_pgTiyN",
+        "icon_feature_zwhm7E"
+      ],
+      "settings": {
+        "heading": "Why we're <strong>#1</strong>",
+        "description": "",
+        "price_info": "",
+        "cta_text": "Try Now",
+        "cta_link": "#main_product",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_image_with_text_RWif7X": {
+      "type": "custom-image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/g2w54g0q.png",
+        "image_mobile": "shopify://shop_images/g2w54g0q_f033e20c-b892-46cf-a451-9e43df9d0b2d.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "image_ratio": "adapt",
+        "title": "<strong>NIGHTS RISK</strong> FREE TRIAL",
+        "text": "Try the  Magnetic Nasal Kit absolutely <strong>risk-free</strong> for <strong>30</strong> <strong>nights</strong>. Enjoy better sleep and well-being, guaranteed.",
+        "button_text": "Order  Magnetic Nasal Kit Now",
+        "button_url": "#main_product",
+        "button_style": "secondary",
+        "background_gradient": "#fff",
+        "text_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 80,
+        "padding_bottom_m": 108
+      }
+    },
+    "custom_multi_column_gtkDx9": {
+      "type": "custom-multi-column",
+      "blocks": {
+        "category_Nz4UcG": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_8.svg",
+            "title": "Peel",
+            "heading_tag": "h2",
+            "content": "<p>Peel off a mouth tape strip from the sheet and get ready for your best night's sleep.</p>",
+            "link_url": ""
+          }
+        },
+        "category_tq7C9g": {
+          "type": "Category",
+          "settings": {
+            "spilit": true,
+            "image": "shopify://shop_images/svgviewer-output_9.svg",
+            "title": "Stick",
+            "heading_tag": "h2",
+            "content": "<p>Position the strip in the centre of your lips and apply it naturally, smoothing it out for a secure fit.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AM6jHQ": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_10.svg",
+            "title": "BREATHE",
+            "heading_tag": "h2",
+            "content": "<p>Prepare to reap the rewards of nasal breathing.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_Nz4UcG",
+        "category_tq7C9g",
+        "category_AM6jHQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p><strong>How to</strong> use </p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Try Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk-Free Trial",
+        "cta_link": "#image-with-text",
+        "top_icon": "shopify://shop_images/svgviewer-output_11.svg",
+        "desktop_column": "3",
+        "tab_column": "2",
+        "mobile_column": "1",
+        "background_gradient": "",
+        "text_color": "",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": true,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 10,
+        "padding_bottom_m": 20
+      }
+    },
+    "faq_rD7k8D": {
+      "type": "faq",
+      "blocks": {
+        "item_TbpXhD": {
+          "type": "item",
+          "settings": {
+            "title": "How does the Magnetic Nasal Breathing Kit work?",
+            "content": "<p>It gently uses <strong>therapeutic</strong> <strong>magnets</strong> and <strong>flexible bands</strong> to <strong>open nasal passages</strong>, improving <strong>airflow</strong> and relieving <strong>snoring</strong> and <strong>congestion</strong>.</p>"
+          }
+        },
+        "item_rPY9RK": {
+          "type": "item",
+          "settings": {
+            "title": "Is the kit comfortable enough to wear all night?",
+            "content": "<p>Yes, it’s specifically <strong>designed</strong> for <strong>all-night comfort (& day) </strong>with <strong>soft</strong>, <strong>pressure-free</strong> materials for undisturbed sleep!</p>"
+          }
+        },
+        "item_zmDGiL": {
+          "type": "item",
+          "settings": {
+            "title": "How long does one kit last?",
+            "content": "<p>Each kit provides a <strong>full 30-day supply</strong>, ensuring continuous <strong>relief</strong> for <strong>one month.</strong></p>"
+          }
+        },
+        "item_xDx7RQ": {
+          "type": "item",
+          "settings": {
+            "title": "Can I reuse the bands and magnets?",
+            "content": "<p>Yes, the <strong>bands</strong> and <strong>magnets</strong> are<strong> fully reusable </strong>simply <strong>clean</strong> <strong>regularly</strong> for best <strong>results</strong>.</p>"
+          }
+        },
+        "item_TErizk": {
+          "type": "item",
+          "settings": {
+            "title": "Will it help me breathe better immediately?",
+            "content": "<p>Most users experience <strong>improved breathing comfort</strong> and <strong>clearer</strong> <strong>nasal passages</strong> <strong>immediately</strong> after <strong>application</strong>.</p>"
+          }
+        },
+        "item_QjXPGQ": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use this kit if I have a deviated septum?",
+            "content": "<p>Yes, many users with a <strong>deviated septum </strong>report <strong>significant improvement</strong>, as the gentle <strong>magnetic</strong> opening helps <strong>maximise</strong> <strong>nasal airflow</strong> comfortably. However, we always recommend consulting your doctor for personalised advice.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_TbpXhD",
+        "item_rPY9RK",
+        "item_zmDGiL",
+        "item_xDx7RQ",
+        "item_TErizk",
+        "item_QjXPGQ"
+      ],
+      "settings": {
+        "full_width": true,
+        "bg_img": "shopify://shop_images/Subtraction_9_5fb2334c-0790-4746-a3fd-479b645b72d4.png",
+        "subheading": "",
+        "title": "<p>Have a <strong>question?</strong></p>",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "Contact Us",
+        "button_url": "shopify://pages/contact",
+        "padding_top": 30,
+        "padding_bottom": 80,
+        "padding_top_m": 14,
+        "padding_bottom_m": 70,
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "scientifically_backed_WxLDFk": {
+      "type": "scientifically-backed",
+      "blocks": {
+        "feature_rBGHeq": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Dual Powerful Magnets"
+          }
+        },
+        "feature_KCaccR": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Zero Slip Grip"
+          }
+        },
+        "feature_i3nLqX": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Clinically Approved"
+          }
+        },
+        "feature_chFdaA": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Increases Air Flow  (40%+)"
+          }
+        },
+        "feature_EwnnGL": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Scientifically Backed"
+          }
+        },
+        "feature_467zAY": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "50+ Health Benefits"
+          }
+        },
+        "feature_c8L4LP": {
+          "type": "feature",
+          "disabled": true,
+          "settings": {
+            "feature_text": "Over 96% Success Rate"
+          }
+        }
+      },
+      "block_order": [
+        "feature_rBGHeq",
+        "feature_KCaccR",
+        "feature_i3nLqX",
+        "feature_chFdaA",
+        "feature_EwnnGL",
+        "feature_467zAY",
+        "feature_c8L4LP"
+      ],
+      "settings": {
+        "header_title": "Let's <strong>Compare</strong>",
+        "sub_title": "",
+        "calmfy_title": "Snooze Therapy",
+        "calmfy_button_text": "Buy Now",
+        "other_product_title": "Other Brands",
+        "cta_link": "#main_product",
+        "cta_text": "Try Now",
+        "cta_text_m": "Try Now",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 0
+      }
+    },
+    "17257999399b9856ff": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_q6R8kd": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_q6R8kd"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subtraction_9.svg",
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "nose_breathing_VGymeG": {
+      "type": "nose-breathing",
+      "blocks": {
+        "category_8kXDnU": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>NIGHT 1</p>",
+            "title": "Instant Relief",
+            "heading_tag": "h5",
+            "content": "<p>Immediate nasal comfort, deeper breathing, reduced snoring for restful sleep.</p>",
+            "link_url": ""
+          }
+        },
+        "category_GA7JF9": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 1</p>",
+            "title": "Sharper Focus",
+            "heading_tag": "h5",
+            "content": "<p>Clearer thinking, better concentration, and enhanced gym performance with increased endurance.</p>",
+            "link_url": ""
+          }
+        },
+        "category_kd4qfA": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>WEEK 2</p>",
+            "title": "Energy Boost",
+            "heading_tag": "h5",
+            "content": "<p>Sustained daily energy, improved productivity, and alertness throughout your day.</p>",
+            "link_url": ""
+          }
+        },
+        "category_P3RDFX": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 3</p>",
+            "title": "Better Mood",
+            "heading_tag": "h5",
+            "content": "<p>Significantly reduced stress, enhanced emotional balance, and greater relaxation.</p>",
+            "link_url": ""
+          }
+        },
+        "category_cHFiPf": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>MONTH 1</p>",
+            "title": "Optimal Health",
+            "heading_tag": "h5",
+            "content": "<p>Strengthened immunity, improved overall wellness, and consistent vitality.</p>",
+            "link_url": ""
+          }
+        },
+        "category_GdmerE": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>MONTH 2</p>",
+            "title": "Balanced Facial Structure",
+            "heading_tag": "h4",
+            "content": "<p>Over time, proper nasal breathing promotes a more balanced facial structure, helping define your jawline and improve overall appearance.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_8kXDnU",
+        "category_GA7JF9",
+        "category_kd4qfA",
+        "category_P3RDFX",
+        "category_cHFiPf",
+        "category_GdmerE"
+      ],
+      "settings": {
+        "title": "<p>WHAT TO <strong>EXPECT!</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": false,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": false,
+        "padding_top": 80,
+        "padding_bottom": 90,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "type": "custom-richtext",
+      "settings": {
+        "heading": "Designed to <strong>Support Easier Breathing</strong>",
+        "sub_heading": "",
+        "description": "",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "primary",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background": "",
+        "text_color": "",
+        "padding_top": 84,
+        "padding_bottom": 40,
+        "padding_top_m": 58,
+        "padding_bottom_m": 58
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_list_info_RzMBLR",
+    "text_with_icon_JF9P8y",
+    "custom_image_with_text_RWif7X",
+    "custom_multi_column_gtkDx9",
+    "faq_rD7k8D",
+    "scientifically_backed_WxLDFk",
+    "17257999399b9856ff",
+    "nose_breathing_VGymeG",
+    "custom_richtext_ktKYX4"
+  ]
+}

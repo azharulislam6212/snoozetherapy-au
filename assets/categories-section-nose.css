@@ -1,0 +1,241 @@
+._bose__breathing .categories.product__list__info.custom__multicloumn._bose__breathing .bottom__bg__icon {
+    bottom: -17rem;
+    z-index: 9;
+    right: -3rem;
+}
+
+
+._bose__breathing .nose__breatings__time h3 {
+
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+    font-style: normal;
+    text-align: left;
+    color: #56c48d;
+}
+
+._bose__breathing .__custom_multicolumn.__custom_bose__breathing .slide-card__content p.h5 {
+
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 36px;
+    font-style: normal;
+    text-align: left;
+    color: #334249;
+}
+
+.categories.product__list__info.custom__multicloumn._bose__breathing .slideshow__swiper.swiper.category-slider {
+    padding: 0px;
+    margin: 0px;
+   height: 600px;
+}
+._bose__breathing .swiper-slide.__custom_multicolumn.__custom_bose__breathing {
+    padding: 1rem;
+    max-width: 280px;
+  overflow: unset;
+}
+
+.categories.product__list__info.custom__multicloumn._bose__breathing .swiper-wrapper {
+    position: relative;
+    padding: 0 3px;
+}
+
+
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.__custom_multicolumn {
+    transform: translateY(14.5rem);
+}
+
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.multicolumn-revers {
+    transform: translateY(0);
+}
+
+._bose__breathing .slide-card__content{
+    padding-bottom: 30px;
+}
+
+.categories.product__list__info.custom__multicloumn._bose__breathing .bottom__bg__icon {
+    bottom: -16rem;
+    z-index: 1;
+    right: -2rem;
+}
+
+.categories.product__list__info.custom__multicloumn._bose__breathing .container {
+    position: relative;
+}
+.categories.product__list__info.custom__multicloumn._bose__breathing .category-slider:after {
+    border-color: #536d79;
+    border-width: 3px;
+    border-style: solid;
+    position: absolute;
+    content: "";
+    width: 100%;
+    left: 0px;
+    top: 51%;
+    transform: translateY(-50%);
+}
+
+
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.__custom_multicolumn .multi__slide-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    position: relative; 
+}
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.multicolumn-revers .multi__slide-card {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 2rem;
+    position: relative; 
+}
+
+
+
+
+.categories.product__list__info.custom__multicloumn._bose__breathing .slideshow__swiper.swiper.category-slider div#swiper-wrapper-6111210f1a561f1b {
+    justify-content: center;
+}
+
+
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.__custom_multicolumn .multi__slide-card:after {
+    border-color: #536d79;
+    border-width: 3px;
+    border-style: solid;
+    position: absolute;
+    content: "";
+    height: 100%;
+    left: -14px;
+    z-index: 1;
+}
+
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.__custom_multicolumn .multi__slide-card:before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    width: 13px;
+    height: 13px;
+    left: -16.5px;
+    background: #536d79;
+    border-radius: 15px;
+}
+
+
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.multicolumn-revers .multi__slide-card:after {
+    border-color: #536d79;
+    border-width: 3px;
+    border-style: solid;
+    position: absolute;
+    content: "";
+    height: 100%;
+    left: -19px;
+    z-index: 1;
+    top: auto;
+}
+._bose__breathing .swiper-slide.col.__custom_bose__breathing.multicolumn-revers .multi__slide-card:before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    width: 15px;
+    height: 15px;
+    left: -23.5px;
+    background: #536d79;
+    border-radius: 15px;
+    top: auto;
+}
+
+
+._bose__breathing .swiper-slide.__custom_multicolumn.__custom_bose__breathing .multi__slide-card {
+    max-height: 350px;
+  min-height: 350px;
+}
+
+@media(max-width:1280px){
+    ._bose__breathing .__custom_multicolumn.__custom_bose__breathing .slide-card__content p.h5 {
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 36px;
+        font-style: normal;
+        text-align: left;
+        color: #334249;
+    }
+
+}
+@media(max-width:768px){
+
+    .categories.product__list__info.custom__multicloumn._bose__breathing .container{
+        padding: 0;
+        margin: 0;
+    }
+
+    ._bose__breathing h2.head-title {
+        padding: 0 1rem;
+    }
+
+    ._bose__breathing .category-slider{
+        width: 100% !important;
+    }
+
+    .categories.product__list__info.custom__multicloumn._bose__breathing .category-slider:after {
+        top: 43%;
+        transform: translateY(-50%);
+    }
+    ._bose__breathing .swiper-slide.col.__custom_bose__breathing.__custom_multicolumn .multi__slide-card {
+        gap: 1rem;
+    }
+    ._bose__breathing .swiper-slide.col.__custom_bose__breathing.multicolumn-revers .multi__slide-card {
+        gap: 1rem;
+    }
+
+  .categories.product__list__info.custom__multicloumn._bose__breathing .slideshow__swiper.swiper.category-slider {
+    padding: 0;
+    margin: 0;
+    height: 700px;
+}
+._bose__breathing .swiper-slide.__custom_multicolumn.__custom_bose__breathing {
+  max-width: unset;
+}
+  .categories.product__list__info.custom__multicloumn._bose__breathing .swiper-wrapper {
+    justify-content: left;
+    position: relative;
+}
+._bose__breathing .nose__breatings__time h3 {
+    font-size: 20px;
+}
+ ._bose__breathing .__custom_multicolumn.__custom_bose__breathing .slide-card__content p.h5 {
+    font-size: 19px;
+    line-height: 26px;
+} 
+ .categories.product__list__info.custom__multicloumn._bose__breathing {
+    overflow: unset;
+}
+.categories.product__list__info.custom__multicloumn._bose__breathing .bottom__bg__icon {
+    bottom: -6rem;
+    z-index: 1;
+    right: -3rem;
+    max-width: 144px;
+}
+
+.categories.product__list__info.custom__multicloumn._bose__breathing .container:after{
+    width: 105%;
+}
+
+.categories.product__list__info .__descriptions p {
+    margin: 0 0 15px;
+}
+  
+}
+
+
+.link-text{
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 32px;
+}
+
+@media screen and (max-width: 449px) {
+
+  .link-text{
+    flex: 1;
+}
+
+}

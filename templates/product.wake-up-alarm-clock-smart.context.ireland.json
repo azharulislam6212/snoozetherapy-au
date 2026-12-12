@@ -1,0 +1,27 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.wake-up-alarm-clock-smart.json",
+  "context": {
+    "market": "ireland"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "delivery_t4VrhP": {
+          "settings": {
+            "icon__title_2": "<strong>Free </strong>Delivery"
+          }
+        }
+      }
+    }
+  }
+}

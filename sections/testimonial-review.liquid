@@ -1,0 +1,350 @@
+{{ 'testimonial-review.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+  #shopify-section-{{ section.id }} .testimonial-review {
+    {%- if section.settings.text_color != blank -%}
+    color: {{ section.settings.text_color }};
+    {%- endif -%}
+    {%- if section.settings.background_gradient != blank -%}
+    background: {{ section.settings.background_gradient }};
+    {%- endif -%}
+  }
+
+
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m}}px;
+
+  }
+  .section-{{ section.id }}-padding{
+       padding-bottom: {{ section.settings.padding_bottom_m}}px;
+    }
+  @media screen and (min-width: 750px) {
+
+
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+
+    }
+
+    .section-{{ section.id }}-padding{
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{% endstyle %}
+
+<div class="testimonial-review  section-{{ section.id }}-padding ">
+  <div class="container">
+    <div class="col-12  m-auto">
+        <div class="section-heading-wrap">
+            {%- if section.settings.title != blank -%}
+                <h2 class="section-heading">
+                  {{ section.settings.title }}
+                </h2>
+              {%- endif -%}
+              {%- if section.settings.text != blank -%}
+                <div class="bar-heading">
+                  {{ section.settings.text }}
+                </div>
+              {%- endif -%}
+              
+           </div>
+    </div>
+
+    </div>
+
+    {%- if section.blocks.size > 0 -%}
+      {% liquid
+        assign desktop_column = section.settings.desktop_column
+        assign tab_column = section.settings.tab_column
+        assign mobile_column = section.settings.mobile_column
+
+        assign enable_pagination = section.settings.enable_pagination
+        assign enable_pagination_mobile = section.settings.enable_pagination_mobile
+        assign enable_navigation_desktop = section.settings.enable_navigation_desktop
+        assign enable_navigation = section.settings.enable_navigation
+        assign autoplay = section.settings.autoplay_enabled
+        assign loop = section.settings.loop_enabled
+        assign delay = section.settings.autoplay_timeout | times: 1000
+        assign freemode = false
+      %}
+      <auto-swiper>
+        <div
+          class="slideshow__swiper swiper testimonial-slider  {%if enable_pagination_mobile %} pagination_mobile__only {% endif %} {%if enable_navigation_desktop %} navigation_desktop__only {% endif %}"
+          data-centeredslides="true"
+          data-slidesDesktop="{{desktop_column}}"
+          data-slidesTab="{{tab_column}}"
+          data-slidesMobile="{{mobile_column}}"
+          data-autoPlay="{{ autoplay }}"
+          data-delay="{{ delay }}"
+          data-loop="{{ loop }}"
+          data-freemode="{{ freemode }}"
+          data-freemomentum="false"
+          data-mousewheel="false"
+          data-desktopspace="0"
+          data-tabspace="0"
+          data-mobilespace="0"
+        >
+          <div class="swiper-wrapper grid-row testimonial-row">
+            {%- for block in section.blocks -%}
+              <div class="swiper-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-card__content">
+                    {%- if block.settings.show_rating -%}
+                      <div class="rating">
+                        <div
+                          class="rating__stars"
+                          role="img"
+                          aria-label="{{ 'general.rating.info' | t: rating_value: block.settings.rating, rating_max: 5 }}"
+                        >
+                          {%- for i in (1..5) -%}
+                            {%- if i <= block.settings.rating -%}
+                              {%- render 'icon' with 'rating-star', class: 'rating__star rating__star--full' -%}
+                            {%- else -%}
+                              {%- render 'icon' with 'rating-star', class: 'rating__star rating__star--empty' -%}
+                            {%- endif -%}
+                          {%- endfor -%}
+                        </div>
+                      </div>
+                    {%- endif -%}
+
+                    {% if block.settings.title != blank %}
+                      <h3 class="testimonial-card__title">{{ block.settings.title }}</h3>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <p class="testimonial-card__text">{{ block.settings.text }}</p>
+                    {% endif %}
+                    <div class="author_info">
+                      {% if block.settings.author != blank %}
+                        <h4 class="testimonial-card__author">{{ block.settings.author }}</h4>
+                      {% endif %}
+                      {% if block.settings.varified_text != blank %}
+                        <span class="testimonial-varified_text"> <span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14">
+                        <g id="Group_359" data-name="Group 359" transform="translate(0.373)">
+                          <circle id="Ellipse_1" data-name="Ellipse 1" cx="7" cy="7" r="7" transform="translate(-0.373)" fill="#56c48d"/>
+                          <path id="Path_28" data-name="Path 28" d="M2348.359,2386.18l2.25,2.25,4.6-4.6" transform="translate(-2344.857 -2379.331)" fill="none" stroke="#fff" stroke-width="2"/>
+                        </g>
+                      </svg>
+                      
+                      </span>  {{ block.settings.varified_text }}</span>
+                      {% endif %}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            {%- endfor -%}
+          </div>
+
+          {% if enable_navigation or enable_navigation_desktop %}
+
+            <div class="swiper-navigation-wrapper ">
+                <div class="swiper-button-prev">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="18.194" height="30.731" viewBox="0 0 18.194 30.731">
+                  <path id="Path_29" data-name="Path 29" d="M5160.061,2295.912l-13.952,13.951,13.952,13.952" transform="translate(-5143.281 -2294.498)" fill="none" stroke="currentcolor" stroke-width="4"/>
+                </svg>
+                </div>
+                <div class="swiper-button-next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18.194" height="30.731" viewBox="0 0 18.194 30.731">
+                  <path id="Path_29" data-name="Path 29" d="M5146.109,2295.912l13.952,13.951-13.952,13.952" transform="translate(-5144.695 -2294.498)" fill="none" stroke="currentcolor" stroke-width="4"/>
+                </svg>
+                </div>
+              </div>
+
+          {% endif %}
+          {% if enable_pagination or enable_pagination_mobile %}
+            <div class="pagination-wrap">
+              <div class="swiper-pagination"></div>
+            </div>
+          {% endif %}
+        </div>
+      </auto-swiper>
+    {%- endif -%}
+
+</div>
+
+{% schema %}
+{
+  "name": "Testimonials Review",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "footer"]
+  },
+  "blocks": [
+    {
+      "name": "Review",
+      "type": "review",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "label": "Title",
+          "default": "Life Changing  Product :)"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "Quisque vitae nisi in elit consectetur sollicitudin."
+        },
+        {
+          "type": "checkbox",
+          "id": "show_rating",
+          "label": "Show rating",
+          "default": true
+        },
+        {
+          "type": "range",
+          "min": 0,
+          "max": 5,
+          "id": "rating",
+          "label": "Rating",
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author Name",
+          "default": "Anna D."
+        },
+        {
+          "type": "text",
+          "id": "varified_text",
+          "label": "Verified Buyer",
+         "default": "Verified Buyer"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "Good Sleeper Reviews"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Sub Text",
+      "default": "Rated 4.9 out of 5.0 based on 10,000+ verified reviews"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background",
+      "default": "#F4F5F7"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "header",
+      "content": "Padding",
+      "info": "Padding set to section"
+    },
+    {
+      "type": "header",
+      "content": "Slider Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay_enabled",
+      "label": "Enable Auto Play",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "autoplay_timeout",
+      "label": "Chnage Time",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 5,
+      "unit": "s"
+    },
+    {
+      "type": "checkbox",
+      "id": "loop_enabled",
+      "label": "Enable Loop",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_pagination",
+      "label": "Enable Pagination",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_pagination_mobile",
+      "label": "Enable Pagination Mobile Only",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_navigation",
+      "label": "Enable Naviagtion",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_navigation_desktop",
+      "label": "Enable Naviagtion Desktop Only",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 28
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials Review"
+    }
+  ]
+}
+{% endschema %}

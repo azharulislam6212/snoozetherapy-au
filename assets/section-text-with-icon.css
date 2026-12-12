@@ -1,0 +1,137 @@
+  .sleep-solution-wrapper {
+  	overflow: hidden;
+  }
+.sleep-solution-wrapper .wrapper div:empty {
+    display: none;
+}
+  .sleep-solution-wrapper .container {
+  	display: flex;
+  	justify-content: space-between;
+  	align-items: center;
+  }
+
+  .sleep-solution-wrapper .wrapper {
+  	display: flex;
+  	flex-wrap: wrap;
+  	align-items: flex-start;
+  	justify-content: space-between;
+  }
+
+  .sleep-solution-wrapper .text-block {
+  	max-width: 45%;
+  }
+
+  .solution__cta {
+  	display: flex;
+  	align-items: center;
+  	gap: 30px;
+  	margin-top: 32px;
+  }
+
+  .sleep-solution-wrapper .features-block {
+  	display: flex;
+  	flex-wrap: wrap;
+  	justify-content: space-between;
+  	max-width: 50%;
+  	row-gap: 33px;
+  }
+
+  .sleep-solution-wrapper .features-block .feature {
+  	display: flex;
+  	align-items: center;
+  	gap: 10px;
+  	width: 48%;
+  }
+
+
+  .sleep-solution-wrapper .wrapper h2.head-title {
+  	text-align: left;
+	  margin-bottom: 24px;
+  }
+
+  .sleep-solution-wrapper .features-block .feature img {
+  	max-width: 100px;
+  	min-width: 100px;
+  	height: auto;
+  	width: 100%;
+
+  }
+
+  .sleep-solution-wrapper .features-block .feature p {
+  	margin: 0;
+  	font-family: "Borna";
+  	font-size: 28px;
+  	font-weight: 600;
+  	line-height: 34px;
+  	font-style: normal;
+  	text-align: left;
+  	color: #334249;
+  }
+
+  .sleep-solution-wrappe .solution__cta {
+  	display: flex;
+  	align-items: center;
+  	gap: 30px;
+  	margin-top: 30px;
+  }
+
+  .sleep-solution-wrapper .wrapper {
+  	display: flex;
+  	flex-wrap: wrap;
+  	align-items: flex-start;
+  	justify-content: space-between;
+  }
+
+  @media(max-width:980px) {
+  	.sleep-solution-wrapper .wrapper {
+  		flex-direction: column;
+  	}
+
+  	.sleep-solution-wrapper .text-block {
+  		max-width: 100%;
+  	}
+
+  	.sleep-solution-wrapper .wrapper h2.head-title {
+  		text-align: center;
+  	}
+
+  	.sleep-solution-wrapper .text-block p {
+  		text-align: center;
+  	}
+
+  	.sleep-solution-wrapper .wrapper .solution__cta {
+  		gap: 10px;
+  	}
+
+  	.sleep-solution-wrapper .wrapper .solution__cta a.btn--primary {
+  		line-height: 30px;
+  		font-size: 16px;
+  		height: 50px;
+  		padding-top: 10px;
+  		padding-bottom: 10px;
+  	}
+
+
+  	.sleep-solution-wrapper .features-block {
+  		max-width: 100%;
+  		margin-top: 40px;
+  		row-gap: 30px;
+  	}
+
+  	.sleep-solution-wrapper .features-block .feature {
+  		flex-direction: column;
+  		align-items: flex-start;
+  		justify-content: flex-start;
+  
+  	}
+
+  	.sleep-solution-wrapper .features-block .feature img {
+  		max-width: 55px;
+  		min-width: 55px;
+  	}
+
+  	.sleep-solution-wrapper .features-block .feature p {
+  		font-size: 20px;
+		  line-height: 27px;
+  	}
+  }

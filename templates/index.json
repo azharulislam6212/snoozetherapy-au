@@ -1,0 +1,398 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_section_XhiLRT": {
+      "type": "hero-section",
+      "settings": {
+        "image": "shopify://shop_images/Untitled_design_-_2024-10-26T183905.371.png",
+        "mobile_image": "shopify://shop_images/Untitled_430_x_531_px.png",
+        "image_ratio": "adapt",
+        "title": "<strong>Experience the sleep</strong> you've dreamt of.",
+        "text": "Join over<strong> 140,000 Customers</strong> who have transformed their <strong>sleep</strong> with us! ",
+        "offer_text": "From $1.49 per night",
+        "show_author": true,
+        "show_rating": true,
+        "rating": 5,
+        "author_image": "shopify://shop_images/1_12.png",
+        "author_title": "<strong>\"AMAZING!\"</strong>",
+        "author_text": "Claire. F",
+        "button_text": "Order Now",
+        "button_url": "shopify://products/3d-sleep-eye-mask",
+        "button_style": "primary",
+        "button_text_2": "30 Nights Risk-Free Trial",
+        "button_url_2": "#image-with-text",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
+    "icon_with_text_HYETBC": {
+      "type": "icon-with-text",
+      "blocks": {
+        "icon_block_LQETG4": {
+          "type": "icon_block",
+          "settings": {
+            "image": "shopify://shop_images/Group_359.svg",
+            "title": "<strong>Built for </strong>Better Sleep"
+          }
+        },
+        "icon_block_CmMnC3": {
+          "type": "icon_block",
+          "settings": {
+            "image": "shopify://shop_images/Group_360.svg",
+            "title": "<strong>Free AU </strong>delivery"
+          }
+        },
+        "icon_block_WWiA7d": {
+          "type": "icon_block",
+          "settings": {
+            "image": "shopify://shop_images/Group_361.svg",
+            "title": "<strong>medically </strong>approved"
+          }
+        },
+        "icon_block_JbMm6q": {
+          "type": "icon_block",
+          "settings": {
+            "image": "shopify://shop_images/Group_362.svg",
+            "title": "<strong>140k+  Happy</strong> Customers"
+          }
+        }
+      },
+      "block_order": [
+        "icon_block_LQETG4",
+        "icon_block_CmMnC3",
+        "icon_block_WWiA7d",
+        "icon_block_JbMm6q"
+      ],
+      "settings": {
+        "background_gradient": "#E6E8EA",
+        "text_color": "#334249",
+        "padding_top": 26,
+        "padding_bottom": 26,
+        "padding_top_m": 26,
+        "padding_bottom_m": 26
+      }
+    },
+    "featured_product_grid_qf3CC3": {
+      "type": "featured-product-grid",
+      "settings": {
+        "image_desktop": "shopify://shop_images/Subtraction_2.png",
+        "image_mobile": "shopify://shop_images/Path-429_34431fae-b2fe-4cc8-9648-5c57e6aed35d.png",
+        "title": "<strong>ALL YOU NEED FOR</strong>",
+        "sub_title": "A BETTER SLEEP",
+        "collection": "all",
+        "products": [
+          "3d-sleep-eye-mask",
+          "breathlace-breathing-necklace",
+          "sleep-pillow-spray",
+          "mouth-sleep-tape",
+          "noise-cancelling-ear-plugs",
+          "nose-sleep-strips",
+          "sad-therapy-lamp-pro",
+          "smart-wake-up-alarm-clock",
+          "smart-wakrup-alarm-clock-pro",
+          "wake-up-alarm-clock"
+        ],
+        "products_count": 50,
+        "desktop_column": "2",
+        "tab_column": "3",
+        "mobile_column": "1",
+        "background_gradient": "#e6e8ea",
+        "text_color": "#334249",
+        "product_card_background": "#ffffff",
+        "product_card_text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": true,
+        "padding_top": 112,
+        "padding_bottom": 152,
+        "padding_top_m": 46,
+        "padding_bottom_m": 68
+      }
+    },
+    "testimonial_review_aQwpr8": {
+      "type": "testimonial-review",
+      "blocks": {
+        "review_UfykQW": {
+          "type": "review",
+          "settings": {
+            "title": "Literally LIFE-CHANGING!",
+            "text": "The sleep I was getting to the sleep I'm getting now has literally changed my life! Couldn't be more happier. 5 stars!",
+            "show_rating": true,
+            "rating": 5,
+            "author": "Maria. R",
+            "varified_text": "Verified Buyer"
+          }
+        },
+        "review_RkzUUp": {
+          "type": "review",
+          "settings": {
+            "title": "Perfect",
+            "text": "Perfect stickyness on the mouth and nose tapes good size too + fast delivery",
+            "show_rating": true,
+            "rating": 5,
+            "author": "Simon. T",
+            "varified_text": "Verified Buyer"
+          }
+        },
+        "review_JNAab4": {
+          "type": "review",
+          "settings": {
+            "title": "BIG BIG BIG FAN",
+            "text": "The mouth tape is mouth taping!",
+            "show_rating": true,
+            "rating": 5,
+            "author": "Hassan. R",
+            "varified_text": "Verified Buyer"
+          }
+        },
+        "review_iTdWfy": {
+          "type": "review",
+          "settings": {
+            "title": "Winner<a href=\"https://emojipedia.org/trophy\">🏆</a>",
+            "text": "After trying everything, one little device stopped my Husbands snoring! I can finally sleep in peace so comfortably x",
+            "show_rating": true,
+            "rating": 5,
+            "author": "Joanna. R",
+            "varified_text": "Verified Buyer"
+          }
+        },
+        "review_cpdgwa": {
+          "type": "review",
+          "settings": {
+            "title": "Whoop Agrees",
+            "text": "Massive difference in my sleep according to my Whoop even I can feel the fresh feeling every morning",
+            "show_rating": true,
+            "rating": 5,
+            "author": "Den. B",
+            "varified_text": "Verified Buyer"
+          }
+        }
+      },
+      "block_order": [
+        "review_UfykQW",
+        "review_RkzUUp",
+        "review_JNAab4",
+        "review_iTdWfy",
+        "review_cpdgwa"
+      ],
+      "settings": {
+        "title": "Dreamy<strong> reviews</strong>",
+        "text": "Rated <em>4 </em>out of 5 based on <em>3,000+</em> verified reviews",
+        "background_gradient": "#E6E8EA",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": true,
+        "padding_top": 60,
+        "padding_bottom": 68,
+        "padding_top_m": 13,
+        "padding_bottom_m": 56
+      }
+    },
+    "custom_blocks_mDgtBc": {
+      "type": "custom-blocks",
+      "blocks": {
+        "portrait_block_bC4FBU": {
+          "type": "portrait_block",
+          "settings": {
+            "image": "shopify://shop_images/1_15.png",
+            "title": "96%",
+            "text": "Have reported an <strong>improvement </strong>in<strong> </strong>their<strong> sleep!</strong>",
+            "card_background": "#f4f5f7",
+            "text_color": "#334249"
+          }
+        },
+        "landscap_block_AV93gC": {
+          "type": "landscap_block",
+          "settings": {
+            "image": "shopify://shop_images/Group_359_8620ff18-b6ed-49c6-9442-8847589460bf.png",
+            "title": "140k+",
+            "text": "<strong>Happy sleepers</strong> (& counting)",
+            "card_background": "#e6e8ea",
+            "text_color": "#334249"
+          }
+        },
+        "landscap_block_style2_Xizj9P": {
+          "type": "landscap_block_style2",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-09-10T130910.047.png",
+            "title": "<strong>32.4%</strong>",
+            "text": "Reduction in time to fall asleep",
+            "card_background": "#F4F5F7",
+            "text_color": "#334249"
+          }
+        },
+        "portrait_block_style_2_YTmB9Y": {
+          "type": "portrait_block_style_2",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-09-11T165236.161.png",
+            "title": "30s",
+            "text": "That’s how often we sell an item!",
+            "card_background": "#E6E8EA",
+            "text_color": "#334249"
+          }
+        }
+      },
+      "block_order": [
+        "portrait_block_bC4FBU",
+        "landscap_block_AV93gC",
+        "landscap_block_style2_Xizj9P",
+        "portrait_block_style_2_YTmB9Y"
+      ],
+      "settings": {
+        "title": "here comes the <strong>numbers</strong>!",
+        "button_text": "Order Now",
+        "button_url": "shopify://collections/all",
+        "button_style": "primary",
+        "background": "#ffffff",
+        "text_color": "#334249",
+        "padding_top": 70,
+        "padding_bottom": 46,
+        "padding_top_m": 42,
+        "padding_bottom_m": 42
+      }
+    },
+    "image_with_text_Pg9hEz": {
+      "type": "image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/Subtraction_9_f2649e0d-ff6b-48dd-bbe8-8b30d9dc1e8f.png",
+        "image_mobile": "shopify://shop_images/Path_429_copy.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "image_ratio": "adapt",
+        "title": "<strong>Nights Risk</strong> Free Trial",
+        "text": "Try any of our products <strong>risk-free</strong> for <strong>30</strong> <strong>nights</strong>. Enjoy better sleep and well-being, guaranteed. Your <strong>journey</strong> to <strong>restful nights</strong> starts now!\"",
+        "button_text": "SHOP ALL",
+        "button_url": "shopify://collections/all",
+        "button_style": "secondary",
+        "background_gradient": "#ffffff",
+        "text_color": "#ffffff",
+        "padding_top": 186,
+        "padding_bottom": 138,
+        "padding_top_m": 102,
+        "padding_bottom_m": 70
+      }
+    },
+    "cateogroies_section_hyhDG3": {
+      "type": "cateogroies-section",
+      "blocks": {
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/ckchff5e_31512af9-b076-4939-bb74-697b84d6b7b2.png",
+            "title": "<strong>STOP SNORING</strong>",
+            "link_url": "#"
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/2_4e338fcd-581f-4484-a439-ccd8b8fbb5bb.png",
+            "title": "<strong>DEEPER SLEEP</strong>",
+            "link_url": "#"
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/1_d71c42c5-7995-4474-a73e-66a6da4f64a2.png",
+            "title": "<strong>MOUTH BREATHING</strong>",
+            "link_url": "#"
+          }
+        },
+        "category_cBAxAJ": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/tfjleb5t_53bddfcf-5f7a-4713-98e0-0b93dadb6215.png",
+            "title": "<strong>FALL ASLEEP FASTER</strong>",
+            "link_url": "#"
+          }
+        },
+        "category_bakWdr": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/4.png",
+            "title": "<strong>WAKE UP REFRESHED</strong>",
+            "link_url": "#"
+          }
+        }
+      },
+      "block_order": [
+        "category_LkUB8L",
+        "category_rfjCFM",
+        "category_XFCCJY",
+        "category_cBAxAJ",
+        "category_bakWdr"
+      ],
+      "settings": {
+        "title": "our <strong>solution</strong>, your <strong>sleep!</strong>",
+        "image_ratio": "square",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#F4F5F7",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": true,
+        "padding_top": 72,
+        "padding_bottom": 78,
+        "padding_top_m": 52,
+        "padding_bottom_m": 62
+      }
+    },
+    "text_image_rJCHFA": {
+      "type": "text-image",
+      "settings": {
+        "image": "shopify://shop_images/Untitled_773_x_371_px.png",
+        "title": "DRIVEN BY PASSION",
+        "sub_title": "FUELED BY A GOOD NIGHTS <em>REST</em>",
+        "content": "At our core, we believe that quality <strong>sleep</strong> is the foundation of a vibrant <strong>life</strong>. We're dedicated to creating <strong>innovative</strong> <strong>solutions</strong> that transform the way you <strong>sleep</strong>, helping you wake up feeling <strong>revitalised</strong> and ready to conquer your day. Join us on a <strong>mission</strong> to make <strong>every</strong> <strong>night</strong> a <strong>restful</strong> one and every <strong>morning</strong> a <strong>fresh</strong> start.",
+        "button_text": "SHOP ALL",
+        "button_url": "shopify://collections/all",
+        "button_style": "primary",
+        "background_color": "#f4f5f7",
+        "background_gradient": "#f4f5f7",
+        "text_color": "#334249",
+        "background_radius_per": 100,
+        "padding_top": 60,
+        "padding_bottom": 0,
+        "padding_top_m": 30,
+        "padding_bottom_m": 16
+      }
+    }
+  },
+  "order": [
+    "hero_section_XhiLRT",
+    "icon_with_text_HYETBC",
+    "featured_product_grid_qf3CC3",
+    "testimonial_review_aQwpr8",
+    "custom_blocks_mDgtBc",
+    "image_with_text_Pg9hEz",
+    "cateogroies_section_hyhDG3",
+    "text_image_rJCHFA"
+  ]
+}

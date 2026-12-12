@@ -1,0 +1,711 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": true
+          }
+        },
+        "custom_review_cxxYjc": {
+          "type": "custom_review",
+          "settings": {}
+        },
+        "text_UrhzRQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>94%</strong> of <strong>smokers</strong> reported to have <strong>completely</strong> <strong>quit</strong> <strong>smoking</strong>!</p>"
+          }
+        },
+        "text_79MUL6": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<h6><strong>BUY 2 GET 1 FREE - SITE WIDE! </strong></h6>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "feature_list_7F6yzz": {
+          "type": "feature_list",
+          "settings": {
+            "icon_1": "shopify://shop_images/Untitled_design_78.svg",
+            "icon__title_1": "Improves Mood",
+            "icon_2": "shopify://shop_images/Untitled_design_83.svg",
+            "icon__title_2": "Quit Bad Habits",
+            "icon_3": "shopify://shop_images/Untitled_design_81.svg",
+            "icon__title_3": "Calms Stress",
+            "icon_4": "shopify://shop_images/Untitled_design_82.svg",
+            "icon__title_4": "Deeper Sleep"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "delivery_t4VrhP": {
+          "type": "delivery",
+          "settings": {
+            "icon_1": "shopify://shop_images/Group_13_68630c42-7dfc-4a1b-b701-9d4b2661b499.svg",
+            "icon__title_1": "<strong>Backed </strong>By Science",
+            "icon_2": "shopify://shop_images/Group_16_3886a81a-c7ec-4f59-957a-de7cb79357a1.svg",
+            "icon__title_2": "<strong>Free AU</strong> Delivery",
+            "icon_3": "shopify://shop_images/Untitled_design_40_b1e78577-17c8-4ec8-a28a-633d6ad5158e.svg",
+            "icon__title_3": "<strong>Reduces </strong>Stress"
+          }
+        },
+        "text_zzPRdj": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "custom_review_cxxYjc",
+        "text_UrhzRQ",
+        "text_79MUL6",
+        "price",
+        "feature_list_7F6yzz",
+        "badges",
+        "description",
+        "variant_picker",
+        "buy_buttons",
+        "delivery_t4VrhP",
+        "text_zzPRdj"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "contained",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "rgba(0,0,0,0)",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "product_list_info_RzMBLR": {
+      "type": "product-list-info",
+      "blocks": {
+        "category_cBAxAJ": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/tfjleb5t_53bddfcf-5f7a-4713-98e0-0b93dadb6215.png",
+            "title": "Aids with quitting addictions",
+            "link_url": ""
+          }
+        },
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T104532.692.png",
+            "title": "Wake up feeling energised",
+            "link_url": ""
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T104255.002.png",
+            "title": "Boost calmness instantly",
+            "link_url": ""
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T104219.153.png",
+            "title": "Relieves stress & anxiety",
+            "link_url": ""
+          }
+        },
+        "category_RHqJyn": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T105211.859.png",
+            "title": "Promotes mindful breathing",
+            "link_url": ""
+          }
+        },
+        "category_kzzgx4": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T104658.983.png",
+            "title": "More controlled deep breathing",
+            "link_url": ""
+          }
+        },
+        "category_yCLeq6": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T105034.003.png",
+            "title": "Promote better quality of sleep",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_cBAxAJ",
+        "category_LkUB8L",
+        "category_XFCCJY",
+        "category_rfjCFM",
+        "category_RHqJyn",
+        "category_kzzgx4",
+        "category_yCLeq6"
+      ],
+      "settings": {
+        "title": "The<strong> Benefits</strong>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Days Risk Free Trial",
+        "cta_link": "#image-with-text",
+        "background_image": "shopify://shop_images/Subtraction_2_949c204a-fbcc-426f-89f0-2c11ca922410.png",
+        "top_icon": "shopify://shop_images/Untitled_design_62.svg",
+        "bottom_icon": "shopify://shop_images/Untitled_design_63.svg",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 88,
+        "padding_bottom": 162,
+        "padding_top_m": 66,
+        "padding_bottom_m": 160
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "type": "text-with-icon",
+      "blocks": {
+        "icon_feature_R4wbr9": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_56.svg",
+            "feature_text": "Calms Stress"
+          }
+        },
+        "icon_feature_CNnDy7": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_57.svg",
+            "feature_text": "Stylish Colours"
+          }
+        },
+        "icon_feature_3aaHjm": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_58.svg",
+            "feature_text": "Fall Asleep Faster"
+          }
+        },
+        "icon_feature_GBAT9V": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/svgviewer-output_4.svg",
+            "feature_text": "Hypoallergenic"
+          }
+        },
+        "icon_feature_pgTiyN": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Untitled_design_59.svg",
+            "feature_text": "For All Ages"
+          }
+        },
+        "icon_feature_zwhm7E": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/1_83ce79cb-1060-4d61-a683-a892ad1efba2.svg",
+            "feature_text": "Instant Calm"
+          }
+        }
+      },
+      "block_order": [
+        "icon_feature_R4wbr9",
+        "icon_feature_CNnDy7",
+        "icon_feature_3aaHjm",
+        "icon_feature_GBAT9V",
+        "icon_feature_pgTiyN",
+        "icon_feature_zwhm7E"
+      ],
+      "settings": {
+        "heading": "The <strong>Features</strong>",
+        "description": "",
+        "price_info": "",
+        "cta_text": "ORDER NOW",
+        "cta_link": "#main_product",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_image_with_text_RWif7X": {
+      "type": "custom-image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/g2w54g0q.png",
+        "image_mobile": "shopify://shop_images/g2w54g0q_f033e20c-b892-46cf-a451-9e43df9d0b2d.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "icon": "shopify://shop_images/Untitled_design_70.svg",
+        "image_ratio": "adapt",
+        "title": "<strong>DAYS RISK</strong> FREE TRIAL",
+        "text": "Try the Breathlace absolutely <strong>risk-free</strong> for <strong>30</strong> <strong>days</strong>. Experience calmer days & deeper sleep.",
+        "button_text": "Order Now",
+        "button_url": "#main_product",
+        "button_style": "secondary",
+        "background_gradient": "#fff",
+        "text_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 80,
+        "padding_bottom_m": 108
+      }
+    },
+    "custom_multi_column_gtkDx9": {
+      "type": "custom-multi-column",
+      "blocks": {
+        "category_Nz4UcG": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_8.svg",
+            "title": "Inhale",
+            "heading_tag": "h2",
+            "content": "<p>Wear the Breathlace and take a deep, calming breath in.</p>",
+            "link_url": ""
+          }
+        },
+        "category_tq7C9g": {
+          "type": "Category",
+          "settings": {
+            "spilit": true,
+            "image": "shopify://shop_images/svgviewer-output_9.svg",
+            "title": "Exhale",
+            "heading_tag": "h2",
+            "content": "<p>Breathe out slowly, letting your body relax.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AM6jHQ": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_10.svg",
+            "title": "Release",
+            "heading_tag": "h2",
+            "content": "<p>Feel your stress fade as you calm your mind.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_Nz4UcG",
+        "category_tq7C9g",
+        "category_AM6jHQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p><strong>How to</strong> use </p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Days Risk Free",
+        "cta_link": "#image-with-text",
+        "top_icon": "shopify://shop_images/svgviewer-output_11.svg",
+        "desktop_column": "3",
+        "tab_column": "2",
+        "mobile_column": "1",
+        "background_gradient": "",
+        "text_color": "",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": true,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 10,
+        "padding_bottom_m": 20
+      }
+    },
+    "faq_rD7k8D": {
+      "type": "faq",
+      "blocks": {
+        "item_TbpXhD": {
+          "type": "item",
+          "settings": {
+            "title": "Is the Breathlace a stylish accessory?",
+            "content": "<p>Yes, the Breathlace is both functional and stylish, designed to complement any outfit while providing stress-relieving benefits.</p>"
+          }
+        },
+        "item_rPY9RK": {
+          "type": "item",
+          "settings": {
+            "title": "Is the Breathlace adjustable to fit different neck sizes?",
+            "content": "<p>Yes, the Breathlace is designed to be fully adjustable, ensuring a comfortable fit for all users</p>"
+          }
+        },
+        "item_zmDGiL": {
+          "type": "item",
+          "settings": {
+            "title": "How does the Breathlace help with stress relief?",
+            "content": "<p>The Breathlace encourages deep, controlled breathing, which activates the body’s natural relaxation response, reducing stress and anxiety.</p>"
+          }
+        },
+        "item_xDx7RQ": {
+          "type": "item",
+          "settings": {
+            "title": "How does the Breathlace compare to other stress-relief tools?",
+            "content": "<p>Unlike other stress-relief products, the Breathlace is a non-invasive, portable accessory that naturally encourages relaxation without any electronic or medicinal components.</p>"
+          }
+        },
+        "item_TErizk": {
+          "type": "item",
+          "settings": {
+            "title": "How soon will I notice a difference in my stress levels?",
+            "content": "<p>Many users feel an immediate sense of calm after a few minutes of deep breathing with the Breathlace. Regular use can lead to more long-term stress relief and better sleep.</p>"
+          }
+        },
+        "item_QjXPGQ": {
+          "type": "item",
+          "settings": {
+            "title": "Is the Breathlace suitable for people of all ages?",
+            "content": "<p>Yes, the Breathlace is suitable for adults of all ages, helping anyone who wants to reduce stress and improve their sleep quality.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_TbpXhD",
+        "item_rPY9RK",
+        "item_zmDGiL",
+        "item_xDx7RQ",
+        "item_TErizk",
+        "item_QjXPGQ"
+      ],
+      "settings": {
+        "full_width": true,
+        "bg_img": "shopify://shop_images/Subtraction_9_5fb2334c-0790-4746-a3fd-479b645b72d4.png",
+        "subheading": "",
+        "title": "<p>Have a <strong>question?</strong></p>",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "Contact Us",
+        "button_url": "shopify://pages/contact",
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 70,
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "scientifically_backed_WxLDFk": {
+      "type": "scientifically-backed",
+      "blocks": {
+        "feature_rBGHeq": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Backed By Science"
+          }
+        },
+        "feature_KCaccR": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Stainless Steel"
+          }
+        },
+        "feature_i3nLqX": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Instant Calm & Relief"
+          }
+        },
+        "feature_chFdaA": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Adjustable Chain"
+          }
+        },
+        "feature_EwnnGL": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Stylish Design"
+          }
+        },
+        "feature_467zAY": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Hypoallergenic"
+          }
+        },
+        "feature_c8L4LP": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "100+ 5 Star Reviews"
+          }
+        }
+      },
+      "block_order": [
+        "feature_rBGHeq",
+        "feature_KCaccR",
+        "feature_i3nLqX",
+        "feature_chFdaA",
+        "feature_EwnnGL",
+        "feature_467zAY",
+        "feature_c8L4LP"
+      ],
+      "settings": {
+        "header_title": "Let's <strong>Compare</strong>",
+        "sub_title": "",
+        "calmfy_title": "Snooze Therapy",
+        "calmfy_button_text": "Buy Now",
+        "other_product_title": "Other Brands",
+        "cta_link": "#main_product",
+        "cta_text": "Try Now",
+        "cta_text_m": "Try Now",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 0
+      }
+    },
+    "17257999399b9856ff": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_q6R8kd": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_q6R8kd"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subtraction_9.svg",
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "nose_breathing_VGymeG": {
+      "type": "nose-breathing",
+      "blocks": {
+        "category_8kXDnU": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>DAY 1</p>",
+            "title": "Instant Calm",
+            "heading_tag": "h5",
+            "content": "<p>Feel the tension melt away as your breathing becomes more controlled.</p>",
+            "link_url": ""
+          }
+        },
+        "category_GA7JF9": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 1</p>",
+            "title": "Stress-Free Days",
+            "heading_tag": "h5",
+            "content": "<p>Say goodbye to stress and welcome a calmer, more peaceful you.</p>",
+            "link_url": ""
+          }
+        },
+        "category_kd4qfA": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>WEEK 2</p>",
+            "title": "Sharper Focus",
+            "heading_tag": "h5",
+            "content": "<p>Stay focused and productive with better clarity and mental sharpness.</p>",
+            "link_url": ""
+          }
+        },
+        "category_P3RDFX": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 3</p>",
+            "title": "Restful Nights",
+            "heading_tag": "h5",
+            "content": "<p>Drift off into deep, restful sleep, waking up feeling refreshed.</p>",
+            "link_url": ""
+          }
+        },
+        "category_cHFiPf": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>MONTH 1</p>",
+            "title": "Total Transformation",
+            "heading_tag": "h5",
+            "content": "<p>Enjoy a happier, healthier, and more energised you—every single day!</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_8kXDnU",
+        "category_GA7JF9",
+        "category_kd4qfA",
+        "category_P3RDFX",
+        "category_cHFiPf"
+      ],
+      "settings": {
+        "title": "<p>WHAT TO <strong>EXPECT!</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": false,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": false,
+        "padding_top": 80,
+        "padding_bottom": 90,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "type": "custom-richtext",
+      "settings": {
+        "poster_image": "shopify://shop_images/Untitled_design_-_2024-10-03T101935.840.png",
+        "heading": "<strong>Breathe Better, Feel Calmer</strong>",
+        "sub_heading": "",
+        "description": "",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "primary",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background": "",
+        "text_color": "",
+        "padding_top": 84,
+        "padding_bottom": 40,
+        "padding_top_m": 58,
+        "padding_bottom_m": 58
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_list_info_RzMBLR",
+    "text_with_icon_JF9P8y",
+    "custom_image_with_text_RWif7X",
+    "custom_multi_column_gtkDx9",
+    "faq_rD7k8D",
+    "scientifically_backed_WxLDFk",
+    "17257999399b9856ff",
+    "nose_breathing_VGymeG",
+    "custom_richtext_ktKYX4"
+  ]
+}

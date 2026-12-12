@@ -1,0 +1,721 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": true
+          }
+        },
+        "custom_review_jBa6d3": {
+          "type": "custom_review",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_cLWzEA": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "text_UrhzRQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>93 out of 100 users </strong>reported uninterrupted sleep without <strong>noise disturbances</strong></p>"
+          }
+        },
+        "text_jERUyi": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<h6><strong>BUY 2 GET 1 FREE - SITE WIDE!</strong></h6>"
+          }
+        },
+        "feature_list_QirpjA": {
+          "type": "feature_list",
+          "settings": {
+            "icon_1": "shopify://shop_images/Untitled_design_84.svg",
+            "icon__title_1": "Pressure-Free",
+            "icon_2": "shopify://shop_images/no-preservatives.svg",
+            "icon__title_2": "-33Db Sound",
+            "icon_3": "shopify://shop_images/Untitled_design_82.svg",
+            "icon__title_3": "Deeper Sleep",
+            "icon_4": "shopify://shop_images/smile.svg",
+            "icon__title_4": "100+ <strong>Applications</strong>"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "delivery_t4VrhP": {
+          "type": "delivery",
+          "settings": {
+            "icon_1": "shopify://shop_images/6_39880b85-f2c5-472b-abf1-7723a6e074d2.svg",
+            "icon__title_1": "<strong>Free AU</strong> Delivery",
+            "icon_2": "shopify://shop_images/7_c7c16cac-56f5-42b6-84b5-05021ef8535b.svg",
+            "icon__title_2": "<strong>Absorbs </strong>-33dB",
+            "icon_3": "shopify://shop_images/8_136bd135-ed48-4fc0-be24-3a7a0d969e29.svg",
+            "icon__title_3": "<strong>Perfect fit</strong> for all"
+          }
+        },
+        "text_zzPRdj": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>For better </em><em><strong>sleep</strong></em><em>, </em><em><strong>deeper</strong></em><em> </em><em><strong>focus</strong></em><em> & </em><em><strong>calm</strong></em></p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "custom_review_jBa6d3",
+        "judge_me_reviews_preview_badge_cLWzEA",
+        "text_UrhzRQ",
+        "text_jERUyi",
+        "feature_list_QirpjA",
+        "badges",
+        "description",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "delivery_t4VrhP",
+        "text_zzPRdj"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "contained",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "rgba(0,0,0,0)",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "product_list_info_RzMBLR": {
+      "type": "product-list-info",
+      "blocks": {
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T123516.342.png",
+            "title": "Enjoy deeper & uninterrupted sleep",
+            "link_url": ""
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T124004.118_39170f70-8dd5-4280-90bd-64d775037dbf.png",
+            "title": "Reduces stress",
+            "link_url": ""
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T123918.929.png",
+            "title": "Block out noise whilst travelling",
+            "link_url": ""
+          }
+        },
+        "category_qWAnBr": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T124408.854.png",
+            "title": "Shields ear drums",
+            "link_url": ""
+          }
+        },
+        "category_nt9PYW": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-03T124730.362.webp",
+            "title": "Improves focus and concentration",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_LkUB8L",
+        "category_rfjCFM",
+        "category_XFCCJY",
+        "category_qWAnBr",
+        "category_nt9PYW"
+      ],
+      "settings": {
+        "title": "The<strong> Benefits</strong>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background_image": "shopify://shop_images/Subtraction_2_949c204a-fbcc-426f-89f0-2c11ca922410.png",
+        "top_icon": "shopify://shop_images/1_c1328826-d33d-4ac3-8a78-42bacc83a988.svg",
+        "bottom_icon": "shopify://shop_images/Untitled_design_35.svg",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 88,
+        "padding_bottom": 162,
+        "padding_top_m": 66,
+        "padding_bottom_m": 160
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "type": "text-with-icon",
+      "blocks": {
+        "icon_feature_R4wbr9": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/1_85db9051-92fb-40d7-8476-ed237c0eb5c8.svg",
+            "feature_text": "Applications"
+          }
+        },
+        "icon_feature_CNnDy7": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/2_8b5e495e-66b4-4053-aa39-168621b70591.svg",
+            "feature_text": "Pressure-Free"
+          }
+        },
+        "icon_feature_3aaHjm": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/3_2823a0c2-0e5f-4f80-a9e2-6b46a4953f2f.svg",
+            "feature_text": "Noise Filtering"
+          }
+        },
+        "icon_feature_GBAT9V": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/svgviewer-output_4.svg",
+            "feature_text": "Hypoallergenic"
+          }
+        },
+        "icon_feature_pgTiyN": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/9.svg",
+            "feature_text": "Waterproof"
+          }
+        },
+        "icon_feature_zwhm7E": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/10.svg",
+            "feature_text": "Travel Friendly"
+          }
+        }
+      },
+      "block_order": [
+        "icon_feature_R4wbr9",
+        "icon_feature_CNnDy7",
+        "icon_feature_3aaHjm",
+        "icon_feature_GBAT9V",
+        "icon_feature_pgTiyN",
+        "icon_feature_zwhm7E"
+      ],
+      "settings": {
+        "heading": "Why we're <strong>#1</strong>",
+        "description": "",
+        "price_info": "Under $1.33 per night",
+        "cta_text": "Try Now",
+        "cta_link": "#main_product",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_image_with_text_RWif7X": {
+      "type": "custom-image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/g2w54g0q.png",
+        "image_mobile": "shopify://shop_images/g2w54g0q_f033e20c-b892-46cf-a451-9e43df9d0b2d.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "icon": "shopify://shop_images/Untitled_design_29.svg",
+        "image_ratio": "adapt",
+        "title": "<strong>DAYS RISK</strong> FREE TRIAL",
+        "text": "Try our <strong>Ear Plugs </strong>absolutely <strong>risk-free</strong> for <strong>30</strong> <strong>days</strong>. Enjoy better sleep and well-being, guaranteed!",
+        "button_text": "Order Ear Plugs Now",
+        "button_url": "#main_product",
+        "button_style": "secondary",
+        "background_gradient": "#fff",
+        "text_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 80,
+        "padding_bottom_m": 108
+      }
+    },
+    "custom_multi_column_gtkDx9": {
+      "type": "custom-multi-column",
+      "blocks": {
+        "category_Nz4UcG": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_8.svg",
+            "title": "SELECT",
+            "heading_tag": "h2",
+            "content": "<p>Choose the perfect earplug size for a secure, custom fit.</p>",
+            "link_url": ""
+          }
+        },
+        "category_tq7C9g": {
+          "type": "Category",
+          "settings": {
+            "spilit": true,
+            "image": "shopify://shop_images/svgviewer-output_9.svg",
+            "title": "INSERT",
+            "heading_tag": "h2",
+            "content": "<p>Place the earplugs in your ears to seal out surrounding noise.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AM6jHQ": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_10.svg",
+            "title": "BLOCK",
+            "heading_tag": "h2",
+            "content": "<p>Experience complete noise cancellation and enjoy uninterrupted quiet.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_Nz4UcG",
+        "category_tq7C9g",
+        "category_AM6jHQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p><strong>EASY AS 1, 2, 3...</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk-Free Trial",
+        "cta_link": "#image-with-text",
+        "top_icon": "shopify://shop_images/svgviewer-output_11.svg",
+        "desktop_column": "3",
+        "tab_column": "2",
+        "mobile_column": "1",
+        "background_gradient": "",
+        "text_color": "",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": true,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 10,
+        "padding_bottom_m": 20
+      }
+    },
+    "faq_rD7k8D": {
+      "type": "faq",
+      "blocks": {
+        "item_TbpXhD": {
+          "type": "item",
+          "settings": {
+            "title": "How effective are these earplugs at reducing noise?",
+            "content": "<p>Our <strong>earplugs</strong> can block up to <strong>33dB</strong> of <strong>noise</strong>, providing excellent sound reduction for <strong>sleep</strong>, <strong>travel</strong>, <strong>study</strong>, and more.</p>"
+          }
+        },
+        "item_rPY9RK": {
+          "type": "item",
+          "settings": {
+            "title": "Are the earplugs comfortable for long-term use?",
+            "content": "<p>Yes, they are <strong>designed</strong> with <strong>ultra-soft</strong>, <strong>hypoallergenic</strong> materials and a <strong>customisable fit </strong>for <strong>maximum</strong> comfort, even during extended wear.</p>"
+          }
+        },
+        "item_zmDGiL": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use these earplugs for sleeping if I’m a side sleeper?",
+            "content": "<p><strong>Absolutely!</strong> Our <strong>earplugs</strong> feature a <strong>pressure-free design</strong> that stays <strong>comfortable</strong> and secure for side <strong>sleepers</strong>.</p><p></p>"
+          }
+        },
+        "item_xDx7RQ": {
+          "type": "item",
+          "settings": {
+            "title": "Does this product include a carry case?",
+            "content": "<p>Yes, it comes with a <strong>portable</strong>, <strong>convenient</strong> <strong>carry case</strong> for easy <strong>storage</strong> and <strong>travel</strong>.</p>"
+          }
+        },
+        "item_TErizk": {
+          "type": "item",
+          "settings": {
+            "title": "Are these earplugs suitable for people with sensitive skin or allergies?",
+            "content": "<p>Yes, our <strong>earplugs</strong> are made from <strong>hypoallergenic</strong>,<strong> skin-friendly materials</strong> that are <strong>safe</strong> for those with <strong>sensitive skin</strong> or <strong>allergies</strong>.</p>"
+          }
+        },
+        "item_QjXPGQ": {
+          "type": "item",
+          "settings": {
+            "title": "Will these earplugs block out loud construction noise or traffic?",
+            "content": "<p>Yes, our <strong>earplugs</strong> provide the <strong>highest</strong> <strong>noise</strong> <strong>cancellation</strong> on the market, reducing sound by up to <strong>33dB</strong>, making them ideal for <strong>blocking</strong> out <strong>loud</strong> <strong>environments</strong> like <strong>construction</strong> or <strong>traffic</strong>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_TbpXhD",
+        "item_rPY9RK",
+        "item_zmDGiL",
+        "item_xDx7RQ",
+        "item_TErizk",
+        "item_QjXPGQ"
+      ],
+      "settings": {
+        "full_width": true,
+        "bg_img": "shopify://shop_images/Subtraction_9_5fb2334c-0790-4746-a3fd-479b645b72d4.png",
+        "subheading": "",
+        "title": "<p>Have a <strong>question?</strong></p>",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "Contact Us",
+        "button_url": "shopify://pages/contact",
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 70,
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "scientifically_backed_WxLDFk": {
+      "type": "scientifically-backed",
+      "blocks": {
+        "feature_rBGHeq": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Designed By Experts"
+          }
+        },
+        "feature_KCaccR": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Breathable"
+          }
+        },
+        "feature_NddEx4": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Waterproof"
+          }
+        },
+        "feature_i3nLqX": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "33+ dB Reduction"
+          }
+        },
+        "feature_chFdaA": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Customisable Fit"
+          }
+        },
+        "feature_EwnnGL": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Includes Travel Case"
+          }
+        },
+        "feature_467zAY": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "147+ 5 Star Reviews"
+          }
+        },
+        "feature_c8L4LP": {
+          "type": "feature",
+          "disabled": true,
+          "settings": {
+            "feature_text": "Over 96% Success Rate"
+          }
+        }
+      },
+      "block_order": [
+        "feature_rBGHeq",
+        "feature_KCaccR",
+        "feature_NddEx4",
+        "feature_i3nLqX",
+        "feature_chFdaA",
+        "feature_EwnnGL",
+        "feature_467zAY",
+        "feature_c8L4LP"
+      ],
+      "settings": {
+        "header_title": "Let's <strong>Compare</strong>",
+        "sub_title": "",
+        "calmfy_title": "Snooze Therapy",
+        "calmfy_button_text": "Buy Now",
+        "other_product_title": "Other Brands",
+        "cta_link": "#main_product",
+        "cta_text": "Try Now",
+        "cta_text_m": "Try Now",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 0
+      }
+    },
+    "17257999399b9856ff": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_q6R8kd": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_q6R8kd"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subtraction_9.svg",
+        "top_icon": "shopify://shop_images/Untitled_design_37.svg",
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "nose_breathing_VGymeG": {
+      "type": "nose-breathing",
+      "blocks": {
+        "category_8kXDnU": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>NIGHT 1</p>",
+            "title": "INSTANT RELIEF",
+            "heading_tag": "h5",
+            "content": "<p>Experience immediate noise reduction with a comfortable, secure fit, promoting better sleep from the first night.</p>",
+            "link_url": ""
+          }
+        },
+        "category_GA7JF9": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 1</p>",
+            "title": "BETTER SLEEP QUALITY",
+            "heading_tag": "h5",
+            "content": "<p>Experience minimal disruptions during sleep as the earplugs block out external noise, allowing for longer uninterrupted sleep. </p>",
+            "link_url": ""
+          }
+        },
+        "category_kd4qfA": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>WEEK 2</p>",
+            "title": "EHANCED RESFULNESS",
+            "heading_tag": "h5",
+            "content": "<p>Wake up feeling more refreshed & energised, with deeper, uninterrupted sleep </p>",
+            "link_url": ""
+          }
+        },
+        "category_P3RDFX": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 3</p>",
+            "title": "INCREASED PRODUCTIVITY",
+            "heading_tag": "h5",
+            "content": "<p>Enjoy improved concentration & reduced distraction in noisy environments thanks to consistent noise reduction</p>",
+            "link_url": ""
+          }
+        },
+        "category_cHFiPf": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>MONTH 1</p>",
+            "title": "LONG-TERM NOISE MANAGEMENT",
+            "heading_tag": "h5",
+            "content": "<p>Benefit from a significant improvement in sleep patterns & overall well being, with reduced exposure to disruptive noises.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AiWVMt": {
+          "type": "Category",
+          "disabled": true,
+          "settings": {
+            "reverse": true,
+            "image": "<p>Month 3</p>",
+            "title": "Optimised Sleep Patterns",
+            "heading_tag": "h4",
+            "content": "<p>Achieve a routine of consistent deep sleep, leading to improved health, focus, and overall well-being.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_8kXDnU",
+        "category_GA7JF9",
+        "category_kd4qfA",
+        "category_P3RDFX",
+        "category_cHFiPf",
+        "category_AiWVMt"
+      ],
+      "settings": {
+        "title": "<p>WHAT TO <strong>EXPECT!</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "bottom_icon": "shopify://shop_images/5_d2afe38a-2a7d-4794-a9a5-ccd0a312b5ed.svg",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": false,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": false,
+        "padding_top": 80,
+        "padding_bottom": 90,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "type": "custom-richtext",
+      "settings": {
+        "heading": "<strong>AU'S</strong> MOST <strong>EFFECTIVE</strong>",
+        "sub_heading": "<strong>noise</strong>-<strong>cancelling</strong> <strong>ear plugs</strong>",
+        "description": "",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "primary",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "background": "",
+        "text_color": "",
+        "padding_top": 84,
+        "padding_bottom": 40,
+        "padding_top_m": 58,
+        "padding_bottom_m": 58
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_list_info_RzMBLR",
+    "text_with_icon_JF9P8y",
+    "custom_image_with_text_RWif7X",
+    "custom_multi_column_gtkDx9",
+    "faq_rD7k8D",
+    "scientifically_backed_WxLDFk",
+    "17257999399b9856ff",
+    "nose_breathing_VGymeG",
+    "custom_richtext_ktKYX4"
+  ]
+}

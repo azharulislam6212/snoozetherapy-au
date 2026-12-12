@@ -1,0 +1,721 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": true
+          }
+        },
+        "custom_review_GAaAdk": {
+          "type": "custom_review",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_cLWzEA": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "text_UrhzRQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Struggling</strong> to <strong>fall asleep</strong> within <strong>10</strong> <strong>minutes</strong>? </p>"
+          }
+        },
+        "text_7mY4eW": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<h6><strong>BUY 2 GET 1 FREE - SITE WIDE!</strong></h6>"
+          }
+        },
+        "feature_list_488DBB": {
+          "type": "feature_list",
+          "settings": {
+            "icon_1": "shopify://shop_images/14_29d66f57-ee48-4fdf-9a02-c62219e7c675.svg",
+            "icon__title_1": "Restful Sleep",
+            "icon_2": "shopify://shop_images/15.svg",
+            "icon__title_2": "Relaxing Scent",
+            "icon_3": "shopify://shop_images/Untitled_design_81.svg",
+            "icon__title_3": "Relax & Unwind &nbsp;",
+            "icon_4": "shopify://shop_images/Untitled_design_87.svg",
+            "icon__title_4": "Vegan"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "block",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "delivery_t4VrhP": {
+          "type": "delivery",
+          "settings": {
+            "icon_1": "shopify://shop_images/Group_17.svg",
+            "icon__title_1": "<strong>Approved </strong>By Doctors",
+            "icon_2": "shopify://shop_images/Group_16.svg",
+            "icon__title_2": "<strong>Free AU</strong> Delivery",
+            "icon_3": "shopify://shop_images/Group_13.svg",
+            "icon__title_3": "<strong>Guaranteed </strong>Results"
+          }
+        },
+        "text_zzPRdj": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>97.6%</strong> of <strong>users</strong> reported <strong>falling</strong> <strong>asleep</strong> within <strong>10 minutes</strong> of using the <strong>spray</strong></p>"
+          }
+        },
+        "collapsible_text_PNbWnb": {
+          "type": "collapsible_text",
+          "settings": {
+            "title": "Ingredients",
+            "content": "<p>Aqua, Butylene Glycol, Glycerin, Erythritol, Arginine, Hydrolyzed Sodium Hyaluronate, Dipotassium Glycyrrhizate, PEG-40 Hydrogenated Castor Oil, Disodium EDTA, Hydroxyacetophenone, 1,2-Hexanediol, Paeonia Albiflora Root Extract, Anthyllis Vulneraria Flower Extract, Crocus Sativus Flower Extract, Taraxacum Mongolicum Extract, Lavender Oil, Sandalwood Fragrance Oil.&nbsp;</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "custom_review_GAaAdk",
+        "judge_me_reviews_preview_badge_cLWzEA",
+        "text_UrhzRQ",
+        "text_7mY4eW",
+        "feature_list_488DBB",
+        "badges",
+        "description",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "delivery_t4VrhP",
+        "text_zzPRdj",
+        "collapsible_text_PNbWnb"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "rgba(0,0,0,0)",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "product_list_info_RzMBLR": {
+      "type": "product-list-info",
+      "blocks": {
+        "category_LkUB8L": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T123800.039.png",
+            "title": "<strong>&nbsp;Supports Restful Nights&nbsp;</strong>",
+            "link_url": ""
+          }
+        },
+        "category_XFCCJY": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T123926.828.png",
+            "title": "&nbsp;<strong>Peaceful Bedtime Experience</strong>&nbsp;",
+            "link_url": ""
+          }
+        },
+        "category_rfjCFM": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T124250.043.png",
+            "title": "&nbsp;<strong>Helps You Unwind</strong>&nbsp;",
+            "link_url": ""
+          }
+        },
+        "category_cBAxAJ": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/tfjleb5t_53bddfcf-5f7a-4713-98e0-0b93dadb6215.png",
+            "title": "Offers soothing aromatherapy",
+            "link_url": ""
+          }
+        },
+        "category_RHqJyn": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T124334.015.png",
+            "title": "Promotes natural sleep cycles",
+            "link_url": ""
+          }
+        },
+        "category_kzzgx4": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T124945.132.png",
+            "title": "<strong>&nbsp;Comforting Bedtime Scent&nbsp;</strong>",
+            "link_url": ""
+          }
+        },
+        "category_GVCR3T": {
+          "type": "Category",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_-_2024-10-04T124827.153.png",
+            "title": "Aids balance mood and emotions",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_LkUB8L",
+        "category_XFCCJY",
+        "category_rfjCFM",
+        "category_cBAxAJ",
+        "category_RHqJyn",
+        "category_kzzgx4",
+        "category_GVCR3T"
+      ],
+      "settings": {
+        "title": "The<strong> Benefits</strong>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Order Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk Free Trial",
+        "cta_link": "#image-with-text",
+        "background_image": "shopify://shop_images/Subtraction_2_949c204a-fbcc-426f-89f0-2c11ca922410.png",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 88,
+        "padding_bottom": 162,
+        "padding_top_m": 66,
+        "padding_bottom_m": 160
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "type": "text-with-icon",
+      "blocks": {
+        "icon_feature_R4wbr9": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Snooze-Therapy_Sleep-Pillow-Spray_Web-Icons_Fabric_Friendly.png",
+            "feature_text": "Fabric Friendly"
+          }
+        },
+        "icon_feature_CNnDy7": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/Snooze-Therapy_Sleep-Pillow-Spray_Web-Icons_Expert_Formula.png",
+            "feature_text": "Expert Formula"
+          }
+        },
+        "icon_feature_3aaHjm": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/2_4758d043-bb53-4058-9cfe-ae2448f765aa.svg",
+            "feature_text": "Safe & Certified"
+          }
+        },
+        "icon_feature_GBAT9V": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/svgviewer-output_4.svg",
+            "feature_text": "Natural Calming Ingredients"
+          }
+        },
+        "icon_feature_pgTiyN": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/3_fad9a6ea-334e-424a-a830-850cbb8a6a85.svg",
+            "feature_text": "Calming Scent"
+          }
+        },
+        "icon_feature_zwhm7E": {
+          "type": "icon_feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/1_83ce79cb-1060-4d61-a683-a892ad1efba2.svg",
+            "feature_text": "Everyday Use "
+          }
+        }
+      },
+      "block_order": [
+        "icon_feature_R4wbr9",
+        "icon_feature_CNnDy7",
+        "icon_feature_3aaHjm",
+        "icon_feature_GBAT9V",
+        "icon_feature_pgTiyN",
+        "icon_feature_zwhm7E"
+      ],
+      "settings": {
+        "heading": "Why we're <strong>#1</strong>",
+        "description": "",
+        "price_info": "From $0.01 per spray",
+        "cta_text": "Try Now",
+        "cta_link": "#main_product",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 0,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_image_with_text_RWif7X": {
+      "type": "custom-image-with-text",
+      "settings": {
+        "image_desktop": "shopify://shop_images/g2w54g0q.png",
+        "image_mobile": "shopify://shop_images/g2w54g0q_f033e20c-b892-46cf-a451-9e43df9d0b2d.png",
+        "image": "shopify://shop_images/Untitled_design_-_2024-09-11T172758.207.png",
+        "image_ratio": "adapt",
+        "title": "<strong>NIGHTS RISK</strong> FREE TRIAL",
+        "text": "Try our <strong>Sleep Pillow Spray</strong> risk-free for <strong>30 nights</strong>. Bring a <strong>calming scent</strong> to your bedtime routine and unwind in comfort.&nbsp;",
+        "button_text": "Order Now",
+        "button_url": "#main_product",
+        "button_style": "secondary",
+        "background_gradient": "#fff",
+        "text_color": "#ffffff",
+        "padding_top": 26,
+        "padding_bottom": 80,
+        "padding_top_m": 80,
+        "padding_bottom_m": 18
+      }
+    },
+    "custom_multi_column_gtkDx9": {
+      "type": "custom-multi-column",
+      "blocks": {
+        "category_Nz4UcG": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_8.svg",
+            "title": "SHAKE",
+            "heading_tag": "h2",
+            "content": "<p>Peel off a mouth tape strip from the sheet and get ready for your best night's sleep.</p>",
+            "link_url": ""
+          }
+        },
+        "category_tq7C9g": {
+          "type": "Category",
+          "settings": {
+            "spilit": true,
+            "image": "shopify://shop_images/svgviewer-output_9.svg",
+            "title": "SPRAY",
+            "heading_tag": "h2",
+            "content": "<p>Position the strip in the centre of your lips and apply it naturally, smoothing it out for a secure fit.</p>",
+            "link_url": ""
+          }
+        },
+        "category_AM6jHQ": {
+          "type": "Category",
+          "settings": {
+            "spilit": false,
+            "image": "shopify://shop_images/svgviewer-output_10.svg",
+            "title": "SLEEP",
+            "heading_tag": "h2",
+            "content": "<p>Prepare to reap the rewards of nasal breathing.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_Nz4UcG",
+        "category_tq7C9g",
+        "category_AM6jHQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p>EASY AS <strong>1, 2, 3...</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "Try Now",
+        "btn_url": "#main_product",
+        "cta_text": "30 Nights Risk-Free Trial",
+        "cta_link": "#image-with-text",
+        "top_icon": "shopify://shop_images/svgviewer-output_11.svg",
+        "desktop_column": "3",
+        "tab_column": "2",
+        "mobile_column": "1",
+        "background_gradient": "",
+        "text_color": "",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": true,
+        "enable_pagination": true,
+        "enable_pagination_mobile": true,
+        "enable_navigation": true,
+        "enable_navigation_desktop": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 10,
+        "padding_bottom_m": 20
+      }
+    },
+    "faq_rD7k8D": {
+      "type": "faq",
+      "blocks": {
+        "item_TbpXhD": {
+          "type": "item",
+          "settings": {
+            "title": "How long does the effect of the spray last?",
+            "content": "<p>The <strong>calming</strong> <strong>effects</strong> typically last through the <strong>night</strong>, helping you fall <strong>asleep faster </strong>and <strong>stay asleep longer.</strong></p>"
+          }
+        },
+        "item_rPY9RK": {
+          "type": "item",
+          "settings": {
+            "title": "How many sprays should I use per night?",
+            "content": "<p>We recommend<strong> 4-6 sprays</strong> on your <strong>pillow</strong> and <strong>bedding</strong> for <strong>optimal</strong> <strong>results</strong></p>"
+          }
+        },
+        "item_zmDGiL": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use the spray if I have allergies?",
+            "content": "<p>The spray is made with <strong>hypoallergenic ingredients</strong>, making it <strong>suitable</strong> for most people with <strong>sensitivities</strong>.</p>"
+          }
+        },
+        "item_xDx7RQ": {
+          "type": "item",
+          "settings": {
+            "title": "How long will a bottle of Sleep Spray last?",
+            "content": "<p>A <strong>100ml</strong> spray bottle delivers around <strong>1400</strong> sprays. If you use <strong>4-6 </strong>sprays per night, a <strong>100ml</strong> bottle would last approximately <strong>9 months to 1 year</strong> (given every-day use)</p>"
+          }
+        },
+        "item_TErizk": {
+          "type": "item",
+          "settings": {
+            "title": "How does it work to make me fall asleep?",
+            "content": "<p>Our Sleep Spray is powered by scientifically proven ingredients like<strong> Lavender</strong> and <strong>Sandalwood</strong>, &nbsp;which instantly relax your <strong>mind</strong> and <strong>body</strong>. Just a few sprays transform your bedroom into a c<strong>alming sanctuary</strong>, helping you fall asleep much <strong>faster</strong> and <strong>stay asleep longer</strong>—<strong>experience</strong> the <strong>ultimate sleep solution</strong> with every use!</p>"
+          }
+        },
+        "item_QjXPGQ": {
+          "type": "item",
+          "settings": {
+            "title": "Does the spray help with insomnia?",
+            "content": "<p>While <strong>individual</strong> <strong>results</strong> may <strong>vary</strong>, <strong>many users</strong> with <strong>insomnia</strong> have <strong>reported</strong> improved <strong>sleep</strong> <strong>quality</strong> and <strong>falling asleep faster</strong> with regular use.</p><p></p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_TbpXhD",
+        "item_rPY9RK",
+        "item_zmDGiL",
+        "item_xDx7RQ",
+        "item_TErizk",
+        "item_QjXPGQ"
+      ],
+      "settings": {
+        "full_width": true,
+        "bg_img": "shopify://shop_images/Subtraction_9_5fb2334c-0790-4746-a3fd-479b645b72d4.png",
+        "subheading": "",
+        "title": "<p>Here's some <strong>faq's!</strong></p>",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "Contact Us",
+        "button_url": "shopify://pages/contact",
+        "padding_top": 18,
+        "padding_bottom": 80,
+        "padding_top_m": 2,
+        "padding_bottom_m": 70,
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "scientifically_backed_WxLDFk": {
+      "type": "scientifically-backed",
+      "blocks": {
+        "feature_rBGHeq": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Supports Relaxation"
+          }
+        },
+        "feature_KCaccR": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Non-Ingestible Formula"
+          }
+        },
+        "feature_i3nLqX": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Cruelty-Free"
+          }
+        },
+        "feature_chFdaA": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Vegan-Friendly"
+          }
+        },
+        "feature_EwnnGL": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Lavender & Sandalwood Oils"
+          }
+        },
+        "feature_467zAY": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "No Morning Grogginess"
+          }
+        },
+        "feature_c8L4LP": {
+          "type": "feature",
+          "settings": {
+            "feature_text": "Non-Staining Formula"
+          }
+        }
+      },
+      "block_order": [
+        "feature_rBGHeq",
+        "feature_KCaccR",
+        "feature_i3nLqX",
+        "feature_chFdaA",
+        "feature_EwnnGL",
+        "feature_467zAY",
+        "feature_c8L4LP"
+      ],
+      "settings": {
+        "header_title": "Why we're <strong>#1</strong>",
+        "sub_title": "",
+        "calmfy_title": "Snooze Therapy",
+        "calmfy_button_text": "Buy Now",
+        "other_product_title": "Other Brands",
+        "cta_link": "#main_product",
+        "cta_text": "Try Now",
+        "cta_text_m": "Try Now",
+        "bg_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 0
+      }
+    },
+    "17257999399b9856ff": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_q6R8kd": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_q6R8kd"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subtraction_9.svg",
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "nose_breathing_VGymeG": {
+      "type": "nose-breathing",
+      "blocks": {
+        "category_8kXDnU": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>NIGHT 1</p>",
+            "title": "Instant Relaxation",
+            "heading_tag": "h5",
+            "content": "<p>Feel a wave of relaxation as the soothing scent helps you unwind and drift off effortlessly</p>",
+            "link_url": ""
+          }
+        },
+        "category_GA7JF9": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 1</p>",
+            "title": "Restful Sleep",
+            "heading_tag": "h5",
+            "content": "<p>Enjoy more restorative sleep, waking up refreshed and ready to take on the day</p>",
+            "link_url": ""
+          }
+        },
+        "category_kd4qfA": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>WEEK 2</p>",
+            "title": "Increased Energy",
+            "heading_tag": "h5",
+            "content": "<p>Feel more energised and alert throughout the day as your body recharges overnight</p>",
+            "link_url": ""
+          }
+        },
+        "category_P3RDFX": {
+          "type": "Category",
+          "settings": {
+            "reverse": true,
+            "image": "<p>WEEK 3</p>",
+            "title": "Better Focus & Mood",
+            "heading_tag": "h5",
+            "content": "<p>Notice sharper mental clarity and a more balanced, positive mood</p>",
+            "link_url": ""
+          }
+        },
+        "category_cHFiPf": {
+          "type": "Category",
+          "settings": {
+            "reverse": false,
+            "image": "<p>MONTH 1</p>",
+            "title": "Enhanced Wellbeing",
+            "heading_tag": "h5",
+            "content": "<p>Regular restful sleep leads to improved overall health, from mental clarity to physical recovery.</p>",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_8kXDnU",
+        "category_GA7JF9",
+        "category_kd4qfA",
+        "category_P3RDFX",
+        "category_cHFiPf"
+      ],
+      "settings": {
+        "title": "<p>WHAT TO <strong>EXPECT!</strong></p>",
+        "desc": "",
+        "image_ratio": "adapt",
+        "btn_text": "ORDER NOW",
+        "btn_url": "#main_product",
+        "cta_text": "",
+        "cta_link": "#image-with-text",
+        "desktop_column": "5",
+        "tab_column": "3",
+        "mobile_column": "2",
+        "background_gradient": "#fff",
+        "text_color": "#334249",
+        "autoplay_enabled": false,
+        "autoplay_timeout": 5,
+        "loop_enabled": false,
+        "enable_pagination": false,
+        "enable_pagination_mobile": true,
+        "enable_navigation": false,
+        "enable_navigation_desktop": false,
+        "padding_top": 80,
+        "padding_bottom": 90,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "type": "custom-richtext",
+      "settings": {
+        "heading": "&nbsp;<strong>UNWIND BEFORE BED</strong>",
+        "sub_heading": "<strong>WITH OUR</strong> <strong>BEST-SELLING SLEEP SPRAY</strong>&nbsp;",
+        "description": "",
+        "button_text": "ADD TO CART",
+        "button_url": "#main_product",
+        "button_style": "primary",
+        "cta_text": "As low as $0.01 per spray",
+        "cta_link": "#image-with-text",
+        "background": "",
+        "text_color": "",
+        "padding_top": 84,
+        "padding_bottom": 40,
+        "padding_top_m": 58,
+        "padding_bottom_m": 58
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_list_info_RzMBLR",
+    "text_with_icon_JF9P8y",
+    "custom_image_with_text_RWif7X",
+    "custom_multi_column_gtkDx9",
+    "faq_rD7k8D",
+    "scientifically_backed_WxLDFk",
+    "17257999399b9856ff",
+    "nose_breathing_VGymeG",
+    "custom_richtext_ktKYX4"
+  ]
+}

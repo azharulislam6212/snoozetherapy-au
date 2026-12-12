@@ -1,0 +1,50 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.3d-eye-mask.json",
+  "context": {
+    "market": "ireland"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "delivery_t4VrhP": {
+          "settings": {
+            "icon__title_2": "<strong>Free </strong>Delivery"
+          }
+        }
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "settings": {
+        "price_info": "Under €0.08 per night"
+      },
+      "blocks": {}
+    },
+    "faq_rD7k8D": {
+      "settings": {},
+      "blocks": {
+        "item_xDx7RQ": {
+          "settings": {
+            "title": "Is the mask suitable for side sleepers?",
+            "content": "<p>Yes, the contoured design is <strong>comfortable for side sleepers </strong>without shifting or causing discomfort.</p>"
+          }
+        }
+      }
+    },
+    "custom_richtext_ktKYX4": {
+      "settings": {
+        "sub_heading": "IRELAND'S<strong> LEADING 100% BLACKOUT</strong> MASK"
+      },
+      "blocks": {}
+    }
+  }
+}

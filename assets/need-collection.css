@@ -1,0 +1,143 @@
+.need-collection-section {
+    display: flow-root;
+    padding-top: 85px;
+    color: #334249;
+    background: #F4F5F7;
+    padding: 85px 0 10px 0;
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: center bottom;
+  }
+  
+  .need-collection-section .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .need-collection-section .head-title {
+    font-size: 3.87rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.06;
+  }
+
+  .need-collection-section .head-sub-title {
+    font-weight: normal;
+  }
+  
+  .need-collection-section .swiper {
+    padding-top: 27px;
+    width: 100%;
+  }
+  
+  .need-collection-section .swiper .swiper-slide {
+    padding-bottom: 0px;
+  }
+
+  
+
+.need-collection-section .product-card__figure {
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  padding: 23px 13px;
+}
+.need-collection-section .product-card__figure a{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.need-collection-section .product-card__figure a img{
+  height: 306px;
+  width: 306px;
+}
+
+.need-collection-section .product-card__info {
+  display: flex;
+  padding: 20px 0px 18px 0px;
+}
+
+.need-collection-section .product-card__title{
+  padding-left: 10px;
+}
+
+.need-collection-section .product-card__title,
+.need-collection-section .price-list {
+  font-size: 26px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.need-collection-section .shopify-product-form button{
+  border-radius: 15px;
+  height: 61px;
+  font-size: 20px;
+  width: 100%;
+  display: inline-block;
+  padding: 14px 45px;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  width: 100%;
+  color: #FFFFFF;
+  text-align: center;
+  background: linear-gradient(270deg, rgba(83, 109, 121, 1), rgba(57, 67, 72, 1) 100%);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.need-collection-section .shopify-product-form .button:hover {
+  background-color: #555;
+}
+  
+  @media screen and (max-width: 991px) {
+    .need-collection-section .product-card__title{
+      padding-left: 0;
+    }
+  }
+
+  @media screen and (max-width: 767px) {
+    .need-collection-section {
+      padding-top: 50px;
+      padding-bottom: 0;
+    }
+    
+    .need-collection-section .container {
+      gap: 40px;
+    }
+    .need-collection-section .head-title {
+      font-size: 2.5rem;
+    }
+
+    .need-collection-section .product-card__figure a img{
+      height: 174px;
+      width: 174px;
+    }
+
+    .need-collection-section .product-card__title,
+    .need-collection-section .price-list {
+      padding-left: 0px;
+      font-size: 18px;
+    }
+
+    .need-collection-section .swiper{
+        padding-top: 0;
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-bottom: 65px;
+    }
+
+    .need-collection-section .shopify-product-form button{
+      height: 49px;
+      font-size: 17px;
+    }
+  
+  }
+  

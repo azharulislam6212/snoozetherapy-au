@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "ireland"
+  },
+  "sections": {
+    "hero_section_XhiLRT": {
+      "settings": {
+        "offer_text": "From €0.08 per night"
+      },
+      "blocks": {}
+    },
+    "icon_with_text_HYETBC": {
+      "settings": {},
+      "blocks": {
+        "icon_block_LQETG4": {
+          "settings": {
+            "title": "<strong>Ireland's #1 sleep </strong>brand"
+          }
+        },
+        "icon_block_CmMnC3": {
+          "settings": {
+            "title": "<strong>Free </strong>delivery"
+          }
+        },
+        "icon_block_JbMm6q": {
+          "settings": {
+            "title": "<strong>1M+ Happy</strong> Customers Worldwide"
+          }
+        }
+      }
+    },
+    "image_with_text_Pg9hEz": {
+      "settings": {
+        "text": "Try any of our products <strong>risk-free</strong> for <strong>30</strong> <strong>nights</strong>. Enjoy better sleep and well-being, guaranteed. Your <strong>journey</strong> to <strong>restful nights</strong> starts now!"
+      },
+      "blocks": {}
+    }
+  }
+}

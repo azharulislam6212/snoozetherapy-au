@@ -1,0 +1,166 @@
+{%- capture sizes -%}(max-width: 999px) 100vw, min(50vw, {{ settings.page_width }}px / 2){%- endcapture -%}
+
+{{ 'need-collection.css' | asset_url | stylesheet_tag }}
+<style>
+#shopify-section-{{ section.id }} {
+  padding: 0px;
+  --section-spacing-inline: 0px;
+}
+
+#shopify-section-{{ section.id }} .need-collection-section {
+  {%- if section.settings.text_color != blank -%}
+  color: {{ section.settings.text_color }};
+  {%- endif -%}
+  {%- if section.settings.background_image != blank -%}
+  background-image: url({{- section.settings.background_image | image_url: width: section.settings.background_image.width -}});
+  {%- endif -%}
+  {%- if section.settings.background_gradient != blank -%}
+  background-color: {{ section.settings.background_gradient }};
+  {%- endif -%}
+}
+
+.need-collection-section .shopify-product-form button{
+  {%- if section.settings.button_background_color != blank -%}
+  background: {{ section.settings.button_background_color }};
+  {%- endif -%}
+}
+</style>
+
+<need-collection id="need-collection-section" class="need-collection-section">
+  <div class="container">
+  {%- if section.settings.title != blank -%}
+    <div class="head-title">{{ section.settings.title }}
+      {%- if section.settings.sub_title != blank -%}
+        <span class="head-sub-title">{{ section.settings.sub_title }}</span>
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+
+  {%- if section.settings.collection.all_products_count > 0 -%}
+  <div class="swiper">
+    <div class="swiper-wrapper">
+    {%- for product in section.settings.collection.products -%}
+      <div class="swiper-slide product-hover-effect">
+          {%- capture sizes -%}(max-width: 999px) 100vw, min(50vw, {{ settings.page_width }}px / 2){%- endcapture -%}
+
+          {%- render 'product-card', product: product, background: 'none', stacked: true, show_rating: true, show_vendor: false, show_quick_buy: false -%}
+
+          {%- if product.available -%}
+            {%- assign buy_now_label = 'product.general.buy_now' | t -%}
+          {%- else -%}
+            {%- capture buy_now_label -%}{{ 'product.general.sold_out_button' | t }}{%- endcapture -%}
+          {%- endif -%}
+
+          {%- form 'product', product, is: 'product-form' -%}
+            <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+            <div>
+                {%- render 'button', size: "hover-effect", stretch: true, text_color: section.settings.button_text_color, type: 'submit', content: buy_now_label -%}
+            </div>
+          {%- endform -%}
+      </div>
+    {%- endfor -%}
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+  {%- endif -%}
+  </div>
+</need-collection>
+
+<script>
+const needswiper = new Swiper('.need-collection-section .swiper', {
+  loop: true,
+  slidesPerView: 1,
+  spaceBetween: 20,
+  breakpoints: {
+    400: {
+      slidesPerView: 2,
+      spaceBetween: 21,
+    },
+    991: {
+      slidesPerView: 3,
+      spaceBetween: 31,
+    },
+    1440: {
+      slidesPerView: 4,
+      spaceBetween: 31,
+    },
+  },
+  pagination: {
+    el: '.swiper-pagination',
+  }
+});
+</script>
+
+
+{% schema %}
+{
+  "name": "Need Collection",
+  "class": "shopify-section-need-collection",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "custom.overlay"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Purpose needed collection top rating."
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "what are you"
+    },
+    {
+      "type": "text",
+      "id": "sub_title",
+      "label": "Sub Title",
+      "default": "looking for?"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background gradient",
+      "default": "#F4F5F7"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "paragraph",
+      "content": "Buy Now Button"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color_background",
+      "id": "button_background_color",
+      "label": "Button Background",
+      "default": "linear-gradient(270deg, rgba(83, 109, 121, 1), rgba(57, 67, 72, 1) 100%)"
+    },
+  ],
+  "presets": [
+    {
+      "name": "Need Collection"
+    }
+  ]
+}
+{% endschema %}

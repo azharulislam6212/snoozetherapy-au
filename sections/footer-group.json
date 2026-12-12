@@ -1,0 +1,172 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "image_width": 150,
+            "heading_size": "h3",
+            "title": "Keep up with our latest arrivals!",
+            "content": ""
+          }
+        },
+        "links_yyTQYX": {
+          "type": "links",
+          "settings": {
+            "menu": "main-menu",
+            "show_menu_title": true
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "footer",
+            "show_menu_title": true
+          }
+        },
+        "links_yPiUjq": {
+          "type": "links",
+          "disabled": true,
+          "settings": {
+            "menu": "",
+            "show_menu_title": true
+          }
+        },
+        "links_GnKPFK": {
+          "type": "links",
+          "settings": {
+            "menu": "",
+            "show_menu_title": true
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "title": "That's us!",
+            "content": "<p>Email address: support@snoozetherapy.com.au<br/><br/>Business address:<br/>Snooze Therapy, 26A Acrylon Road, Salisbury South SA 5106 Australia</p>",
+            "enable_follow_on_shop": false,
+            "social_media": false
+          }
+        },
+        "marquee_text_NEJUgQ": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "<strong>DEEPER SLEEP</strong>",
+            "svg_icon": ""
+          }
+        },
+        "marquee_text_qVny6t": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "",
+            "svg_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"33\" viewbox=\"0 0 32 33\">\n  <path id=\"Polygon_5\" data-name=\"Polygon 5\" d=\"M17.972,4.636a2.8,2.8,0,0,1,4.767,1.933l0,.232a2.8,2.8,0,0,0,2.744,2.747l.224,0a2.8,2.8,0,0,1,1.99,4.7l-.312.333a2.8,2.8,0,0,0,0,3.821l.312.333a2.8,2.8,0,0,1-1.99,4.7l-.224,0A2.8,2.8,0,0,0,22.743,26.2l0,.232a2.8,2.8,0,0,1-4.767,1.933h0a2.8,2.8,0,0,0-3.944,0h0a2.8,2.8,0,0,1-4.767-1.933l0-.232a2.8,2.8,0,0,0-2.744-2.747l-.224,0a2.8,2.8,0,0,1-1.99-4.7l.312-.333a2.8,2.8,0,0,0,0-3.821L4.3,14.257a2.8,2.8,0,0,1,1.99-4.7l.224,0A2.8,2.8,0,0,0,9.257,6.8l0-.232a2.8,2.8,0,0,1,4.767-1.933h0a2.8,2.8,0,0,0,3.944,0Z\" fill=\"#9fc7cf\"></path>\n</svg>"
+          }
+        },
+        "marquee_text_y7rU6h": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "<strong>Improve Rest</strong>",
+            "svg_icon": ""
+          }
+        },
+        "marquee_text_wrBgRa": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "",
+            "svg_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"33\" viewbox=\"0 0 32 33\">\n  <path id=\"Polygon_5\" data-name=\"Polygon 5\" d=\"M17.972,4.636a2.8,2.8,0,0,1,4.767,1.933l0,.232a2.8,2.8,0,0,0,2.744,2.747l.224,0a2.8,2.8,0,0,1,1.99,4.7l-.312.333a2.8,2.8,0,0,0,0,3.821l.312.333a2.8,2.8,0,0,1-1.99,4.7l-.224,0A2.8,2.8,0,0,0,22.743,26.2l0,.232a2.8,2.8,0,0,1-4.767,1.933h0a2.8,2.8,0,0,0-3.944,0h0a2.8,2.8,0,0,1-4.767-1.933l0-.232a2.8,2.8,0,0,0-2.744-2.747l-.224,0a2.8,2.8,0,0,1-1.99-4.7l.312-.333a2.8,2.8,0,0,0,0-3.821L4.3,14.257a2.8,2.8,0,0,1,1.99-4.7l.224,0A2.8,2.8,0,0,0,9.257,6.8l0-.232a2.8,2.8,0,0,1,4.767-1.933h0a2.8,2.8,0,0,0,3.944,0Z\" fill=\"#9fc7cf\"></path>\n</svg>"
+          }
+        },
+        "marquee_text_ei7zrr": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "<strong>Stop   </strong>Snoring",
+            "svg_icon": ""
+          }
+        },
+        "marquee_text_XCKxki": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "",
+            "svg_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"33\" viewbox=\"0 0 32 33\">\n  <path id=\"Polygon_5\" data-name=\"Polygon 5\" d=\"M17.972,4.636a2.8,2.8,0,0,1,4.767,1.933l0,.232a2.8,2.8,0,0,0,2.744,2.747l.224,0a2.8,2.8,0,0,1,1.99,4.7l-.312.333a2.8,2.8,0,0,0,0,3.821l.312.333a2.8,2.8,0,0,1-1.99,4.7l-.224,0A2.8,2.8,0,0,0,22.743,26.2l0,.232a2.8,2.8,0,0,1-4.767,1.933h0a2.8,2.8,0,0,0-3.944,0h0a2.8,2.8,0,0,1-4.767-1.933l0-.232a2.8,2.8,0,0,0-2.744-2.747l-.224,0a2.8,2.8,0,0,1-1.99-4.7l.312-.333a2.8,2.8,0,0,0,0-3.821L4.3,14.257a2.8,2.8,0,0,1,1.99-4.7l.224,0A2.8,2.8,0,0,0,9.257,6.8l0-.232a2.8,2.8,0,0,1,4.767-1.933h0a2.8,2.8,0,0,0,3.944,0Z\" fill=\"#9fc7cf\"></path>\n</svg>"
+          }
+        },
+        "marquee_text_WP3a4z": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "<strong>Good </strong>Sleep",
+            "svg_icon": ""
+          }
+        },
+        "marquee_text_FzAxNy": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "",
+            "svg_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"33\" viewbox=\"0 0 32 33\">\n  <path id=\"Polygon_5\" data-name=\"Polygon 5\" d=\"M17.972,4.636a2.8,2.8,0,0,1,4.767,1.933l0,.232a2.8,2.8,0,0,0,2.744,2.747l.224,0a2.8,2.8,0,0,1,1.99,4.7l-.312.333a2.8,2.8,0,0,0,0,3.821l.312.333a2.8,2.8,0,0,1-1.99,4.7l-.224,0A2.8,2.8,0,0,0,22.743,26.2l0,.232a2.8,2.8,0,0,1-4.767,1.933h0a2.8,2.8,0,0,0-3.944,0h0a2.8,2.8,0,0,1-4.767-1.933l0-.232a2.8,2.8,0,0,0-2.744-2.747l-.224,0a2.8,2.8,0,0,1-1.99-4.7l.312-.333a2.8,2.8,0,0,0,0-3.821L4.3,14.257a2.8,2.8,0,0,1,1.99-4.7l.224,0A2.8,2.8,0,0,0,9.257,6.8l0-.232a2.8,2.8,0,0,1,4.767-1.933h0a2.8,2.8,0,0,0,3.944,0Z\" fill=\"#9fc7cf\"></path>\n</svg>"
+          }
+        },
+        "marquee_text_Cp8MEF": {
+          "type": "marquee_text",
+          "settings": {
+            "text": "<strong>SLEEP BETTER</strong>",
+            "svg_icon": ""
+          }
+        },
+        "marquee_text_3368wt": {
+          "type": "marquee_text",
+          "disabled": true,
+          "settings": {
+            "text": "",
+            "svg_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"33\" viewbox=\"0 0 32 33\">\n  <path id=\"Polygon_5\" data-name=\"Polygon 5\" d=\"M17.972,4.636a2.8,2.8,0,0,1,4.767,1.933l0,.232a2.8,2.8,0,0,0,2.744,2.747l.224,0a2.8,2.8,0,0,1,1.99,4.7l-.312.333a2.8,2.8,0,0,0,0,3.821l.312.333a2.8,2.8,0,0,1-1.99,4.7l-.224,0A2.8,2.8,0,0,0,22.743,26.2l0,.232a2.8,2.8,0,0,1-4.767,1.933h0a2.8,2.8,0,0,0-3.944,0h0a2.8,2.8,0,0,1-4.767-1.933l0-.232a2.8,2.8,0,0,0-2.744-2.747l-.224,0a2.8,2.8,0,0,1-1.99-4.7l.312-.333a2.8,2.8,0,0,0,0-3.821L4.3,14.257a2.8,2.8,0,0,1,1.99-4.7l.224,0A2.8,2.8,0,0,0,9.257,6.8l0-.232a2.8,2.8,0,0,1,4.767-1.933h0a2.8,2.8,0,0,0,3.944,0Z\" fill=\"#9fc7cf\"></path>\n</svg>"
+          }
+        }
+      },
+      "block_order": [
+        "newsletter",
+        "links_yyTQYX",
+        "links",
+        "links_yPiUjq",
+        "links_GnKPFK",
+        "text",
+        "marquee_text_NEJUgQ",
+        "marquee_text_qVny6t",
+        "marquee_text_y7rU6h",
+        "marquee_text_wrBgRa",
+        "marquee_text_ei7zrr",
+        "marquee_text_XCKxki",
+        "marquee_text_WP3a4z",
+        "marquee_text_FzAxNy",
+        "marquee_text_Cp8MEF",
+        "marquee_text_3368wt"
+      ],
+      "settings": {
+        "show_social_media": false,
+        "show_payment_icons": true,
+        "show_country_selector": false,
+        "show_country_flag": false,
+        "show_country_name": false,
+        "show_locale_selector": false,
+        "privacy_menu": "",
+        "copy_right_content": "&copy; {{ 'now' | date: '%Y' }} <a href=\"/\" class=\"rights-shop\">{{ shop.name }}.</a> All Rights Reserved.",
+        "speed": "100",
+        "moving_direction": "animation-direction",
+        "pause_when_hover": false
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

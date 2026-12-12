@@ -1,0 +1,279 @@
+
+{{ 'text-image-section.css' | asset_url | stylesheet_tag }}
+
+<style>
+#shopify-section-{{ section.id }} {
+  padding: 0px;
+  --section-spacing-inline: 0px;
+}
+
+#shopify-section-{{ section.id }} .text-image-container {
+    {%- if section.settings.background_color != blank -%}
+    background: {{ section.settings.background_color }};
+    {%- endif -%}
+}
+
+#shopify-section-{{ section.id }} .image-section:after {
+    {%- if section.settings.background_radius_per != blank -%}
+    clip-path: ellipse({{ section.settings.background_radius_per }}% 200% at 50% 200%);
+    {%- endif -%}
+    {%- if section.settings.background_color != blank -%}
+    background: {{ section.settings.background_color }};
+    {%- endif -%}
+}
+
+
+#shopify-section-{{ section.id }} .text-title {
+    {%- if section.settings.text_color != blank -%}
+    color: {{ section.settings.text_color }};
+    {%- endif -%}
+}
+
+#shopify-section-{{ section.id }} .text-subtitle {
+    {%- if section.settings.text_color != blank -%}
+    color: {{ section.settings.text_color }};
+    {%- endif -%}
+}
+
+#shopify-section-{{ section.id }} .text-content{
+    {%- if section.settings.text_color != blank -%}
+    color: {{ section.settings.text_color }};
+    {%- endif -%}
+}
+
+
+
+
+.section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m}}px;
+
+  }
+  .section-{{ section.id }}-padding  .text-image-container{
+       padding-bottom: {{ section.settings.padding_bottom_m}}px;
+    }
+  @media screen and (min-width: 750px) {
+
+
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+
+    }
+
+    .section-{{ section.id }}-padding  .text-image-container{
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+
+
+</style>
+
+
+  <div id="text-image-section" class="section-{{ section.id }}-padding text-image-section {% unless section.settings.image %}text-center justify-items-center{% endunless %}">
+
+
+      {%- if section.settings.image != blank -%}
+      <div class="image-section">
+        <div class="container">
+
+        <div class="image-wrapper">
+          {% if section.settings.image != blank %}
+          
+            {% render 'resposive-img' with image, image: section.settings.image %}
+  
+          {% else %}
+            {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+          {% endif %}
+  
+        </div>
+
+       </div>
+      </div>
+      {%- endif -%}
+
+      <div class="text-image-container">
+        <div class="container">
+        {%- if section.settings.title != blank -%}
+          <h2 class="text-title h2">{{ section.settings.title }}
+            {%- if section.settings.sub_title != blank -%}
+         
+              <span class="text-subtitle">{{ section.settings.sub_title }}</span>
+            {%- endif -%}
+          </h2>
+        {%- endif -%}
+        {%- if section.settings.content != blank -%}
+          <div class="text-content">{{ section.settings.content }}</div>
+        {%- endif -%}
+        {%- if section.settings.button_text != blank -%}
+          <a href="{{ section.settings.button_url }}" class="btn--{{ section.settings.button_style }} btn--gradient-{{ section.settings.button_style }} btn-effect">{{ section.settings.button_text }}</a>
+        {%- endif -%}
+      </div>
+      </div>
+
+      </div>
+
+
+{% schema %}
+{
+  "name": "Text Image",
+  "class": "shopify-section-text-image",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Purpose guided text-image section."
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image",
+      "info": "1500 x 1000px .png recommended"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Empowered by Purpose"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "sub_title",
+      "label": "Sub Text",
+      "default": "Guided by Our text-image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "content",
+      "label": "Content",
+      "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris dignissim dictum malesuada. Cras leo justo, congue fermentum urna id, vehicula porta justo. Proin nec tincidunt orci, ac rhoncus lectus. Vestibulum sit amet lorem suscipit, tincidunt odio eu, ornare massa."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button",
+      "default": "Buy Calmfy Product"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+          "type": "select",
+          "id": "button_style",
+          "label": "Button style",
+          "options": [
+            {
+              "value": "primary",
+              "label": "Primary"
+            },
+            {
+              "value": "secondary",
+              "label": "Secondary"
+            }
+          ],
+          "default": "primary"
+    },
+    {
+      "type": "header",
+      "content": "Colors",
+      "info": "Gradient replaces solid colors when set."
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background",
+      "default": "#f4f5f7"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background gradient",
+      "default": "#f4f5f7"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "header",
+      "content": "Background Radius",
+      "info": "Background radius option set."
+    },
+    {
+      "type": "range",
+      "id": "background_radius_per",
+      "min": 100,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Background Radius",
+      "default": 100
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 28  
+      }
+  ],
+  "presets": [
+    {
+      "name": "Text Image"
+    }
+  ]
+}
+{% endschema %}{%- comment -%}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% render 'resposive-img' with image: section.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: section.settings.image %}"
+  position: 2151..2221
+{%- endcomment -%}

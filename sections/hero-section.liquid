@@ -1,0 +1,416 @@
+{{ 'hero-section.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+  #shopify-section-{{ section.id }} .hero-section  {
+    {%- if section.settings.text_color != blank -%}
+    color: {{ section.settings.text_color }};
+    {%- endif -%}
+    {%- if section.settings.background_gradient != blank -%}
+    background: {{ section.settings.background_gradient }};
+    {%- endif -%}
+
+  }
+
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m}}px;
+
+  }
+  .section-{{ section.id }}-padding{
+       padding-bottom: {{ section.settings.padding_bottom_m}}px;
+    }
+  @media screen and (min-width: 750px) {
+
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+
+    }
+
+    .section-{{ section.id }}-padding{
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{% endstyle %}
+
+{% if section.settings.image != blank %}
+  {% assign ratio = section.settings.image.aspect_ratio %}
+{% else %}
+  {% assign ratio = 1 %}
+{% endif %}
+
+<div class="hero-section  section-{{ section.id }}-padding ">
+  <div class="container">
+    <div class="container-custom">
+      <div class="row align-items-center">
+        <div class="col-12 col-lg-6">
+          <div class="hero-section--content">
+            {%- if section.settings.title != blank -%}
+              <h2 class="hero-section__heading">
+                {{ section.settings.title }}
+              </h2>
+            {%- endif -%}
+
+            {%- if section.settings.text != blank -%}
+              <p class="hero-section__text">
+                {{ section.settings.text }}
+              </p>
+            {%- endif -%}
+            <div class="offer--text">
+              {%- if section.settings.offer_text != blank -%}
+                <p class="hero-section__offer0-text">
+                  {{ section.settings.offer_text }}
+                </p>
+              {%- endif -%}
+            </div>
+
+            <div class="flex-btn d-flex align-items-center">
+              {%- if section.settings.button_text != blank -%}
+                <a
+                  href="{{ section.settings.button_url }}"
+                  class="btn--{{ section.settings.button_style }} btn--gradient-{{ section.settings.button_style }} btn-effect"
+                >
+                  {{- section.settings.button_text -}}
+                </a>
+              {%- endif -%}
+              {%- if section.settings.button_text_2 != blank -%}
+                <a href="{{ section.settings.button_url_2 }}" class="btn--link">{{ section.settings.button_text_2 }}</a>
+              {%- endif -%}
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 position-relative">
+          <div class="z-shap-hero">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              width="1146.74"
+              height="266.258"
+              viewBox="0 0 1146.74 266.258"
+            >
+              <defs>
+              <linearGradient id="linear-gradient" x1="0.891" y1="0.58" x2="0.116" y2="0.642" gradientUnits="objectBoundingBox">
+                  <stop offset="0" stop-color="#536d79" stop-opacity="0"/>
+                  <stop offset="0.505" stop-color="#536d79"/>
+                  <stop offset="1" stop-color="#536d79" stop-opacity="0"/>
+              </linearGradient>
+              </defs>
+              <path id="Path_15" data-name="Path 15" d="M840.306,681.425,853.868,698.9l-66.308,51.443-21.878-28.2,21.974-70.811L785.847,649l-46.5,36.074-13.56-17.48,64.56-50.086,21.878,28.2-21.974,70.811,1.809,2.33,48.242-37.426ZM975.948,616.7l8.557,20.4-77.387,32.466L893.31,636.654l39.6-62.677-1.141-2.721L877.5,594.021l-8.557-20.4,75.346-31.608,13.808,32.91L918.5,637.6l1.141,2.721L975.948,616.7Zm143.712-37.018,4.761,21.605-81.956,18.055-7.682-34.857,50.206-54.555-.637-2.881-57.47,12.66-4.759-21.605,79.8-17.579,7.68,34.855-50.2,54.557.634,2.881,59.631-13.137Zm146.937-14.69,1.534,22.072-83.721,5.826-2.478-35.61,57.674-46.593-.2-2.942-58.709,4.083-1.534-22.07,81.514-5.671,2.478,35.607-57.674,46.593.2,2.945,60.917-4.24Zm150.027-39.86-63.454,38.35-.2,2.943,60.926,4.056-1.468,22.075-83.739-5.575,2.37-35.615,63.454-38.348.2-2.942-58.722-3.909,1.47-22.077,81.531,5.428-2.37,35.615Zm151.841,27.328L1500.078,581.1l-.624,2.883,59.678,12.933-4.688,21.622-82.018-17.775,7.562-34.882,68.382-28.645.625-2.881-57.512-12.466,4.685-21.62,79.855,17.306-7.559,34.882Zm147.119,53.218-72.4,15.988-1.128,2.726,56.416,23.37L1690,668.2l-77.534-32.121,13.66-32.977,72.4-15.986,1.131-2.726-54.37-22.525,8.469-20.44,75.491,31.276-13.663,32.974Zm135.275,88.689-74.073-3.151-1.792,2.343,48.513,37.079-13.434,17.576-66.676-50.961,21.674-28.358,74.073,3.151,1.792-2.345-46.755-35.732,13.434-17.579,64.919,49.619-21.674,28.358Z" transform="translate(-725.791 -484.088)" fill="url(#linear-gradient)"/>
+            </svg>
+          </div>
+
+          <div
+            class="media media--transparent media--{{ section.settings.image_ratio }} desktop__image"
+            {% if section.settings.image_ratio == 'adapt' %}
+              style="padding-bottom: {{ 1 | divided_by: ratio | times: 100 }}%;"
+            {% endif %}
+          >
+            {% if section.settings.image != blank %}
+              {% render 'resposive-img' with image, image: section.settings.image %}
+            {% else %}
+              {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+            {% endif %}
+          </div>
+
+          {% if section.settings.mobile_image != blank %}
+            {% assign ratio_mobile = section.settings.mobile_image.aspect_ratio %}
+          {% else %}
+            {% assign ratio_mobile = 1 %}
+          {% endif %}
+
+
+          <div
+          class="media media--transparent media--{{ section.settings.image_ratio }} mobile__image"
+          {% if section.settings.image_ratio == 'adapt' %}
+            style="padding-bottom: {{ 1 | divided_by: ratio_mobile | times: 100 }}%;"
+          {% endif %}
+        >
+          {% if section.settings.mobile_image != blank %}
+    
+            {% render 'resposive-img' with image, image: section.settings.mobile_image %}
+            {% elsif  section.settings.image != blank %}
+                
+            {% render 'resposive-img' with image, image: section.settings.image %}
+          {% else %}
+            {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+          {% endif %}
+        </div>
+
+
+          {% if section.settings.show_author  %}
+          <div class="author-box">
+            <div class="authore-image">
+                <div class="authore-image__wrap"> 
+            {% if section.settings.author_image != blank %}
+                {% render 'resposive-img' with image, image: section.settings.author_image %}
+  
+              {% else %}
+                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+              {% endif %}
+              </div>
+            </div>
+             <div class="author-content">
+                {%- if section.settings.show_rating -%}
+                    <div class="rating">
+                      <div
+                        class="rating__stars"
+                        role="img"
+                        aria-label="{{ 'general.rating.info' | t: rating_value: section.settings.rating, rating_max: 5 }}"
+                      >
+                        {%- for i in (1..5) -%}
+                          {%- if i <= section.settings.rating -%}
+                            {%- render 'icon' with 'rating-star', class: 'rating__star rating__star--full' -%}
+                          {%- else -%}
+                            {%- render 'icon' with 'rating-star', class: 'rating__star rating__star--empty' -%}
+                          {%- endif -%}
+                        {%- endfor -%}
+                      </div>
+                    </div>
+                  {%- endif -%}
+
+                  {%- if section.settings.author_title != blank -%}
+                    <h3 class="author__title">
+                      {{ section.settings.author_title }}
+                    </h3>
+                  {%- endif -%}
+
+                  {%- if section.settings.author_text != blank -%}
+                    <h3 class="author_text">
+                      {{ section.settings.author_text }}
+                    </h3>
+                  {%- endif -%}
+            </div>
+          </div>
+        {% endif %}
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Hero Image",
+  "tag": "section",
+  "disabled_on": {
+    "templates": ["password"],
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile Image"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "Adapt"
+        },
+        {
+          "value": "portrait",
+          "label": "Portrait"
+        },
+        {
+          "value": "square",
+          "label": "Square"
+        },
+        {
+          "value": "landscape",
+          "label": "landscape"
+        }
+      ],
+      "default": "adapt",
+      "label": "Adapt"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title",
+      "default": "Experience the sleep you've dreamt of."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "text",
+      "default": "Cras suscipit aliquet est, elementum lobortis risus iaculis ut donec a fringilla enim."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "offer_text",
+      "label": "Offer Text",
+      "default": "from £0.42 per night"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author",
+      "label": "Show Author",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_rating",
+      "label": "Show rating",
+      "default": true
+    },
+    {
+      "type": "range",
+      "min": 0,
+      "max": 5,
+      "id": "rating",
+      "label": "Rating",
+      "default": 5
+    },
+    {
+      "type": "image_picker",
+      "id": "author_image",
+      "label": "Author Image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "author_title",
+      "label": "Authore Title",
+      "default": "It's amazing"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "author_text",
+      "label": "Author Text",
+      "default": "Claire Freshney"
+    },
+
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button",
+      "default": "Button Label"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "Button style",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "default": "primary"
+    },
+    {
+      "type": "text",
+      "id": "button_text_2",
+      "label": "Button",
+      "default": "Button Label"
+    },
+    {
+      "type": "url",
+      "id": "button_url_2",
+      "label": "Button URL"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background",
+      "default": "#fff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#334249"
+    },
+    {
+      "type": "header",
+      "content": "Padding",
+      "info": "Padding set to section"
+    },
+    {
+      "type": "header",
+      "content": "Section Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top Mobile",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Bottom Mobile",
+      "default": 28
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Image"
+    }
+  ]
+}
+{% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% render 'resposive-img' with image: section.settings.image %}"
+  to: "{% render 'resposive-img' with image, image: section.settings.image %}"
+  position: 5374..5444
+- from: "{% render 'resposive-img' with image: section.settings.mobile_image%}"
+  to: "{% render 'resposive-img' with image, image: section.settings.mobile_image
+    %}"
+  position: 6194..6271
+- from: "{% render 'resposive-img' with image: section.settings.image%}"
+  to: "{% render 'resposive-img' with image, image: section.settings.image %}"
+  position: 6361..6431
+- from: "{% render 'resposive-img' with image: section.settings.author_image %}"
+  to: "{% render 'resposive-img' with image, image: section.settings.author_image
+    %}"
+  position: 6822..6899
+{% endcomment %}

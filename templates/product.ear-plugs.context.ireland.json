@@ -1,0 +1,39 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.ear-plugs.json",
+  "context": {
+    "market": "ireland"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "delivery_t4VrhP": {
+          "settings": {
+            "icon__title_1": "<strong>FREE</strong> Delivery"
+          }
+        }
+      }
+    },
+    "text_with_icon_JF9P8y": {
+      "settings": {
+        "price_info": "Under €0.05 per night"
+      },
+      "blocks": {}
+    },
+    "custom_richtext_ktKYX4": {
+      "settings": {
+        "heading": "<strong>IRELAND's</strong> MOST <strong>EFFECTIVE</strong>"
+      },
+      "blocks": {}
+    }
+  }
+}
