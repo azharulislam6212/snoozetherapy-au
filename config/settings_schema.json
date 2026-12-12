@@ -379,6 +379,43 @@
         "id": "product_primary_badge_background",
         "label": "Custom badge",
         "default": "#1e316a"
+      },
+      {
+        "type": "color",
+        "id": "sale_badge_background",
+        "label": "Sale badge background",
+        "default": "#FF0000"
+      },
+      {
+        "type": "color",
+        "id": "sale_badge_text",
+        "label": "Sale badge text",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "header",
+        "content": "Price color"
+      },
+      {
+        "type": "color",
+        "id": "colors_price_regular",
+        "label": "Regular price",
+        "info": "Used when a product is not on sale.",
+        "default": "#334249"
+      },
+      {
+        "type": "color",
+        "id": "colors_price_sale",
+        "label": "Sale price",
+        "info": "Used for the discounted price when a product is on sale.",
+        "default": "#FF0000"
+      },
+      {
+        "type": "color",
+        "id": "colors_price_compare",
+        "label": "Compare-at price",
+        "info": "Used for the crossed-out original price and the \"Comp value\" link.",
+        "default": "#686868"
       }
     ]
   },
@@ -671,6 +708,13 @@
         "default": true
       },
       {
+        "type": "checkbox",
+        "id": "show_sale_badge",
+        "label": "Show \"Sale\" badge",
+        "info": "Shows a \"Sale\" badge next to the price on product pages and on product cards when the product has a compare-at price. Colors: Theme settings > Colors > Product.",
+        "default": true
+      },
+      {
         "type": "select",
         "id": "discount_mode",
         "label": "Show discount as...",
@@ -762,6 +806,48 @@
           }
         ],
         "default": "start"
+      }
+    ]
+  },
+  {
+    "name": "Pricing Policy",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_pricing_policy",
+        "label": "Enable Pricing Policy",
+        "info": "Shows a \"Comp value\" link with a popup under the compare-at price on product pages. Only appears when the product has a compare-at price.",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "pricing_policy_title",
+        "label": "Popup heading",
+        "info": "Leave blank to use the translated \"Pricing Policy\" text for each language.",
+        "visible_if": "{{ settings.enable_pricing_policy }}"
+      },
+      {
+        "type": "text",
+        "id": "pricing_policy_subheading",
+        "label": "Popup subheading",
+        "info": "Shown under the heading. Leave blank to hide.",
+        "default": "Comparable Value",
+        "visible_if": "{{ settings.enable_pricing_policy }}"
+      },
+      {
+        "type": "richtext",
+        "id": "pricing_policy_content",
+        "label": "Popup content",
+        "default": "<p>Comp. Value represents the price that was previously offered for the product or the estimated market price for comparable items elsewhere. As prices often fluctuate, we cannot guarantee that the comp value price reflects the prevailing market price at any given time.</p>",
+        "visible_if": "{{ settings.enable_pricing_policy }}"
+      },
+      {
+        "type": "text_alignment",
+        "id": "pricing_policy_alignment",
+        "label": "Content alignment",
+        "info": "Aligns the popup content only. The heading and subheading stay left aligned.",
+        "default": "left",
+        "visible_if": "{{ settings.enable_pricing_policy }}"
       }
     ]
   },

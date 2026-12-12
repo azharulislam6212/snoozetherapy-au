@@ -208,3 +208,56 @@ $('.buy-now').on("click", function (e) {
    })
 
 });
+
+/*
+ * Pricing Policy popup ("Comp value" link on the product page, snippet "pricing-policy-modal").
+ * Extends the theme's own DialogElement (theme.js), so it gets the theme's focus trap, Esc key, scroll lock and
+ * [aria-controls] open/close toggles. Only adds: centered layout with CSS transition, overlay/close-button clicks.
+ */
+(function () {
+  if (!window.customElements || window.customElements.get('pricing-policy-modal')) return;
+
+  window.customElements.whenDefined('dialog-element').then(function () {
+    if (window.customElements.get('pricing-policy-modal')) return;
+
+    var DialogElement = window.customElements.get('dialog-element');
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    class PricingPolicyModal extends DialogElement {
+      connectedCallback() {
+        super.connectedCallback();
+        this.setAttribute('aria-modal', 'true');
+
+        this.addEventListener('click', (event) => {
+          if (event.target.closest('[data-pricing-policy-close]')) {
+            event.preventDefault();
+            this.hide();
+          }
+        }, { signal: this._abortController.signal });
+      }
+
+      get shouldLock() {
+        return true;
+      }
+
+      /* Move to <body> while open so no transformed/sticky parent can clip the fixed popup */
+      get shouldAppendToBody() {
+        return true;
+      }
+
+      get initialFocus() {
+        return this.querySelector('.pricing-policy-modal__close') || this;
+      }
+
+      _showTransition() {
+        return new Promise((resolve) => setTimeout(resolve, reduceMotion ? 0 : 300));
+      }
+
+      _hideTransition() {
+        return new Promise((resolve) => setTimeout(resolve, reduceMotion ? 0 : 300));
+      }
+    }
+
+    window.customElements.define('pricing-policy-modal', PricingPolicyModal);
+  });
+})();

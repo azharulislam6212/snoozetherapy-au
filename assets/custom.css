@@ -1118,3 +1118,275 @@ margin-bottom: 20px;
 [aria-current="true"].thumbnail-list_item--variant{
   display: block !important;
 }
+
+/* =====================================================================================================================
+   PRICE COLOR + PRICING POLICY ("Comp value") + SALE BADGE
+   Settings: Theme settings > Colors > Product / Price color, Theme settings > Product card > Show "Sale" badge,
+   Theme settings > Pricing Policy. Fonts use the theme variables (--text-font-family / --heading-font-family) and the
+   theme's type classes (.h5, .text-sm); sizes are in rem like the theme. Design: snooz-Option-3.svg, snooz-pop-up.svg
+   ===================================================================================================================== */
+
+/* ---------- Price color (all price lists) ---------- */
+.price-list sale-price {
+  color: var(--price-regular-color);
+}
+
+.price-list:has(compare-at-price:not([hidden])) sale-price {
+  color: var(--price-sale-color);
+}
+
+.price-list compare-at-price {
+  color: var(--price-compare-color);
+}
+
+/* Compare-at wrapper: invisible everywhere (quick buy, sticky bar...) unless it holds the "Comp value" link */
+.price-list__compare {
+  display: contents;
+}
+
+.price-list__compare--has-comp-value {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.125rem;
+}
+
+.price-list__compare--has-comp-value:has(> compare-at-price[hidden]) {
+  display: none;
+}
+
+/* ---------- "Comp value" link ---------- */
+.pricing-policy__button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-1-5);
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-family: var(--text-font-family);
+  font-size: 0.75rem; /* 12px */
+  font-weight: normal;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--price-compare-color);
+  text-decoration: none;
+}
+
+.pricing-policy__button:hover {
+  opacity: 0.75;
+}
+
+.pricing-policy__icon {
+  flex-shrink: 0;
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+/* Variant without compare-at price: hide the link with the price */
+compare-at-price[hidden] + .pricing-policy__button {
+  display: none;
+}
+
+/* ---------- Product page price (design: big price | compare-at + "Comp value" | Sale badge) ---------- */
+.product-info__price {
+  --product-price-font-size: 1.875rem; /* 30px */
+  --product-compare-font-size: 1.5rem; /* 24px, no "Comp value" link */
+  --product-compare-stacked-font-size: 1.125rem; /* 18px, with "Comp value" link under it */
+}
+
+.product-info__price .rating-with-text {
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: var(--spacing-3);
+  row-gap: var(--spacing-2);
+}
+
+.product-info__price .price-list--lg {
+  align-items: center;
+  column-gap: var(--spacing-4-5);
+}
+
+.product-info__price .price-list--lg sale-price {
+  font-family: var(--text-font-family);
+  font-size: var(--product-price-font-size);
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.product-info__price .price-list--lg compare-at-price {
+  font-family: var(--text-font-family);
+  font-size: var(--product-compare-font-size);
+  font-weight: normal;
+  line-height: 1;
+  letter-spacing: 0;
+  text-decoration-thickness: 2px;
+}
+
+.product-info__price .price-list--lg .price-list__compare--has-comp-value compare-at-price {
+  font-size: var(--product-compare-stacked-font-size);
+  text-decoration-thickness: 1px;
+}
+
+@media screen and (max-width: 699px) {
+  .product-info__price .price-list--lg compare-at-price {
+    font-size: var(--product-compare-stacked-font-size);
+    text-decoration-thickness: 1px;
+  }
+}
+
+/* ---------- Sale badge ---------- */
+.product-info__sale-badge {
+  display: flex;
+  align-items: center;
+}
+
+.badge.badge--sale {
+  justify-content: center;
+  background: var(--sale-badge-background);
+  color: var(--sale-badge-text);
+  border-radius: 5px;
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Product page: 53 x 31px, 16px semibold (design) */
+.product-info__sale-badge .badge.badge--sale {
+  min-height: 1.9375rem; /* 31px */
+  padding: 0.1875rem 0.625rem; /* 3px 10px */
+  font-size: 1rem;
+  line-height: 1.5625rem;
+}
+
+/* Product cards: same badge, sized for the card */
+.product-card__badge-list .badge.badge--sale {
+  padding: 0.25rem 0.5rem;
+  font-size: var(--text-sm);
+  line-height: 1.2;
+}
+
+/* ---------- Pricing Policy popup (design: 732 x 377px white card, 25px corners, 25% black overlay) ---------- */
+.pricing-policy-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-4);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.pricing-policy-modal[open] {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.3s ease, visibility 0s linear 0s;
+}
+
+.pricing-policy-modal__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 0.25);
+}
+
+.pricing-policy-modal__content {
+  position: relative;
+  width: 100%;
+  max-width: 45.75rem; /* 732px */
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  padding: var(--spacing-12) var(--spacing-6) var(--spacing-10);
+  background: #ffffff;
+  color: rgb(var(--text-primary));
+  border-radius: 25px;
+  text-align: start;
+  transform: translateY(1rem) scale(0.97);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pricing-policy-modal[open] .pricing-policy-modal__content {
+  transform: none;
+}
+
+@media screen and (min-width: 700px) {
+  .pricing-policy-modal__content {
+    min-height: 23.5625rem; /* 377px */
+    padding: var(--spacing-14) 3.9375rem var(--spacing-14); /* 63px sides */
+  }
+}
+
+.pricing-policy-modal__close {
+  position: absolute;
+  top: 0.5625rem;
+  inset-inline-end: 0.75rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: rgb(var(--text-primary));
+  cursor: pointer;
+}
+
+.pricing-policy-modal__close:hover {
+  opacity: 0.7;
+}
+
+.pricing-policy-modal__close svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Heading uses the theme heading font + .h5 size; always uppercase and left aligned (design) */
+.pricing-policy-modal__heading {
+  margin: 0 0 var(--spacing-6);
+  text-transform: uppercase;
+  letter-spacing: 0;
+  text-align: start;
+}
+
+/* Subheading + content use the theme body font + .text-sm size (16px desktop) */
+.pricing-policy-modal__subheading {
+  margin: 0 0 var(--spacing-6);
+  font-weight: bold;
+  line-height: 1.5625;
+  text-align: start;
+}
+
+.pricing-policy-modal__text,
+.pricing-policy-modal__text p {
+  line-height: 1.5625; /* 25px at 16px */
+  color: rgb(var(--text-primary));
+}
+
+.pricing-policy-modal__text--left,
+.pricing-policy-modal__text--left * {
+  text-align: left;
+}
+
+.pricing-policy-modal__text--center,
+.pricing-policy-modal__text--center * {
+  text-align: center;
+}
+
+.pricing-policy-modal__text--right,
+.pricing-policy-modal__text--right * {
+  text-align: right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing-policy-modal,
+  .pricing-policy-modal[open],
+  .pricing-policy-modal__content {
+    transition: none;
+  }
+}
