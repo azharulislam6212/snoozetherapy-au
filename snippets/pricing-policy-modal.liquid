@@ -38,7 +38,7 @@ Supported variables
     {%- endif -%}
 
     {%- if settings.pricing_policy_content != blank -%}
-      <div class="pricing-policy-modal__text prose text-sm pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
+      <div class="pricing-policy-modal__text prose text-sm pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'justify' }}">
         {{- settings.pricing_policy_content -}}
       </div>
     {%- endif -%}

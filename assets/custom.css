@@ -1383,6 +1383,11 @@ compare-at-price[hidden] + .pricing-policy__button {
   text-align: right;
 }
 
+.pricing-policy-modal__text--justify,
+.pricing-policy-modal__text--justify * {
+  text-align: justify;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .pricing-policy-modal,
   .pricing-policy-modal[open],

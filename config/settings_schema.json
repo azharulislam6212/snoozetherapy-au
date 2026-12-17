@@ -842,11 +842,29 @@
         "visible_if": "{{ settings.enable_pricing_policy }}"
       },
       {
-        "type": "text_alignment",
+        "type": "select",
         "id": "pricing_policy_alignment",
         "label": "Content alignment",
         "info": "Aligns the popup content only. The heading and subheading stay left aligned.",
-        "default": "left",
+        "options": [
+          {
+            "value": "left",
+            "label": "Left"
+          },
+          {
+            "value": "center",
+            "label": "Center"
+          },
+          {
+            "value": "right",
+            "label": "Right"
+          },
+          {
+            "value": "justify",
+            "label": "Justify"
+          }
+        ],
+        "default": "justify",
         "visible_if": "{{ settings.enable_pricing_policy }}"
       }
     ]
