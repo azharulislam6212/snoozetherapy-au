@@ -49,6 +49,7 @@
     "discount_mode": "percentage",
     "product_color_display": "hide",
     "product_info_alignment": "start",
+    "pricing_policy_content": "<p>\"Market Average / Comp. Value\" refers to the price previously charged for this product on this website. T&Cs apply.</p>",
     "cart_type": "drawer",
     "cart_empty_button_link": "https://snoozetherapy.co.uk/#featured-product-grid",
     "social_facebook": "#",
