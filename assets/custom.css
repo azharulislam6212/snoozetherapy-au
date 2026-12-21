@@ -1123,7 +1123,7 @@ margin-bottom: 20px;
    PRICE COLOR + PRICING POLICY ("Comp value") + SALE BADGE
    Settings: Theme settings > Colors > Product / Price color, Theme settings > Product card > Show "Sale" badge,
    Theme settings > Pricing Policy. Fonts use the theme variables (--text-font-family / --heading-font-family) and the
-   theme's type classes (.h5, .text-sm); sizes are in rem like the theme. Design: snooz-Option-3.svg, snooz-pop-up.svg
+   theme's type classes (.h5, .text-sm); sizes are in rem like the theme. Design: snooz-Option-3.svg, policy-modal.svg, Pricing-Policy.svg
    ===================================================================================================================== */
 
 /* ---------- Price color (all price lists) ---------- */
@@ -1269,7 +1269,7 @@ compare-at-price[hidden] + .pricing-policy__button {
   line-height: 1.2;
 }
 
-/* ---------- Pricing Policy popup (design: 732 x 377px white card, 25px corners, 25% black overlay) ---------- */
+/* ---------- Pricing Policy popup (design: policy-modal.svg, 508px white card, 25px corners, 25% black overlay) ---------- */
 .pricing-policy-modal {
   position: fixed;
   inset: 0;
@@ -1277,7 +1277,7 @@ compare-at-price[hidden] + .pricing-policy__button {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--spacing-4);
+  padding: 1.5rem;
   visibility: hidden;
   opacity: 0;
   transition: opacity 0.3s ease, visibility 0s linear 0.3s;
@@ -1292,82 +1292,95 @@ compare-at-price[hidden] + .pricing-policy__button {
 .pricing-policy-modal__overlay {
   position: absolute;
   inset: 0;
-  background: rgb(0 0 0 / 0.25);
+  background: rgba(0, 0, 0, 0.25);
 }
 
 .pricing-policy-modal__content {
   position: relative;
+  box-sizing: border-box;
   width: 100%;
-  max-width: 45.75rem; /* 732px */
-  max-height: calc(100vh - 2rem);
-  max-height: calc(100dvh - 2rem);
+  max-width: 508px;
+  height: auto;
+  max-height: calc(100vh - 4rem);
+  max-height: calc(100dvh - 4rem);
   overflow-y: auto;
-  padding: var(--spacing-12) var(--spacing-6) var(--spacing-10);
-  background: #ffffff;
-  color: rgb(var(--text-primary));
+  margin: 0;
+  padding: 28px 24px 26px;
+  border: 0;
   border-radius: 25px;
-  text-align: start;
-  transform: translateY(1rem) scale(0.97);
+  background-color: #ffffff;
+  color: #000000;
+  font-family: var(--text-font-family);
+  text-align: left;
+  transform: translateY(2rem) scale(0.97);
   transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .pricing-policy-modal[open] .pricing-policy-modal__content {
-  transform: none;
+  transform: translateY(0) scale(1);
 }
 
 @media screen and (min-width: 700px) {
   .pricing-policy-modal__content {
-    min-height: 23.5625rem; /* 377px */
-    padding: var(--spacing-14) 3.9375rem var(--spacing-14); /* 63px sides */
+    padding: 34px 33px 32px;
   }
 }
 
-.pricing-policy-modal__close {
-  position: absolute;
-  top: 0.5625rem;
-  inset-inline-end: 0.75rem;
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  padding: 0;
-  background: none;
-  border: 0;
-  color: rgb(var(--text-primary));
-  cursor: pointer;
-}
-
-.pricing-policy-modal__close:hover {
-  opacity: 0.7;
-}
-
-.pricing-policy-modal__close svg {
-  width: 1rem;
-  height: 1rem;
-}
-
-/* Heading uses the theme heading font + .h5 size; always uppercase and left aligned (design) */
+/* Heading + divider line under it (always left aligned) */
 .pricing-policy-modal__heading {
-  margin: 0 0 var(--spacing-6);
-  text-transform: uppercase;
+  margin: 0 0 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #c0c0c0;
+  font-family: var(--heading-font-family);
+  font-style: var(--heading-font-style);
+  font-size: 25px;
+  font-weight: bold;
+  line-height: 30px;
   letter-spacing: 0;
-  text-align: start;
+  text-transform: none;
+  text-align: left;
+  color: rgb(var(--text-primary)); /* Theme settings > Colors > Text */
 }
 
-/* Subheading + content use the theme body font + .text-sm size (16px desktop) */
+/* Keep a long heading from running under the X (the divider stays full width) */
+.pricing-policy-modal__content--has-icon .pricing-policy-modal__heading {
+  padding-right: 36px;
+}
+
+/* Subheading (only rendered when filled in, always left aligned) */
 .pricing-policy-modal__subheading {
-  margin: 0 0 var(--spacing-6);
+  margin: 0 0 20px;
+  font-family: var(--text-font-family);
+  font-size: 16px;
   font-weight: bold;
-  line-height: 1.5625;
-  text-align: start;
+  line-height: 21px;
+  letter-spacing: 0;
+  text-align: left;
+  color: rgb(var(--text-primary)); /* Theme settings > Colors > Text */
 }
 
 .pricing-policy-modal__text,
 .pricing-policy-modal__text p {
-  line-height: 1.5625; /* 25px at 16px */
-  color: rgb(var(--text-primary));
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 0;
+  color: #6f6d6d;
 }
 
+.pricing-policy-modal__text p {
+  margin: 0 0 20px;
+}
+
+.pricing-policy-modal__text > :last-child {
+  margin-bottom: 0;
+}
+
+.pricing-policy-modal__text strong {
+  font-weight: bold;
+  color: inherit;
+}
+
+/* Popup content alignment only (Theme settings > Pricing Policy > Content alignment) */
 .pricing-policy-modal__text--left,
 .pricing-policy-modal__text--left * {
   text-align: left;
@@ -1386,6 +1399,82 @@ compare-at-price[hidden] + .pricing-policy__button {
 .pricing-policy-modal__text--justify,
 .pricing-policy-modal__text--justify * {
   text-align: justify;
+}
+
+/* "Got it" button: full width dark pill, closes the popup (only when "Show button" is on) */
+.pricing-policy-modal__close-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 45px;
+  min-height: 45px;
+  margin: 20px 0 0;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #242735;
+  color: #ffffff;
+  font-family: var(--text-font-family);
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-policy-modal__close-button:hover {
+  opacity: 0.88;
+}
+
+.pricing-policy-modal__close-button:focus-visible {
+  outline: 2px solid #242735;
+  outline-offset: 3px;
+}
+
+/* Close X (only when "Show button" is off): 16px black X in line with the heading, 44px tap area */
+.pricing-policy-modal__close {
+  position: absolute;
+  top: 21px;
+  right: 12px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #000000;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-policy-modal__close svg {
+  width: 16px;
+  height: 16px;
+}
+
+.pricing-policy-modal__close:hover {
+  opacity: 0.6;
+}
+
+@media screen and (min-width: 700px) {
+  .pricing-policy-modal__close {
+    top: 27px;
+    right: 21px;
+  }
+}
+
+/* Stop the page shifting sideways when the scrollbar is hidden */
+html {
+  scrollbar-gutter: stable;
 }
 
 @media (prefers-reduced-motion: reduce) {

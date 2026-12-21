@@ -13,82 +13,120 @@ In the code below, lines starting with `+` are added and lines starting with `-`
 
 1. Duplicate the live theme in Online Store > Themes and work on the copy.
 2. Compare each file with the live version before editing. The popup text and toggle description on the store differ from this repo, so the live theme may hold newer edits.
-3. Edit only the lines shown here. Do not replace whole files, except the new snippet in Part 2.
+3. Edit only the lines shown here. Do not replace whole files, except `snippets/pricing-policy-modal.liquid`.
 4. Do not upload `config/settings_data.json`. It would overwrite the store's saved settings.
 
 ---
 
-## Part 1: Content alignment update
+## Part 1: Pricing Policy popup update
 
-Adds a Justify option and makes it the default. Enable Pricing Policy stays on by default.
+What changes:
+
+- New popup design (`policy-modal.svg`): 508px white card, 25px corners, centered; 25px bold heading with a thin `#C0C0C0` divider and 16px bold subheading, both in the store text color (Theme settings > Colors > Text), grey `#6F6D6D` content, full-width dark `#242735` **"Got it"** pill button. Overlay 25% black.
+- New settings **Show button** (default on) and **Button text** (default `Got it`, blank uses the translated "Got it").
+- When **Show button** is off, a black 16px close (X) icon shows at the top right instead (`Pricing-Policy.svg`, right card). Only one of the two is ever shown. Esc and the overlay still close the popup.
+- Defaults: subheading `Comparable value`, new popup content text, **Content alignment** back to **Left** (Justify stays as an option).
+- New translation `product.price.pricing_policy_close` ("Got it") in every storefront locale.
 
 ### 1.1 `config/settings_schema.json`
 
 ```diff
-@@ -842,11 +842,29 @@
+@@ -816,7 +816,7 @@
+         "type": "checkbox",
+         "id": "enable_pricing_policy",
+         "label": "Enable Pricing Policy",
+-        "info": "Shows a \"Comp value\" link with a popup under the compare-at price on product pages. Only appears when the product has a compare-at price.",
++        "info": "Shows a \"Comp value\" link with a popup under the price on product pages. Only appears when the product has a compare-at price.",
+         "default": true
+       },
+       {
+@@ -831,14 +831,14 @@
+         "id": "pricing_policy_subheading",
+         "label": "Popup subheading",
+         "info": "Shown under the heading. Leave blank to hide.",
+-        "default": "Comparable Value",
++        "default": "Comparable value",
          "visible_if": "{{ settings.enable_pricing_policy }}"
        },
        {
--        "type": "text_alignment",
-+        "type": "select",
-         "id": "pricing_policy_alignment",
-         "label": "Content alignment",
-         "info": "Aligns the popup content only. The heading and subheading stay left aligned.",
--        "default": "left",
-+        "options": [
-+          {
-+            "value": "left",
-+            "label": "Left"
-+          },
-+          {
-+            "value": "center",
-+            "label": "Center"
-+          },
-+          {
-+            "value": "right",
-+            "label": "Right"
-+          },
-+          {
-+            "value": "justify",
-+            "label": "Justify"
-+          }
-+        ],
-+        "default": "justify",
+         "type": "richtext",
+         "id": "pricing_policy_content",
+         "label": "Popup content",
+-        "default": "<p>Comp. Value represents the price that was previously offered for the product or the estimated market price for comparable items elsewhere. As prices often fluctuate, we cannot guarantee that the comp value price reflects the prevailing market price at any given time.</p>",
++        "default": "<p>“Market Average / Comp. Value” refers to the price previously charged for this product on this website.</p><p>T&Cs apply.</p>",
          "visible_if": "{{ settings.enable_pricing_policy }}"
+       },
+       {
+@@ -864,8 +864,24 @@
+             "label": "Justify"
+           }
+         ],
+-        "default": "justify",
++        "default": "left",
+         "visible_if": "{{ settings.enable_pricing_policy }}"
++      },
++      {
++        "type": "checkbox",
++        "id": "pricing_policy_show_button",
++        "label": "Show button",
++        "info": "Shows a button at the bottom of the popup that closes it. When off, a close (X) icon shows at the top right instead.",
++        "default": true,
++        "visible_if": "{{ settings.enable_pricing_policy }}"
++      },
++      {
++        "type": "text",
++        "id": "pricing_policy_button_label",
++        "label": "Button text",
++        "info": "Clicking the button closes the popup. Leave blank to use the translated \"Got it\" text for each language.",
++        "default": "Got it",
++        "visible_if": "{{ settings.enable_pricing_policy and settings.pricing_policy_show_button }}"
        }
      ]
+   },
 ```
 
 ### 1.2 `snippets/pricing-policy-modal.liquid`
 
-```diff
-@@ -38,7 +38,7 @@ Supported variables
-     {%- endif -%}
- 
-     {%- if settings.pricing_policy_content != blank -%}
--      <div class="pricing-policy-modal__text prose text-sm pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
-+      <div class="pricing-policy-modal__text prose text-sm pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'justify' }}">
-         {{- settings.pricing_policy_content -}}
-       </div>
-     {%- endif -%}
-```
+Replace the whole file with the code in [2.1](#21-create-snippetspricing-policy-modalliquid).
 
 ### 1.3 `assets/custom.css`
 
+Replace everything from the line `/* ---------- Pricing Policy popup` down to the end of the Pricing Policy block (the closing `}` of the `@media (prefers-reduced-motion: reduce)` rule) with the **Pricing Policy popup** part of the CSS in [2.7](#27-assetscustomcss). The price color, "Comp value" link and Sale badge rules above it do not change.
+
+Optional: in the block's header comment, change `Design: snooz-Option-3.svg, snooz-pop-up.svg` to `Design: snooz-Option-3.svg, policy-modal.svg, Pricing-Policy.svg`.
+
+### 1.4 `assets/custom.js`
+
 ```diff
-@@ -1383,6 +1383,11 @@ compare-at-price[hidden] + .pricing-policy__button {
-   text-align: right;
- }
+@@ -246,7 +246,7 @@
+       }
  
-+.pricing-policy-modal__text--justify,
-+.pricing-policy-modal__text--justify * {
-+  text-align: justify;
-+}
-+
- @media (prefers-reduced-motion: reduce) {
-   .pricing-policy-modal,
-   .pricing-policy-modal[open],
+       get initialFocus() {
+-        return this.querySelector('.pricing-policy-modal__close') || this;
++        return this.querySelector('.pricing-policy-modal__close-button, .pricing-policy-modal__close') || this;
+       }
+ 
+       _showTransition() {
 ```
+
+### 1.5 `locales/*.json`
+
+Add `pricing_policy_close` after `pricing_policy` in every storefront locale file (not the `*.schema.json` files). Example from `en.default.json`:
+
+```diff
+@@ -112,7 +112,8 @@
+       "sale_price": "Sale price",
+       "from_price_html": "From {{ price_min }}",
+       "comp_value": "Comp value",
+-      "pricing_policy": "Pricing Policy"
++      "pricing_policy": "Pricing Policy",
++      "pricing_policy_close": "Got it"
+     },
+     "quantity": {
+       "label": "Quantity",
+```
+
+The text for each language is in the `pricing_policy_close` column of the table in [2.9](#29-localesjson).
 
 ---
 
@@ -109,10 +147,14 @@ PRICING POLICY POPUP ("Comp value")
 ----------------------------------------------------------------------------------------------------------------------
 
 Popup opened by the "Comp value" link under the compare-at price on the product page (see snippet "price-list",
-parameter "pricing_policy_id"). Content comes from Theme settings > Pricing Policy.
+parameter "pricing_policy_id"). Content comes from Theme settings > Pricing Policy. Design: policy-modal.svg
+(with button) and Pricing-Policy.svg (right card, close X instead of the button).
 
 It uses the theme's own dialog system: <pricing-policy-modal> extends the theme's DialogElement (assets/custom.js),
 so it gets the same focus trap, Esc to close, scroll lock and [aria-controls] toggles as the other theme dialogs.
+Clicking the overlay or any [data-pricing-policy-close] element closes it.
+
+Exactly one close control is rendered: the "Got it" button when "Show button" is on, otherwise the X icon.
 
 ********************************************
 Supported variables
@@ -126,26 +168,41 @@ Supported variables
   if pricing_policy_title == blank
     assign pricing_policy_title = 'product.price.pricing_policy' | t
   endif
+
+  assign pricing_policy_button_label = settings.pricing_policy_button_label
+  if pricing_policy_button_label == blank
+    assign pricing_policy_button_label = 'product.price.pricing_policy_close' | t
+  endif
 -%}
 
 <pricing-policy-modal id="{{ id }}" class="pricing-policy-modal" aria-label="{{ pricing_policy_title | escape }}" tabindex="-1" inert>
   <div class="pricing-policy-modal__overlay" data-pricing-policy-close></div>
 
-  <div class="pricing-policy-modal__content">
-    <button type="button" class="pricing-policy-modal__close" data-pricing-policy-close aria-label="{{ 'general.accessibility.close' | t | escape }}">
-      {%- render 'icon' with 'close', width: 16, height: 16 -%}
-    </button>
+  <div class="pricing-policy-modal__content{% unless settings.pricing_policy_show_button %} pricing-policy-modal__content--has-icon{% endunless %}">
+    {%- unless settings.pricing_policy_show_button -%}
+      <button type="button" class="pricing-policy-modal__close" data-pricing-policy-close aria-label="{{ 'general.accessibility.close' | t | escape }}">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 45 45" fill="none">
+          <path d="M3.75 3.75L41.25 41.25M41.25 3.75L3.75 41.25" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    {%- endunless -%}
 
-    <p class="pricing-policy-modal__heading h5">{{ pricing_policy_title }}</p>
+    <p class="pricing-policy-modal__heading">{{ pricing_policy_title }}</p>
 
     {%- if settings.pricing_policy_subheading != blank -%}
-      <p class="pricing-policy-modal__subheading text-sm">{{ settings.pricing_policy_subheading }}</p>
+      <p class="pricing-policy-modal__subheading">{{ settings.pricing_policy_subheading }}</p>
     {%- endif -%}
 
     {%- if settings.pricing_policy_content != blank -%}
-      <div class="pricing-policy-modal__text prose text-sm pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'justify' }}">
+      <div class="pricing-policy-modal__text prose pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
         {{- settings.pricing_policy_content -}}
       </div>
+    {%- endif -%}
+
+    {%- if settings.pricing_policy_show_button -%}
+      <button type="button" class="pricing-policy-modal__close-button" data-pricing-policy-close>
+        {{- pricing_policy_button_label | escape -}}
+      </button>
     {%- endif -%}
   </div>
 </pricing-policy-modal>
@@ -212,7 +269,7 @@ Supported variables
        {
          "type": "select",
          "id": "discount_mode",
-@@ -765,6 +809,66 @@
+@@ -765,6 +809,82 @@
        }
      ]
    },
@@ -223,7 +280,7 @@ Supported variables
 +        "type": "checkbox",
 +        "id": "enable_pricing_policy",
 +        "label": "Enable Pricing Policy",
-+        "info": "Shows a \"Comp value\" link with a popup under the compare-at price on product pages. Only appears when the product has a compare-at price.",
++        "info": "Shows a \"Comp value\" link with a popup under the price on product pages. Only appears when the product has a compare-at price.",
 +        "default": true
 +      },
 +      {
@@ -238,14 +295,14 @@ Supported variables
 +        "id": "pricing_policy_subheading",
 +        "label": "Popup subheading",
 +        "info": "Shown under the heading. Leave blank to hide.",
-+        "default": "Comparable Value",
++        "default": "Comparable value",
 +        "visible_if": "{{ settings.enable_pricing_policy }}"
 +      },
 +      {
 +        "type": "richtext",
 +        "id": "pricing_policy_content",
 +        "label": "Popup content",
-+        "default": "<p>Comp. Value represents the price that was previously offered for the product or the estimated market price for comparable items elsewhere. As prices often fluctuate, we cannot guarantee that the comp value price reflects the prevailing market price at any given time.</p>",
++        "default": "<p>“Market Average / Comp. Value” refers to the price previously charged for this product on this website.</p><p>T&Cs apply.</p>",
 +        "visible_if": "{{ settings.enable_pricing_policy }}"
 +      },
 +      {
@@ -271,8 +328,24 @@ Supported variables
 +            "label": "Justify"
 +          }
 +        ],
-+        "default": "justify",
++        "default": "left",
 +        "visible_if": "{{ settings.enable_pricing_policy }}"
++      },
++      {
++        "type": "checkbox",
++        "id": "pricing_policy_show_button",
++        "label": "Show button",
++        "info": "Shows a button at the bottom of the popup that closes it. When off, a close (X) icon shows at the top right instead.",
++        "default": true,
++        "visible_if": "{{ settings.enable_pricing_policy }}"
++      },
++      {
++        "type": "text",
++        "id": "pricing_policy_button_label",
++        "label": "Button text",
++        "info": "Clicking the button closes the popup. Leave blank to use the translated \"Got it\" text for each language.",
++        "default": "Got it",
++        "visible_if": "{{ settings.enable_pricing_policy and settings.pricing_policy_show_button }}"
 +      }
 +    ]
 +  },
@@ -469,7 +542,7 @@ Add at the end of the file.
    PRICE COLOR + PRICING POLICY ("Comp value") + SALE BADGE
    Settings: Theme settings > Colors > Product / Price color, Theme settings > Product card > Show "Sale" badge,
    Theme settings > Pricing Policy. Fonts use the theme variables (--text-font-family / --heading-font-family) and the
-   theme's type classes (.h5, .text-sm); sizes are in rem like the theme. Design: snooz-Option-3.svg, snooz-pop-up.svg
+   theme's type classes (.h5, .text-sm); sizes are in rem like the theme. Design: snooz-Option-3.svg, policy-modal.svg, Pricing-Policy.svg
    ===================================================================================================================== */
 
 /* ---------- Price color (all price lists) ---------- */
@@ -615,7 +688,7 @@ compare-at-price[hidden] + .pricing-policy__button {
   line-height: 1.2;
 }
 
-/* ---------- Pricing Policy popup (design: 732 x 377px white card, 25px corners, 25% black overlay) ---------- */
+/* ---------- Pricing Policy popup (design: policy-modal.svg, 508px white card, 25px corners, 25% black overlay) ---------- */
 .pricing-policy-modal {
   position: fixed;
   inset: 0;
@@ -623,7 +696,7 @@ compare-at-price[hidden] + .pricing-policy__button {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--spacing-4);
+  padding: 1.5rem;
   visibility: hidden;
   opacity: 0;
   transition: opacity 0.3s ease, visibility 0s linear 0.3s;
@@ -638,82 +711,95 @@ compare-at-price[hidden] + .pricing-policy__button {
 .pricing-policy-modal__overlay {
   position: absolute;
   inset: 0;
-  background: rgb(0 0 0 / 0.25);
+  background: rgba(0, 0, 0, 0.25);
 }
 
 .pricing-policy-modal__content {
   position: relative;
+  box-sizing: border-box;
   width: 100%;
-  max-width: 45.75rem; /* 732px */
-  max-height: calc(100vh - 2rem);
-  max-height: calc(100dvh - 2rem);
+  max-width: 508px;
+  height: auto;
+  max-height: calc(100vh - 4rem);
+  max-height: calc(100dvh - 4rem);
   overflow-y: auto;
-  padding: var(--spacing-12) var(--spacing-6) var(--spacing-10);
-  background: #ffffff;
-  color: rgb(var(--text-primary));
+  margin: 0;
+  padding: 28px 24px 26px;
+  border: 0;
   border-radius: 25px;
-  text-align: start;
-  transform: translateY(1rem) scale(0.97);
+  background-color: #ffffff;
+  color: #000000;
+  font-family: var(--text-font-family);
+  text-align: left;
+  transform: translateY(2rem) scale(0.97);
   transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .pricing-policy-modal[open] .pricing-policy-modal__content {
-  transform: none;
+  transform: translateY(0) scale(1);
 }
 
 @media screen and (min-width: 700px) {
   .pricing-policy-modal__content {
-    min-height: 23.5625rem; /* 377px */
-    padding: var(--spacing-14) 3.9375rem var(--spacing-14); /* 63px sides */
+    padding: 34px 33px 32px;
   }
 }
 
-.pricing-policy-modal__close {
-  position: absolute;
-  top: 0.5625rem;
-  inset-inline-end: 0.75rem;
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  padding: 0;
-  background: none;
-  border: 0;
-  color: rgb(var(--text-primary));
-  cursor: pointer;
-}
-
-.pricing-policy-modal__close:hover {
-  opacity: 0.7;
-}
-
-.pricing-policy-modal__close svg {
-  width: 1rem;
-  height: 1rem;
-}
-
-/* Heading uses the theme heading font + .h5 size; always uppercase and left aligned (design) */
+/* Heading + divider line under it (always left aligned) */
 .pricing-policy-modal__heading {
-  margin: 0 0 var(--spacing-6);
-  text-transform: uppercase;
+  margin: 0 0 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #c0c0c0;
+  font-family: var(--heading-font-family);
+  font-style: var(--heading-font-style);
+  font-size: 25px;
+  font-weight: bold;
+  line-height: 30px;
   letter-spacing: 0;
-  text-align: start;
+  text-transform: none;
+  text-align: left;
+  color: rgb(var(--text-primary)); /* Theme settings > Colors > Text */
 }
 
-/* Subheading + content use the theme body font + .text-sm size (16px desktop) */
+/* Keep a long heading from running under the X (the divider stays full width) */
+.pricing-policy-modal__content--has-icon .pricing-policy-modal__heading {
+  padding-right: 36px;
+}
+
+/* Subheading (only rendered when filled in, always left aligned) */
 .pricing-policy-modal__subheading {
-  margin: 0 0 var(--spacing-6);
+  margin: 0 0 20px;
+  font-family: var(--text-font-family);
+  font-size: 16px;
   font-weight: bold;
-  line-height: 1.5625;
-  text-align: start;
+  line-height: 21px;
+  letter-spacing: 0;
+  text-align: left;
+  color: rgb(var(--text-primary)); /* Theme settings > Colors > Text */
 }
 
 .pricing-policy-modal__text,
 .pricing-policy-modal__text p {
-  line-height: 1.5625; /* 25px at 16px */
-  color: rgb(var(--text-primary));
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 0;
+  color: #6f6d6d;
 }
 
+.pricing-policy-modal__text p {
+  margin: 0 0 20px;
+}
+
+.pricing-policy-modal__text > :last-child {
+  margin-bottom: 0;
+}
+
+.pricing-policy-modal__text strong {
+  font-weight: bold;
+  color: inherit;
+}
+
+/* Popup content alignment only (Theme settings > Pricing Policy > Content alignment) */
 .pricing-policy-modal__text--left,
 .pricing-policy-modal__text--left * {
   text-align: left;
@@ -732,6 +818,82 @@ compare-at-price[hidden] + .pricing-policy__button {
 .pricing-policy-modal__text--justify,
 .pricing-policy-modal__text--justify * {
   text-align: justify;
+}
+
+/* "Got it" button: full width dark pill, closes the popup (only when "Show button" is on) */
+.pricing-policy-modal__close-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 45px;
+  min-height: 45px;
+  margin: 20px 0 0;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #242735;
+  color: #ffffff;
+  font-family: var(--text-font-family);
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-policy-modal__close-button:hover {
+  opacity: 0.88;
+}
+
+.pricing-policy-modal__close-button:focus-visible {
+  outline: 2px solid #242735;
+  outline-offset: 3px;
+}
+
+/* Close X (only when "Show button" is off): 16px black X in line with the heading, 44px tap area */
+.pricing-policy-modal__close {
+  position: absolute;
+  top: 21px;
+  right: 12px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #000000;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-policy-modal__close svg {
+  width: 16px;
+  height: 16px;
+}
+
+.pricing-policy-modal__close:hover {
+  opacity: 0.6;
+}
+
+@media screen and (min-width: 700px) {
+  .pricing-policy-modal__close {
+    top: 27px;
+    right: 21px;
+  }
+}
+
+/* Stop the page shifting sideways when the scrollbar is hidden */
+html {
+  scrollbar-gutter: stable;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -785,7 +947,7 @@ Add at the end of the file.
       }
 
       get initialFocus() {
-        return this.querySelector('.pricing-policy-modal__close') || this;
+        return this.querySelector('.pricing-policy-modal__close-button, .pricing-policy-modal__close') || this;
       }
 
       _showTransition() {
@@ -804,7 +966,7 @@ Add at the end of the file.
 
 ### 2.9 `locales/*.json`
 
-Add three keys to each file: `product.general.sale_badge`, `product.price.comp_value` and `product.price.pricing_policy`. Example from `en.default.json`:
+Add four keys to each file: `product.general.sale_badge`, `product.price.comp_value`, `product.price.pricing_policy` and `product.price.pricing_policy_close`. Example from `en.default.json`:
 
 ```diff
 @@ -88,6 +88,7 @@
@@ -815,49 +977,50 @@ Add three keys to each file: `product.general.sale_badge`, `product.price.comp_v
        "discount_badge_html": "Save {{ savings }}",
        "sku": "SKU:",
        "variant": "Variant",
-@@ -109,7 +110,9 @@
+@@ -109,7 +110,10 @@
      "price": {
        "regular_price": "Regular price",
        "sale_price": "Sale price",
 -      "from_price_html": "From {{ price_min }}"
 +      "from_price_html": "From {{ price_min }}",
 +      "comp_value": "Comp value",
-+      "pricing_policy": "Pricing Policy"
++      "pricing_policy": "Pricing Policy",
++      "pricing_policy_close": "Got it"
      },
      "quantity": {
        "label": "Quantity",
 ```
 
-| File | `sale_badge` | `comp_value` | `pricing_policy` |
-| --- | --- | --- | --- |
-| `ar.json` | تخفيض | القيمة المرجعية | سياسة التسعير |
-| `cs.json` | Výprodej | Srovnávací hodnota | Cenová politika |
-| `da.json` | Udsalg | Sammenligningsværdi | Prispolitik |
-| `de.json` | Sale | Vergleichswert | Preisrichtlinie |
-| `el.json` | Έκπτωση | Συγκριτική αξία | Πολιτική τιμών |
-| `en.default.json` | Sale | Comp value | Pricing Policy |
-| `es.json` | Oferta | Valor comparativo | Política de precios |
-| `fi.json` | Ale | Vertailuarvo | Hinnoittelukäytäntö |
-| `fr.json` | Promo | Valeur comparative | Politique tarifaire |
-| `he.json` | מבצע | ערך להשוואה | מדיניות תמחור |
-| `it.json` | Saldi | Valore comparativo | Politica dei prezzi |
-| `ja.json` | セール | 比較価格 | 価格ポリシー |
-| `ko.json` | 세일 | 비교 가격 | 가격 정책 |
-| `lt.json` | Išpardavimas | Palyginamoji vertė | Kainodaros politika |
-| `lv.json` | Izpārdošana | Salīdzināmā vērtība | Cenu politika |
-| `nb.json` | Salg | Sammenligningsverdi | Prispolicy |
-| `nl.json` | Sale | Vergelijkingswaarde | Prijsbeleid |
-| `pl.json` | Wyprzedaż | Wartość porównawcza | Polityka cenowa |
-| `pt-BR.json` | Promoção | Valor comparativo | Política de preços |
-| `ro.json` | Reducere | Valoare comparativă | Politica de prețuri |
-| `ru.json` | Распродажа | Сравнительная стоимость | Ценовая политика |
-| `sk.json` | Výpredaj | Porovnávacia hodnota | Cenová politika |
-| `sl.json` | Razprodaja | Primerjalna vrednost | Cenovna politika |
-| `sv.json` | Rea | Jämförelsevärde | Prispolicy |
-| `tr.json` | İndirim | Karşılaştırma değeri | Fiyatlandırma politikası |
-| `uk.json` | Розпродаж | Порівняльна вартість | Цінова політика |
-| `zh-CN.json` | 促销 | 参考价值 | 定价政策 |
-| `zh-TW.json` | 特價 | 參考價值 | 定價政策 |
+| File | `sale_badge` | `comp_value` | `pricing_policy` | `pricing_policy_close` |
+| --- | --- | --- | --- | --- |
+| `ar.json` | تخفيض | القيمة المرجعية | سياسة التسعير | فهمت |
+| `cs.json` | Výprodej | Srovnávací hodnota | Cenová politika | Rozumím |
+| `da.json` | Udsalg | Sammenligningsværdi | Prispolitik | Forstået |
+| `de.json` | Sale | Vergleichswert | Preisrichtlinie | Verstanden |
+| `el.json` | Έκπτωση | Συγκριτική αξία | Πολιτική τιμών | Κατάλαβα |
+| `en.default.json` | Sale | Comp value | Pricing Policy | Got it |
+| `es.json` | Oferta | Valor comparativo | Política de precios | Entendido |
+| `fi.json` | Ale | Vertailuarvo | Hinnoittelukäytäntö | Selvä |
+| `fr.json` | Promo | Valeur comparative | Politique tarifaire | Compris |
+| `he.json` | מבצע | ערך להשוואה | מדיניות תמחור | הבנתי |
+| `it.json` | Saldi | Valore comparativo | Politica dei prezzi | Ho capito |
+| `ja.json` | セール | 比較価格 | 価格ポリシー | 了解しました |
+| `ko.json` | 세일 | 비교 가격 | 가격 정책 | 확인 |
+| `lt.json` | Išpardavimas | Palyginamoji vertė | Kainodaros politika | Supratau |
+| `lv.json` | Izpārdošana | Salīdzināmā vērtība | Cenu politika | Sapratu |
+| `nb.json` | Salg | Sammenligningsverdi | Prispolicy | Skjønner |
+| `nl.json` | Sale | Vergelijkingswaarde | Prijsbeleid | Begrepen |
+| `pl.json` | Wyprzedaż | Wartość porównawcza | Polityka cenowa | Rozumiem |
+| `pt-BR.json` | Promoção | Valor comparativo | Política de preços | Entendi |
+| `ro.json` | Reducere | Valoare comparativă | Politica de prețuri | Am înțeles |
+| `ru.json` | Распродажа | Сравнительная стоимость | Ценовая политика | Понятно |
+| `sk.json` | Výpredaj | Porovnávacia hodnota | Cenová politika | Rozumiem |
+| `sl.json` | Razprodaja | Primerjalna vrednost | Cenovna politika | Razumem |
+| `sv.json` | Rea | Jämförelsevärde | Prispolicy | Uppfattat |
+| `tr.json` | İndirim | Karşılaştırma değeri | Fiyatlandırma politikası | Anladım |
+| `uk.json` | Розпродаж | Порівняльна вартість | Цінова політика | Зрозуміло |
+| `zh-CN.json` | 促销 | 参考价值 | 定价政策 | 知道了 |
+| `zh-TW.json` | 特價 | 參考價值 | 定價政策 | 知道了 |
 
 ---
 
@@ -866,16 +1029,22 @@ Add three keys to each file: `product.general.sale_badge`, `product.price.comp_v
 In the theme editor on the copy:
 
 1. Open Theme settings > Pricing Policy and confirm **Enable Pricing Policy** is on.
-2. Set **Content alignment** to **Justify** and save. A previously saved "Left" overrides the new default.
-3. Check the popup heading, subheading and content.
+2. Check **Content alignment**. A value saved earlier (for example Justify) overrides the new Left default.
+3. Check the popup heading, subheading and content. Saved values override the new defaults, so update them by hand if the store should use the new text.
+4. Leave **Show button** on and check **Button text** shows "Got it".
 
 Then test:
 
 - [ ] Product on sale: sale price color, crossed-out price, "Comp value" link and "Sale" badge all show
 - [ ] Product not on sale: no "Comp value" link and no "Sale" badge
 - [ ] Switching between sale and non-sale variants updates the price, link and badge
-- [ ] Popup opens, and closes with the X button, the overlay and the Esc key
-- [ ] Left, Center, Right and Justify each change the popup content
+- [ ] Popup matches `policy-modal.svg`: 508px white card, 25px corners, heading with grey divider, bold subheading, grey content, dark "Got it" pill
+- [ ] Heading and subheading use the store text color (change Theme settings > Colors > Text and both follow)
+- [ ] "Got it", the overlay and the Esc key each close the popup
+- [ ] Show button off: button gone, X at the top right closes the popup, Button text field hidden in the editor
+- [ ] Button text blank: the button shows the translated "Got it"
+- [ ] Left, Center, Right and Justify each change only the popup content; heading and subheading stay left
+- [ ] Page does not shift sideways when the popup opens
 - [ ] Product cards, quick buy, cart and mobile view look correct
 
 Publish the copy when every check passes. To roll back, publish the previous theme again.

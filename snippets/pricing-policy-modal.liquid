@@ -4,10 +4,14 @@ PRICING POLICY POPUP ("Comp value")
 ----------------------------------------------------------------------------------------------------------------------
 
 Popup opened by the "Comp value" link under the compare-at price on the product page (see snippet "price-list",
-parameter "pricing_policy_id"). Content comes from Theme settings > Pricing Policy.
+parameter "pricing_policy_id"). Content comes from Theme settings > Pricing Policy. Design: policy-modal.svg
+(with button) and Pricing-Policy.svg (right card, close X instead of the button).
 
 It uses the theme's own dialog system: <pricing-policy-modal> extends the theme's DialogElement (assets/custom.js),
 so it gets the same focus trap, Esc to close, scroll lock and [aria-controls] toggles as the other theme dialogs.
+Clicking the overlay or any [data-pricing-policy-close] element closes it.
+
+Exactly one close control is rendered: the "Got it" button when "Show button" is on, otherwise the X icon.
 
 ********************************************
 Supported variables
@@ -21,26 +25,41 @@ Supported variables
   if pricing_policy_title == blank
     assign pricing_policy_title = 'product.price.pricing_policy' | t
   endif
+
+  assign pricing_policy_button_label = settings.pricing_policy_button_label
+  if pricing_policy_button_label == blank
+    assign pricing_policy_button_label = 'product.price.pricing_policy_close' | t
+  endif
 -%}
 
 <pricing-policy-modal id="{{ id }}" class="pricing-policy-modal" aria-label="{{ pricing_policy_title | escape }}" tabindex="-1" inert>
   <div class="pricing-policy-modal__overlay" data-pricing-policy-close></div>
 
-  <div class="pricing-policy-modal__content">
-    <button type="button" class="pricing-policy-modal__close" data-pricing-policy-close aria-label="{{ 'general.accessibility.close' | t | escape }}">
-      {%- render 'icon' with 'close', width: 16, height: 16 -%}
-    </button>
+  <div class="pricing-policy-modal__content{% unless settings.pricing_policy_show_button %} pricing-policy-modal__content--has-icon{% endunless %}">
+    {%- unless settings.pricing_policy_show_button -%}
+      <button type="button" class="pricing-policy-modal__close" data-pricing-policy-close aria-label="{{ 'general.accessibility.close' | t | escape }}">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 45 45" fill="none">
+          <path d="M3.75 3.75L41.25 41.25M41.25 3.75L3.75 41.25" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    {%- endunless -%}
 
-    <p class="pricing-policy-modal__heading h5">{{ pricing_policy_title }}</p>
+    <p class="pricing-policy-modal__heading">{{ pricing_policy_title }}</p>
 
     {%- if settings.pricing_policy_subheading != blank -%}
-      <p class="pricing-policy-modal__subheading text-sm">{{ settings.pricing_policy_subheading }}</p>
+      <p class="pricing-policy-modal__subheading">{{ settings.pricing_policy_subheading }}</p>
     {%- endif -%}
 
     {%- if settings.pricing_policy_content != blank -%}
-      <div class="pricing-policy-modal__text prose text-sm pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'justify' }}">
+      <div class="pricing-policy-modal__text prose pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
         {{- settings.pricing_policy_content -}}
       </div>
+    {%- endif -%}
+
+    {%- if settings.pricing_policy_show_button -%}
+      <button type="button" class="pricing-policy-modal__close-button" data-pricing-policy-close>
+        {{- pricing_policy_button_label | escape -}}
+      </button>
     {%- endif -%}
   </div>
 </pricing-policy-modal>

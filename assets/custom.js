@@ -246,7 +246,7 @@ $('.buy-now').on("click", function (e) {
       }
 
       get initialFocus() {
-        return this.querySelector('.pricing-policy-modal__close') || this;
+        return this.querySelector('.pricing-policy-modal__close-button, .pricing-policy-modal__close') || this;
       }
 
       _showTransition() {
